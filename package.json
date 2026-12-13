@@ -1,0 +1,37 @@
+{
+  "name": "@innovation/plugins",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && bun build src/index.ts --outfile dist/index.js --target bun --format esm --external @innovation/engine --external @innovation/card-sdk && bun x tsc -p tsconfig.build.json",
+    "typecheck": "bun x tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@innovation/card-sdk": "file:../innovation/packages/card-sdk",
+    "@innovation/engine": "file:../innovation/packages/engine"
+  },
+  "devDependencies": {
+    "@innovation/server": "file:../innovation/packages/server",
+    "@types/bun": "latest",
+    "typescript": "^5.8.0"
+  },
+  "overrides": {
+    "@innovation/card-sdk": "file:../innovation/packages/card-sdk",
+    "@innovation/engine": "file:../innovation/packages/engine",
+    "@innovation/server": "file:../innovation/packages/server"
+  }
+}

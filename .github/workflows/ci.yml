@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: innovation-plugins
+      - uses: actions/checkout@v4
+        with:
+          repository: chakib-belgaid/innovation
+          path: innovation
+      - uses: oven-sh/setup-bun@v2
+      - working-directory: innovation
+        run: |
+          bun install --frozen-lockfile
+          bun run build
+      - working-directory: innovation-plugins
+        run: |
+          bun install --frozen-lockfile
+          bun run build
+          bun run typecheck
+          CATALOG_OPTIONAL=1 bun test
