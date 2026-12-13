@@ -1,0 +1,69 @@
+{
+  "id": "unseen",
+  "version": "0.1.0",
+  "engineApi": "^0.1",
+  "requires": ["base"],
+  "zones": [
+    { "id": "unseenDeck", "owner": "shared", "keyed": true, "cards": "none", "count": "all" },
+    {
+      "id": "safe",
+      "owner": "seat",
+      "keyed": false,
+      "cards": "none",
+      "count": "all",
+      "backInfo": "all",
+      "backFields": ["age", "set"]
+    }
+  ],
+  "store": [
+    { "id": "everClaimedStandard", "scope": "seat", "visibility": "all", "initial": false },
+    { "id": "delegatedViewer", "scope": "shared", "visibility": "none", "initial": [] }
+  ],
+  "ops": [
+    { "id": "unseenPrepareSupply", "handler": "opUnseenPrepareSupply" },
+    { "id": "safeguard", "handler": "opSafeguard" },
+    { "id": "drawAndSafeguard", "handler": "opDrawAndSafeguard" },
+    { "id": "unseenClearSafe", "handler": "opUnseenClearSafe" },
+    { "id": "unseenMarkStandardAchieved", "handler": "opUnseenMarkStandardAchieved" },
+    { "id": "unseenPushDelegatedViewer", "handler": "opPushDelegatedViewer" },
+    { "id": "unseenPopDelegatedViewer", "handler": "opPopDelegatedViewer" },
+    { "id": "unseenClearDelegatedViewers", "handler": "opClearDelegatedViewers" }
+  ],
+  "legal": "legal",
+  "queries": [
+    { "id": "unseen.safeLimit", "handler": "qSafeLimit" },
+    { "id": "unseen.orderedDecksForAge", "handler": "qOrderedDecksForAge" },
+    { "id": "unseen.teleprompterMode", "handler": "qTeleprompterMode" }
+  ],
+  "overrides": [
+    { "slot": "setup.deal", "handler": "slotSetupDeal" },
+    { "slot": "draw.selectDeck", "handler": "slotDrawSelectDeck" }
+  ],
+  "modifiers": [
+    { "id": "unseen.deckForCard", "query": "base.deckForCard", "handler": "modDeckForCard" },
+    { "id": "unseen.decksForAge", "query": "base.decksForAge", "handler": "modDecksForAge" },
+    { "id": "unseen.achievementTarget", "query": "base.achievementTarget", "handler": "modAchievementTarget" }
+  ],
+  "hooks": [
+    { "id": "unseen.supply", "point": "prepareSupply", "handler": "onPrepareSupply" },
+    { "id": "unseen.onEliminate", "point": "onEliminate", "handler": "onEliminate" },
+    { "id": "unseen.specialCheck", "point": "specialCheck", "handler": "onSpecialCheck" },
+    { "id": "unseen.afterDogmaCleanup", "point": "afterDogma", "handler": "onAfterDogma" },
+    { "id": "unseen.safeVisibility", "point": "visibility", "handler": "onSafeVisibility", "zones": ["safe"] },
+    { "id": "unseen.delegatedVisibility", "point": "visibility", "handler": "onDelegatedVisibility", "zones": ["hand", "score", "safe"] }
+  ],
+  "interceptors": [
+    { "id": "unseen.trackAchieve", "op": "achieve", "stage": "after", "handler": "afterStandardAchieve" },
+    { "id": "unseen.trackAchieveCard", "op": "achieveCard", "stage": "after", "handler": "afterStandardAchieve" },
+    { "id": "unseen.trackChainAchieve", "op": "chainAchieve", "stage": "after", "handler": "afterStandardAchieve" }
+  ],
+  "actionInterceptors": [
+    {
+      "id": "unseen.achieveFromSafe",
+      "action": "achieve",
+      "stage": "instead",
+      "handler": "intAchieveFromSafe",
+      "validate": "valAchieveFromSafe"
+    }
+  ]
+}

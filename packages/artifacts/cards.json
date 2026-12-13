@@ -1,0 +1,2704 @@
+{
+  "source": {
+    "schemaVersion": "1",
+    "sourceCommit": "071007180f3b6ecff51b8d1626bfb92d0b44c29e"
+  },
+  "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "purple"
+  ],
+  "slots": [
+    "topLeft",
+    "topCenter",
+    "topRight",
+    "bottomLeft",
+    "bottomCenter",
+    "bottomRight"
+  ],
+  "coreIcons": [
+    "bulb",
+    "castle",
+    "clock",
+    "crown",
+    "factory",
+    "food",
+    "leaf",
+    "person"
+  ],
+  "splayVisibleSlots": {
+    "none": [],
+    "left": [
+      "topRight",
+      "bottomRight"
+    ],
+    "right": [
+      "topLeft",
+      "bottomLeft"
+    ],
+    "up": [
+      "bottomLeft",
+      "bottomCenter",
+      "bottomRight"
+    ],
+    "aslant": [
+      "topLeft",
+      "bottomLeft",
+      "bottomCenter",
+      "bottomRight"
+    ]
+  },
+  "cards": [
+    {
+      "id": "A001",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 0,
+      "alphaRank": 277
+    },
+    {
+      "id": "A002",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 1,
+      "alphaRank": 448
+    },
+    {
+      "id": "A003",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "castle",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 2,
+      "alphaRank": 453
+    },
+    {
+      "id": "A004",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 3,
+      "alphaRank": 160
+    },
+    {
+      "id": "A005",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 4,
+      "alphaRank": 355
+    },
+    {
+      "id": "A006",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 5,
+      "alphaRank": 696
+    },
+    {
+      "id": "A007",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 6,
+      "alphaRank": 484
+    },
+    {
+      "id": "A008",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 7,
+      "alphaRank": 190
+    },
+    {
+      "id": "A009",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 8,
+      "alphaRank": 314
+    },
+    {
+      "id": "A010",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "castle",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 9,
+      "alphaRank": 668
+    },
+    {
+      "id": "A011",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "castle",
+        "bottomCenter": "castle",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 10,
+      "alphaRank": 574
+    },
+    {
+      "id": "A012",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 11,
+      "alphaRank": 61
+    },
+    {
+      "id": "A013",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "castle",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 12,
+      "alphaRank": 375
+    },
+    {
+      "id": "A014",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 13,
+      "alphaRank": 31
+    },
+    {
+      "id": "A015",
+      "set": "artifacts",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 14,
+      "alphaRank": 628
+    },
+    {
+      "id": "A016",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "red",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 15,
+      "alphaRank": 114
+    },
+    {
+      "id": "A017",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 16,
+      "alphaRank": 47
+    },
+    {
+      "id": "A018",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 17,
+      "alphaRank": 279
+    },
+    {
+      "id": "A019",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "yellow",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 18,
+      "alphaRank": 642
+    },
+    {
+      "id": "A020",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "green",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 19,
+      "alphaRank": 280
+    },
+    {
+      "id": "A021",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 20,
+      "alphaRank": 49
+    },
+    {
+      "id": "A022",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "blue",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 21,
+      "alphaRank": 554
+    },
+    {
+      "id": "A023",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "blue",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "castle",
+        "bottomCenter": "castle",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 22,
+      "alphaRank": 523
+    },
+    {
+      "id": "A024",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "purple",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "bulb",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 23,
+      "alphaRank": 163
+    },
+    {
+      "id": "A025",
+      "set": "artifacts",
+      "age": 2,
+      "value": 2,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 24,
+      "alphaRank": 155
+    },
+    {
+      "id": "A026",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 25,
+      "alphaRank": 209
+    },
+    {
+      "id": "A027",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "castle",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 26,
+      "alphaRank": 399
+    },
+    {
+      "id": "A028",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "yellow",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 27,
+      "alphaRank": 410
+    },
+    {
+      "id": "A029",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "yellow",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 28,
+      "alphaRank": 21
+    },
+    {
+      "id": "A030",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 29,
+      "alphaRank": 466
+    },
+    {
+      "id": "A031",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 30,
+      "alphaRank": 295
+    },
+    {
+      "id": "A032",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 31,
+      "alphaRank": 181
+    },
+    {
+      "id": "A033",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 32,
+      "alphaRank": 698
+    },
+    {
+      "id": "A034",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 33,
+      "alphaRank": 425
+    },
+    {
+      "id": "A035",
+      "set": "artifacts",
+      "age": 3,
+      "value": 3,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "hex",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 34,
+      "alphaRank": 572
+    },
+    {
+      "id": "A036",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 35,
+      "alphaRank": 183
+    },
+    {
+      "id": "A037",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 36,
+      "alphaRank": 238
+    },
+    {
+      "id": "A038",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 37,
+      "alphaRank": 409
+    },
+    {
+      "id": "A039",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 38,
+      "alphaRank": 403
+    },
+    {
+      "id": "A040",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "green",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 39,
+      "alphaRank": 402
+    },
+    {
+      "id": "A041",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "green",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 40,
+      "alphaRank": 290
+    },
+    {
+      "id": "A042",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 41,
+      "alphaRank": 463
+    },
+    {
+      "id": "A043",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 42,
+      "alphaRank": 165
+    },
+    {
+      "id": "A044",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 43,
+      "alphaRank": 148
+    },
+    {
+      "id": "A045",
+      "set": "artifacts",
+      "age": 4,
+      "value": 4,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 44,
+      "alphaRank": 4
+    },
+    {
+      "id": "A046",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 45,
+      "alphaRank": 240
+    },
+    {
+      "id": "A047",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "hex",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 46,
+      "alphaRank": 569
+    },
+    {
+      "id": "A048",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 47,
+      "alphaRank": 258
+    },
+    {
+      "id": "A049",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 48,
+      "alphaRank": 645
+    },
+    {
+      "id": "A050",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "green",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 49,
+      "alphaRank": 58
+    },
+    {
+      "id": "A051",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 50,
+      "alphaRank": 288
+    },
+    {
+      "id": "A052",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "factory",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 51,
+      "alphaRank": 76
+    },
+    {
+      "id": "A053",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 52,
+      "alphaRank": 485
+    },
+    {
+      "id": "A054",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 53,
+      "alphaRank": 537
+    },
+    {
+      "id": "A055",
+      "set": "artifacts",
+      "age": 5,
+      "value": 5,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 54,
+      "alphaRank": 20
+    },
+    {
+      "id": "A056",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 55,
+      "alphaRank": 234
+    },
+    {
+      "id": "A057",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "red",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 56,
+      "alphaRank": 673
+    },
+    {
+      "id": "A058",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "yellow",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 57,
+      "alphaRank": 497
+    },
+    {
+      "id": "A059",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "leaf",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 58,
+      "alphaRank": 483
+    },
+    {
+      "id": "A060",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "factory",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 59,
+      "alphaRank": 649
+    },
+    {
+      "id": "A061",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "green",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "crown",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 60,
+      "alphaRank": 85
+    },
+    {
+      "id": "A062",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "blue",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 61,
+      "alphaRank": 328
+    },
+    {
+      "id": "A063",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "blue",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 62,
+      "alphaRank": 494
+    },
+    {
+      "id": "A064",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 63,
+      "alphaRank": 406
+    },
+    {
+      "id": "A065",
+      "set": "artifacts",
+      "age": 6,
+      "value": 6,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 64,
+      "alphaRank": 368
+    },
+    {
+      "id": "A066",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 65,
+      "alphaRank": 611
+    },
+    {
+      "id": "A067",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "red",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 66,
+      "alphaRank": 311
+    },
+    {
+      "id": "A068",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "yellow",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 67,
+      "alphaRank": 129
+    },
+    {
+      "id": "A069",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "yellow",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 68,
+      "alphaRank": 577
+    },
+    {
+      "id": "A070",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 69,
+      "alphaRank": 301
+    },
+    {
+      "id": "A071",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "green",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "clock",
+        "bottomLeft": "leaf",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 70,
+      "alphaRank": 267
+    },
+    {
+      "id": "A072",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 71,
+      "alphaRank": 459
+    },
+    {
+      "id": "A073",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "blue",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 72,
+      "alphaRank": 144
+    },
+    {
+      "id": "A074",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 73,
+      "alphaRank": 524
+    },
+    {
+      "id": "A075",
+      "set": "artifacts",
+      "age": 7,
+      "value": 7,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 74,
+      "alphaRank": 644
+    },
+    {
+      "id": "A076",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 75,
+      "alphaRank": 62
+    },
+    {
+      "id": "A077",
+      "set": "artifacts",
+      "age": 8,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": null,
+        "bottomLeft": "hex",
+        "bottomCenter": null,
+        "bottomRight": null
+      },
+      "effects": [],
+      "order": 76,
+      "alphaRank": 63
+    },
+    {
+      "id": "A078",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 77,
+      "alphaRank": 477
+    },
+    {
+      "id": "A079",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "yellow",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 78,
+      "alphaRank": 5
+    },
+    {
+      "id": "A080",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "factory",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 79,
+      "alphaRank": 344
+    },
+    {
+      "id": "A081",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 80,
+      "alphaRank": 386
+    },
+    {
+      "id": "A082",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 81,
+      "alphaRank": 451
+    },
+    {
+      "id": "A083",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "blue",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "clock",
+        "bottomLeft": "hex",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 82,
+      "alphaRank": 182
+    },
+    {
+      "id": "A084",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "purple",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 83,
+      "alphaRank": 241
+    },
+    {
+      "id": "A085",
+      "set": "artifacts",
+      "age": 8,
+      "value": 8,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 84,
+      "alphaRank": 1
+    },
+    {
+      "id": "A086",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "red",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "clock",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 85,
+      "alphaRank": 151
+    },
+    {
+      "id": "A087",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 86,
+      "alphaRank": 679
+    },
+    {
+      "id": "A088",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "yellow",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "clock",
+        "bottomCenter": "hex",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 87,
+      "alphaRank": 519
+    },
+    {
+      "id": "A089",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 88,
+      "alphaRank": 363
+    },
+    {
+      "id": "A090",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "green",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 89,
+      "alphaRank": 465
+    },
+    {
+      "id": "A091",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "green",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 90,
+      "alphaRank": 623
+    },
+    {
+      "id": "A092",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "blue",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "clock",
+        "bottomLeft": "clock",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 91,
+      "alphaRank": 699
+    },
+    {
+      "id": "A093",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "blue",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 92,
+      "alphaRank": 353
+    },
+    {
+      "id": "A094",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 93,
+      "alphaRank": 643
+    },
+    {
+      "id": "A095",
+      "set": "artifacts",
+      "age": 9,
+      "value": 9,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 94,
+      "alphaRank": 371
+    },
+    {
+      "id": "A096",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 95,
+      "alphaRank": 629
+    },
+    {
+      "id": "A097",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "red",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "clock",
+        "bottomLeft": "hex",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 96,
+      "alphaRank": 365
+    },
+    {
+      "id": "A098",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "yellow",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "leaf",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 97,
+      "alphaRank": 174
+    },
+    {
+      "id": "A099",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 98,
+      "alphaRank": 689
+    },
+    {
+      "id": "A100",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "green",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "hex",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 99,
+      "alphaRank": 415
+    },
+    {
+      "id": "A101",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "green",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "clock",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 100,
+      "alphaRank": 553
+    },
+    {
+      "id": "A102",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 101,
+      "alphaRank": 525
+    },
+    {
+      "id": "A103",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "blue",
+      "featuredIcon": "person",
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "person",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 102,
+      "alphaRank": 273
+    },
+    {
+      "id": "A104",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "purple",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 103,
+      "alphaRank": 167
+    },
+    {
+      "id": "A105",
+      "set": "artifacts",
+      "age": 10,
+      "value": 10,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 104,
+      "alphaRank": 176
+    },
+    {
+      "id": "A106",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 105,
+      "alphaRank": 0
+    },
+    {
+      "id": "A107",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "clock",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 106,
+      "alphaRank": 472
+    },
+    {
+      "id": "A108",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "yellow",
+      "featuredIcon": "person",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "person",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 107,
+      "alphaRank": 686
+    },
+    {
+      "id": "A109",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 108,
+      "alphaRank": 632
+    },
+    {
+      "id": "A110",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "green",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "clock",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 109,
+      "alphaRank": 254
+    },
+    {
+      "id": "A111",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "green",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 110,
+      "alphaRank": 540
+    },
+    {
+      "id": "A112",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "blue",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "hex",
+        "bottomCenter": "leaf",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 111,
+      "alphaRank": 252
+    },
+    {
+      "id": "A113",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "blue",
+      "featuredIcon": "person",
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "person",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 112,
+      "alphaRank": 373
+    },
+    {
+      "id": "A114",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 113,
+      "alphaRank": 323
+    },
+    {
+      "id": "A115",
+      "set": "artifacts",
+      "age": 11,
+      "value": 11,
+      "color": "purple",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "compel"
+        }
+      ],
+      "order": 114,
+      "alphaRank": 437
+    }
+  ]
+}

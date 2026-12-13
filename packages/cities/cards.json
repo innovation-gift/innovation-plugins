@@ -1,0 +1,2344 @@
+{
+  "source": {
+    "schemaVersion": "1",
+    "sourceCommit": "071007180f3b6ecff51b8d1626bfb92d0b44c29e"
+  },
+  "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "purple"
+  ],
+  "slots": [
+    "topLeft",
+    "topCenter",
+    "topRight",
+    "bottomLeft",
+    "bottomCenter",
+    "bottomRight"
+  ],
+  "coreIcons": [
+    "bulb",
+    "castle",
+    "clock",
+    "crown",
+    "factory",
+    "food",
+    "leaf",
+    "person"
+  ],
+  "splayVisibleSlots": {
+    "none": [],
+    "left": [
+      "topRight",
+      "bottomRight"
+    ],
+    "right": [
+      "topLeft",
+      "bottomLeft"
+    ],
+    "up": [
+      "bottomLeft",
+      "bottomCenter",
+      "bottomRight"
+    ],
+    "aslant": [
+      "topLeft",
+      "bottomLeft",
+      "bottomCenter",
+      "bottomRight"
+    ]
+  },
+  "cards": [
+    {
+      "id": "C001",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 0,
+      "alphaRank": 38
+    },
+    {
+      "id": "C002",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 1,
+      "alphaRank": 101
+    },
+    {
+      "id": "C003",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "bulb",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "bulb"
+      },
+      "slotSearchIcons": {
+        "topCenter": "bulb"
+      },
+      "effects": [],
+      "order": 2,
+      "alphaRank": 651
+    },
+    {
+      "id": "C004",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "effects": [],
+      "order": 3,
+      "alphaRank": 158
+    },
+    {
+      "id": "C005",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "effects": [],
+      "order": 4,
+      "alphaRank": 346
+    },
+    {
+      "id": "C006",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "effects": [],
+      "order": 5,
+      "alphaRank": 676
+    },
+    {
+      "id": "C007",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "uplift",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 6,
+      "alphaRank": 46
+    },
+    {
+      "id": "C008",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "effects": [],
+      "order": 7,
+      "alphaRank": 312
+    },
+    {
+      "id": "C009",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "effects": [],
+      "order": 8,
+      "alphaRank": 388
+    },
+    {
+      "id": "C010",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "effects": [],
+      "order": 9,
+      "alphaRank": 40
+    },
+    {
+      "id": "C011",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "castle"
+      },
+      "effects": [],
+      "order": 10,
+      "alphaRank": 670
+    },
+    {
+      "id": "C012",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "effects": [],
+      "order": 11,
+      "alphaRank": 701
+    },
+    {
+      "id": "C013",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "castle"
+      },
+      "effects": [],
+      "order": 12,
+      "alphaRank": 202
+    },
+    {
+      "id": "C014",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "effects": [],
+      "order": 13,
+      "alphaRank": 269
+    },
+    {
+      "id": "C015",
+      "set": "cities",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "castle"
+      },
+      "effects": [],
+      "order": 14,
+      "alphaRank": 401
+    },
+    {
+      "id": "C016",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [],
+      "order": 15,
+      "alphaRank": 595
+    },
+    {
+      "id": "C017",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "bonus",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "bonusValue": 4,
+      "effects": [],
+      "order": 16,
+      "alphaRank": 655
+    },
+    {
+      "id": "C018",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "leaf",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "crown",
+        "bottomRight": "bonus"
+      },
+      "slotSearchIcons": {
+        "topCenter": "leaf"
+      },
+      "bonusValue": 2,
+      "effects": [],
+      "order": 17,
+      "alphaRank": 430
+    },
+    {
+      "id": "C019",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "leaf",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "bonus",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "leaf"
+      },
+      "bonusValue": 3,
+      "effects": [],
+      "order": 18,
+      "alphaRank": 641
+    },
+    {
+      "id": "C020",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "crown",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "crown"
+      },
+      "bonusValue": 2,
+      "effects": [],
+      "order": 19,
+      "alphaRank": 372
+    },
+    {
+      "id": "C021",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "castle",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "castle"
+      },
+      "bonusValue": 3,
+      "effects": [],
+      "order": 20,
+      "alphaRank": 420
+    },
+    {
+      "id": "C022",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 2,
+      "effects": [],
+      "order": 21,
+      "alphaRank": 14
+    },
+    {
+      "id": "C023",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 22,
+      "alphaRank": 98
+    },
+    {
+      "id": "C024",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "uplift",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "leaf",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 2,
+      "effects": [],
+      "order": 23,
+      "alphaRank": 354
+    },
+    {
+      "id": "C025",
+      "set": "cities",
+      "age": 2,
+      "value": 2,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bulb",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "castle"
+      },
+      "slotSearchIcons": {
+        "topCenter": "bulb"
+      },
+      "bonusValue": 2,
+      "effects": [],
+      "order": 24,
+      "alphaRank": 522
+    },
+    {
+      "id": "C026",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "crown",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 4,
+      "effects": [],
+      "order": 25,
+      "alphaRank": 55
+    },
+    {
+      "id": "C027",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 26,
+      "alphaRank": 166
+    },
+    {
+      "id": "C028",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 27,
+      "alphaRank": 308
+    },
+    {
+      "id": "C029",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [],
+      "order": 28,
+      "alphaRank": 324
+    },
+    {
+      "id": "C030",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "bulb",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 3,
+      "effects": [],
+      "order": 29,
+      "alphaRank": 48
+    },
+    {
+      "id": "C031",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 30,
+      "alphaRank": 680
+    },
+    {
+      "id": "C032",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 31,
+      "alphaRank": 142
+    },
+    {
+      "id": "C033",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "uplift",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "castle"
+      },
+      "effects": [],
+      "order": 32,
+      "alphaRank": 266
+    },
+    {
+      "id": "C034",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "bonus",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 3,
+      "effects": [],
+      "order": 33,
+      "alphaRank": 138
+    },
+    {
+      "id": "C035",
+      "set": "cities",
+      "age": 3,
+      "value": 3,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "leaf",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "leaf"
+      },
+      "slotSearchIcons": {
+        "topCenter": "leaf"
+      },
+      "bonusValue": 5,
+      "effects": [],
+      "order": 34,
+      "alphaRank": 384
+    },
+    {
+      "id": "C036",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "uplift",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 35,
+      "alphaRank": 397
+    },
+    {
+      "id": "C037",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "bonus",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 4,
+      "effects": [],
+      "order": 36,
+      "alphaRank": 640
+    },
+    {
+      "id": "C038",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "castle",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 37,
+      "alphaRank": 65
+    },
+    {
+      "id": "C039",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "plus",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 38,
+      "alphaRank": 348
+    },
+    {
+      "id": "C040",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "leaf",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "slotSearchIcons": {
+        "topCenter": "leaf"
+      },
+      "bonusValue": 5,
+      "effects": [],
+      "order": 39,
+      "alphaRank": 90
+    },
+    {
+      "id": "C041",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 4,
+      "effects": [],
+      "order": 40,
+      "alphaRank": 366
+    },
+    {
+      "id": "C042",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "plus",
+        "bottomRight": "factory"
+      },
+      "effects": [],
+      "order": 41,
+      "alphaRank": 231
+    },
+    {
+      "id": "C043",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 42,
+      "alphaRank": 360
+    },
+    {
+      "id": "C044",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "splay_left",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 4,
+      "effects": [],
+      "order": 43,
+      "alphaRank": 226
+    },
+    {
+      "id": "C045",
+      "set": "cities",
+      "age": 4,
+      "value": 4,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 44,
+      "alphaRank": 560
+    },
+    {
+      "id": "C046",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 5,
+      "effects": [],
+      "order": 45,
+      "alphaRank": 16
+    },
+    {
+      "id": "C047",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 46,
+      "alphaRank": 704
+    },
+    {
+      "id": "C048",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "crown",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "leaf"
+      },
+      "slotSearchIcons": {
+        "topCenter": "crown"
+      },
+      "bonusValue": 7,
+      "effects": [],
+      "order": 47,
+      "alphaRank": 276
+    },
+    {
+      "id": "C049",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "bulb",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "slotSearchIcons": {
+        "topCenter": "bulb"
+      },
+      "effects": [],
+      "order": 48,
+      "alphaRank": 441
+    },
+    {
+      "id": "C050",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "uplift",
+        "bottomRight": "castle"
+      },
+      "effects": [],
+      "order": 49,
+      "alphaRank": 23
+    },
+    {
+      "id": "C051",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "bonus",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 5,
+      "effects": [],
+      "order": 50,
+      "alphaRank": 606
+    },
+    {
+      "id": "C052",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "plus",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 51,
+      "alphaRank": 78
+    },
+    {
+      "id": "C053",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "plus",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 52,
+      "alphaRank": 421
+    },
+    {
+      "id": "C054",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "factory",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 5,
+      "effects": [],
+      "order": 53,
+      "alphaRank": 242
+    },
+    {
+      "id": "C055",
+      "set": "cities",
+      "age": 5,
+      "value": 5,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "clock",
+        "bottomRight": "castle"
+      },
+      "effects": [],
+      "order": 54,
+      "alphaRank": 657
+    },
+    {
+      "id": "C056",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "plus",
+        "bottomRight": "clock"
+      },
+      "effects": [],
+      "order": 55,
+      "alphaRank": 464
+    },
+    {
+      "id": "C057",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "splay_right",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 56,
+      "alphaRank": 634
+    },
+    {
+      "id": "C058",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "splay_right",
+        "bottomRight": "factory"
+      },
+      "effects": [],
+      "order": 57,
+      "alphaRank": 179
+    },
+    {
+      "id": "C059",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "clock",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 7,
+      "effects": [],
+      "order": 58,
+      "alphaRank": 450
+    },
+    {
+      "id": "C060",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "splay_right",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 6,
+      "effects": [],
+      "order": 59,
+      "alphaRank": 77
+    },
+    {
+      "id": "C061",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "factory",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 7,
+      "effects": [],
+      "order": 60,
+      "alphaRank": 512
+    },
+    {
+      "id": "C062",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "splay_right",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 61,
+      "alphaRank": 69
+    },
+    {
+      "id": "C063",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "plus",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 62,
+      "alphaRank": 185
+    },
+    {
+      "id": "C064",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "uplift",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 63,
+      "alphaRank": 427
+    },
+    {
+      "id": "C065",
+      "set": "cities",
+      "age": 6,
+      "value": 6,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "splay_right",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bonus",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 6,
+      "effects": [],
+      "order": 64,
+      "alphaRank": 681
+    },
+    {
+      "id": "C066",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "splay_right",
+        "bottomRight": "factory"
+      },
+      "effects": [],
+      "order": 65,
+      "alphaRank": 356
+    },
+    {
+      "id": "C067",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "plus",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 66,
+      "alphaRank": 405
+    },
+    {
+      "id": "C068",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "leaf",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 7,
+      "effects": [],
+      "order": 67,
+      "alphaRank": 387
+    },
+    {
+      "id": "C069",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "splay_right",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 68,
+      "alphaRank": 598
+    },
+    {
+      "id": "C070",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "splay_right",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "uplift",
+        "bottomRight": "clock"
+      },
+      "effects": [],
+      "order": 69,
+      "alphaRank": 349
+    },
+    {
+      "id": "C071",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "clock",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 7,
+      "effects": [],
+      "order": 70,
+      "alphaRank": 661
+    },
+    {
+      "id": "C072",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "bulb",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 7,
+      "effects": [],
+      "order": 71,
+      "alphaRank": 317
+    },
+    {
+      "id": "C073",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "splay_right",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "plus",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 72,
+      "alphaRank": 413
+    },
+    {
+      "id": "C074",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bonus",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 9,
+      "effects": [],
+      "order": 73,
+      "alphaRank": 536
+    },
+    {
+      "id": "C075",
+      "set": "cities",
+      "age": 7,
+      "value": 7,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "flag",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "splay_right",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 74,
+      "alphaRank": 683
+    },
+    {
+      "id": "C076",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "fountain",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "clock",
+        "bottomRight": "factory"
+      },
+      "effects": [],
+      "order": 75,
+      "alphaRank": 333
+    },
+    {
+      "id": "C077",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "bonus",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 9,
+      "effects": [],
+      "order": 76,
+      "alphaRank": 351
+    },
+    {
+      "id": "C078",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "clock",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 8,
+      "effects": [],
+      "order": 77,
+      "alphaRank": 108
+    },
+    {
+      "id": "C079",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "fountain",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 78,
+      "alphaRank": 561
+    },
+    {
+      "id": "C080",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [],
+      "order": 79,
+      "alphaRank": 262
+    },
+    {
+      "id": "C081",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 8,
+      "effects": [],
+      "order": 80,
+      "alphaRank": 624
+    },
+    {
+      "id": "C082",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "uplift",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 81,
+      "alphaRank": 110
+    },
+    {
+      "id": "C083",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "plus",
+        "bottomRight": "factory"
+      },
+      "effects": [],
+      "order": 82,
+      "alphaRank": 334
+    },
+    {
+      "id": "C084",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "bonus",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 9,
+      "effects": [],
+      "order": 83,
+      "alphaRank": 83
+    },
+    {
+      "id": "C085",
+      "set": "cities",
+      "age": 8,
+      "value": 8,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "plus",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 84,
+      "alphaRank": 678
+    },
+    {
+      "id": "C086",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "splay_up",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "plus",
+        "bottomRight": "clock"
+      },
+      "effects": [],
+      "order": 85,
+      "alphaRank": 157
+    },
+    {
+      "id": "C087",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "bonus",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 10,
+      "effects": [],
+      "order": 86,
+      "alphaRank": 461
+    },
+    {
+      "id": "C088",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "splay_up",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "plus",
+        "bottomRight": "clock"
+      },
+      "effects": [],
+      "order": 87,
+      "alphaRank": 256
+    },
+    {
+      "id": "C089",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "bonus",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 9,
+      "effects": [],
+      "order": 88,
+      "alphaRank": 394
+    },
+    {
+      "id": "C090",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "clock",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 9,
+      "effects": [],
+      "order": 89,
+      "alphaRank": 541
+    },
+    {
+      "id": "C091",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "fountain",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "splay_up",
+        "bottomRight": "crown"
+      },
+      "effects": [],
+      "order": 90,
+      "alphaRank": 621
+    },
+    {
+      "id": "C092",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "bonus",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 10,
+      "effects": [],
+      "order": 91,
+      "alphaRank": 286
+    },
+    {
+      "id": "C093",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "clock",
+        "topCenter": "fountain",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "splay_up",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 92,
+      "alphaRank": 626
+    },
+    {
+      "id": "C094",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "splay_up",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "uplift",
+        "bottomRight": "factory"
+      },
+      "effects": [],
+      "order": 93,
+      "alphaRank": 283
+    },
+    {
+      "id": "C095",
+      "set": "cities",
+      "age": 9,
+      "value": 9,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "fountain",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "junk",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 94,
+      "alphaRank": 408
+    },
+    {
+      "id": "C096",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "splay_up",
+        "bottomRight": "person"
+      },
+      "effects": [],
+      "order": 95,
+      "alphaRank": 557
+    },
+    {
+      "id": "C097",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "factory",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 10,
+      "effects": [],
+      "order": 96,
+      "alphaRank": 576
+    },
+    {
+      "id": "C098",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "splay_up",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 97,
+      "alphaRank": 141
+    },
+    {
+      "id": "C099",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "clock",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 10,
+      "effects": [],
+      "order": 98,
+      "alphaRank": 178
+    },
+    {
+      "id": "C100",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "clock",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "bonus",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 11,
+      "effects": [],
+      "order": 99,
+      "alphaRank": 52
+    },
+    {
+      "id": "C101",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "splay_up",
+        "bottomRight": "clock"
+      },
+      "effects": [],
+      "order": 100,
+      "alphaRank": 635
+    },
+    {
+      "id": "C102",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "plus",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 10,
+      "effects": [],
+      "order": 101,
+      "alphaRank": 39
+    },
+    {
+      "id": "C103",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "splay_up",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 102,
+      "alphaRank": 51
+    },
+    {
+      "id": "C104",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "junk",
+        "topRight": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "factory",
+        "bottomRight": "factory"
+      },
+      "effects": [],
+      "order": 103,
+      "alphaRank": 82
+    },
+    {
+      "id": "C105",
+      "set": "cities",
+      "age": 10,
+      "value": 10,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "splay_up",
+        "bottomRight": "bulb"
+      },
+      "effects": [],
+      "order": 104,
+      "alphaRank": 335
+    },
+    {
+      "id": "C106",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "fountain",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "fountain",
+        "bottomRight": "factory"
+      },
+      "effects": [],
+      "order": 105,
+      "alphaRank": 257
+    },
+    {
+      "id": "C107",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "clock",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "bulb",
+        "bottomRight": "clock"
+      },
+      "bonusValue": 11,
+      "effects": [],
+      "order": 106,
+      "alphaRank": 682
+    },
+    {
+      "id": "C108",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "fountain",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "fountain",
+        "bottomRight": "leaf"
+      },
+      "effects": [],
+      "order": 107,
+      "alphaRank": 419
+    },
+    {
+      "id": "C109",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "bonusValue": 11,
+      "effects": [],
+      "order": 108,
+      "alphaRank": 567
+    },
+    {
+      "id": "C110",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "crown",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 11,
+      "effects": [],
+      "order": 109,
+      "alphaRank": 66
+    },
+    {
+      "id": "C111",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "clock",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 12,
+      "effects": [],
+      "order": 110,
+      "alphaRank": 513
+    },
+    {
+      "id": "C112",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "fountain",
+        "topRight": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "fountain",
+        "bottomRight": "clock"
+      },
+      "effects": [],
+      "order": 111,
+      "alphaRank": 481
+    },
+    {
+      "id": "C113",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "bonus",
+        "bottomRight": "person"
+      },
+      "bonusValue": 11,
+      "effects": [],
+      "order": 112,
+      "alphaRank": 547
+    },
+    {
+      "id": "C114",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "topCenter": "bonus",
+        "topRight": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "bonus",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 11,
+      "effects": [],
+      "order": 113,
+      "alphaRank": 81
+    },
+    {
+      "id": "C115",
+      "set": "cities",
+      "age": 11,
+      "value": 11,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "topCenter": "unsplay",
+        "topRight": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "bonus",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 11,
+      "effects": [],
+      "order": 114,
+      "alphaRank": 343
+    }
+  ]
+}

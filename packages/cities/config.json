@@ -1,0 +1,17 @@
+{
+  "endorse": {
+    "enabled": true,
+    "maxPerTurn": 1
+  },
+  "achievements": {
+    "flagsAndFountainsCount": true,
+    "special": [
+      "cities-tradition",
+      "cities-repute",
+      "cities-fame",
+      "cities-glory",
+      "cities-victory"
+    ]
+  },
+  "achievementTargetDelta": 1
+}

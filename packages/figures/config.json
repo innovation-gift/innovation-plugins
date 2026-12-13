@@ -1,0 +1,12 @@
+{
+  "achievementTargetDelta": 1,
+  "includeAge0": false,
+  "dogma": {
+    "modifiers": {
+      "exclusive": true
+    }
+  },
+  "auspice": {
+    "mode": "replace_with_person"
+  }
+}

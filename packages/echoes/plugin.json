@@ -1,0 +1,48 @@
+{
+  "id": "echoes",
+  "version": "0.1.0",
+  "engineApi": "^0.1",
+  "requires": ["base"],
+  "zones": [
+    { "id": "echoesDeck", "owner": "shared", "keyed": true, "cards": "none", "count": "all" },
+    {
+      "id": "forecast",
+      "owner": "seat",
+      "keyed": false,
+      "cards": "owner",
+      "count": "all",
+      "backInfo": "all",
+      "backFields": ["age", "set"]
+    }
+  ],
+  "ops": [
+    { "id": "echoesPrepareSupply", "handler": "opEchoesPrepareSupply" },
+    { "id": "foreshadow", "handler": "opForeshadow" },
+    { "id": "drawAndForeshadow", "handler": "opDrawAndForeshadow" },
+    { "id": "foreseenDogma", "handler": "opForeseenDogma" },
+    { "id": "echoesClearForecast", "handler": "opEchoesClearForecast" }
+  ],
+  "queries": [
+    { "id": "echoes.forecastLimit", "handler": "qForecastLimit" },
+    { "id": "echoes.visibleBonuses", "handler": "qVisibleBonuses" },
+    { "id": "echoes.visibleBonusPoints", "handler": "qVisibleBonusPoints" },
+    { "id": "echoes.orderedDecksForAge", "handler": "qOrderedDecksForAge" }
+  ],
+  "overrides": [
+    { "slot": "setup.deal", "handler": "slotSetupDeal" },
+    { "slot": "draw.selectDeck", "handler": "slotDrawSelectDeck" }
+  ],
+  "modifiers": [
+    { "id": "echoes.deckForCard", "query": "base.deckForCard", "handler": "modDeckForCard" },
+    { "id": "echoes.decksForAge", "query": "base.decksForAge", "handler": "modDecksForAge" },
+    { "id": "echoes.achievementTarget", "query": "base.achievementTarget", "handler": "modAchievementTarget" },
+    { "id": "echoes.bonusScore", "query": "base.scoreTotal", "handler": "modBonusScore" }
+  ],
+  "hooks": [
+    { "id": "echoes.supply", "point": "prepareSupply", "handler": "onPrepareSupply" },
+    { "id": "echoes.onEliminate", "point": "onEliminate", "handler": "onEliminate" },
+    { "id": "echoes.specialCheck", "point": "specialCheck", "handler": "onSpecialCheck" },
+    { "id": "echoes.echoFrames", "point": "dogmaBuildFrames", "handler": "onDogmaBuildFrames" },
+    { "id": "echoes.promote", "point": "meldTriggers", "handler": "onMeldPromote" }
+  ]
+}

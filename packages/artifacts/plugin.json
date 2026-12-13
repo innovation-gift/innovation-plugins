@@ -1,0 +1,75 @@
+{
+  "id": "artifacts",
+  "version": "0.1.0",
+  "engineApi": "^0.1",
+  "requires": ["base"],
+  "zones": [
+    { "id": "artifactsDeck", "owner": "shared", "keyed": true, "cards": "none", "count": "all" },
+    { "id": "display", "owner": "seat", "keyed": false, "cards": "all", "count": "all" },
+    { "id": "museum", "owner": "seat", "keyed": false, "cards": "all", "count": "all" },
+    { "id": "martianStashPublic", "owner": "seat", "keyed": true, "cards": "all", "count": "all" },
+    { "id": "martianStashOwner", "owner": "seat", "keyed": true, "cards": "owner", "count": "all" },
+    { "id": "martianStashHidden", "owner": "seat", "keyed": true, "cards": "none", "count": "all" }
+  ],
+  "store": [
+    { "id": "museumSupply", "scope": "shared", "visibility": "all", "initial": 5 },
+    { "id": "museumMarkersTotal", "scope": "shared", "visibility": "all", "initial": 5 },
+    { "id": "museumClaimSeq", "scope": "shared", "visibility": "all", "initial": 0 },
+    { "id": "claimedMuseums", "scope": "seat", "visibility": "all", "initial": [] },
+    { "id": "showcaseDoneThisTurn", "scope": "shared", "visibility": "all", "initial": false },
+    { "id": "actionsTakenThisTurn", "scope": "shared", "visibility": "all", "initial": 0 },
+    { "id": "martianStack", "scope": "shared", "visibility": "none", "initial": [] }
+  ],
+  "ops": [
+    { "id": "artifactsPrepareSupply", "handler": "opArtifactsPrepareSupply" },
+    { "id": "artifactsDig", "handler": "opArtifactsDig" },
+    { "id": "artifactsSeize", "handler": "opArtifactsSeize" },
+    { "id": "artifactsMarkShowcaseDone", "handler": "opArtifactsMarkShowcaseDone" },
+    { "id": "artifactsResetTurnFlags", "handler": "opArtifactsResetTurnFlags" },
+    { "id": "artifactsIncActionsTaken", "handler": "opArtifactsIncActionsTaken" },
+    { "id": "artifactsRotateDisplay", "handler": "opArtifactsRotateDisplay" },
+    { "id": "artifactsClaimMuseum", "handler": "opArtifactsClaimMuseum" },
+    { "id": "artifactsResetMuseumSupply", "handler": "opArtifactsResetMuseumSupply" },
+    { "id": "artifactsRestoreMuseumMarker", "handler": "opArtifactsRestoreMuseumMarker" },
+    { "id": "artifactsRollbackMuseumMarker", "handler": "opArtifactsRollbackMuseumMarker" },
+    { "id": "artifactsClearEliminated", "handler": "opArtifactsClearEliminated" },
+    { "id": "startMartianSubGame", "handler": "opStartMartianSubGame" },
+    { "id": "resolveMartianSubGame", "handler": "opResolveMartianSubGame" }
+  ],
+  "actions": [
+    { "id": "showcase", "handler": "actShowcase", "validate": "valShowcase" }
+  ],
+  "legal": "legal",
+  "queries": [
+    { "id": "artifacts.museumCount", "handler": "qMuseumCount" },
+    { "id": "artifacts.isShowcasePending", "handler": "qIsShowcasePending" }
+  ],
+  "modifiers": [
+    { "id": "artifacts.deckForCard", "query": "base.deckForCard", "handler": "modDeckForCard" },
+    { "id": "artifacts.decksForAge", "query": "base.decksForAge", "handler": "modDecksForAge" },
+    { "id": "artifacts.achievementTarget", "query": "base.achievementTarget", "handler": "modAchievementTarget" },
+    { "id": "artifacts.museumAchievements", "query": "base.achievementCount", "handler": "modMuseumAchievements" },
+    { "id": "artifacts.displayIcons", "query": "base.iconCount", "handler": "modDisplayIcons" }
+  ],
+  "hooks": [
+    { "id": "artifacts.supply", "point": "prepareSupply", "handler": "onPrepareSupply" },
+    { "id": "artifacts.turnStart", "point": "turnStart", "handler": "onTurnStart" },
+    { "id": "artifacts.dig", "point": "meldTriggers", "handler": "onMeldDig" },
+    { "id": "artifacts.compelFrames", "point": "dogmaBuildFrames", "handler": "onDogmaBuildFrames" },
+    { "id": "artifacts.showcaseGate", "point": "legalFilter", "handler": "onLegalFilter" },
+    { "id": "artifacts.onEliminate", "point": "onEliminate", "handler": "onEliminate" },
+    { "id": "artifacts.martianVictory", "point": "victoryCheck", "handler": "onVictoryCheck" }
+  ],
+  "interceptors": [
+    { "id": "artifacts.trackSpendAction", "op": "spendAction", "stage": "after", "handler": "afterSpendAction" }
+  ],
+  "actionInterceptors": [
+    {
+      "id": "artifacts.meldFromMuseum",
+      "action": "meld",
+      "stage": "instead",
+      "handler": "intMeldFromMuseum",
+      "validate": "valMeldFromMuseum"
+    }
+  ]
+}

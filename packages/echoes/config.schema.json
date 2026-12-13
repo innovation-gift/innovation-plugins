@@ -1,0 +1,65 @@
+{
+  "type": "object",
+  "required": ["forecast", "setup", "draw", "achievements", "achievementTargetDelta"],
+  "additionalProperties": false,
+  "properties": {
+    "forecast": {
+      "type": "object",
+      "required": ["capacityBySplay", "promoteMandatory", "foreseenDogmaOptional"],
+      "additionalProperties": false,
+      "properties": {
+        "capacityBySplay": {
+          "type": "object",
+          "required": ["none", "left", "right", "up", "aslant"],
+          "additionalProperties": false,
+          "properties": {
+            "none": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "left": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "right": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "up": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "aslant": { "type": "integer", "minimum": 0, "maximum": 20 }
+          }
+        },
+        "promoteMandatory": { "type": "boolean" },
+        "foreseenDogmaOptional": { "type": "boolean" }
+      }
+    },
+    "setup": {
+      "type": "object",
+      "required": ["dealEchoesAge1"],
+      "additionalProperties": false,
+      "properties": {
+        "dealEchoesAge1": { "type": "integer", "minimum": 0, "maximum": 4 }
+      }
+    },
+    "draw": {
+      "type": "object",
+      "required": ["deckOrder"],
+      "additionalProperties": false,
+      "properties": {
+        "deckOrder": { "enum": ["echoes_first", "base_first"] }
+      }
+    },
+    "achievements": {
+      "type": "object",
+      "required": ["special"],
+      "additionalProperties": false,
+      "properties": {
+        "special": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "echoes-supremacy",
+              "echoes-destiny",
+              "echoes-wealth",
+              "echoes-heritage",
+              "echoes-history"
+            ]
+          }
+        }
+      }
+    },
+    "achievementTargetDelta": { "type": "integer", "minimum": 0, "maximum": 5 }
+  }
+}

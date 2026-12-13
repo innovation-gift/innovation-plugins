@@ -1,0 +1,154 @@
+{
+  "id": "figures",
+  "version": "0.1.0",
+  "engineApi": "^0.1",
+  "requires": ["base"],
+  "zones": [
+    { "id": "figuresDeck", "owner": "shared", "keyed": true, "cards": "none", "count": "all" }
+  ],
+  "store": [
+    {
+      "id": "decrees",
+      "scope": "shared",
+      "visibility": "all",
+      "initial": {
+        "figures-war": null,
+        "figures-trade": null,
+        "figures-expansion": null,
+        "figures-rivalry": null,
+        "figures-advancement": null
+      }
+    },
+    { "id": "age0Introduced", "scope": "shared", "visibility": "all", "initial": false },
+    { "id": "actionsStartedThisTurn", "scope": "shared", "visibility": "all", "initial": 0 },
+    { "id": "actionsCompletedThisTurn", "scope": "shared", "visibility": "all", "initial": 0 },
+    { "id": "tuckedThisTurn", "scope": "seat", "visibility": "all", "initial": 0 },
+    { "id": "scoredThisTurn", "scope": "seat", "visibility": "all", "initial": 0 },
+    { "id": "karmaGuard", "scope": "shared", "visibility": "none", "initial": { "depth": 0, "writes": 0 } },
+    {
+      "id": "dogmaContext",
+      "scope": "shared",
+      "visibility": "none",
+      "initial": { "stack": [], "writes": 0 }
+    },
+    {
+      "id": "f106PendingDraws",
+      "scope": "shared",
+      "visibility": "none",
+      "initial": { "stack": [], "writes": 0 }
+    },
+    { "id": "subGameStack", "scope": "shared", "visibility": "none", "initial": [] }
+  ],
+  "ops": [
+    { "id": "figuresPrepareSupply", "handler": "opFiguresPrepareSupply" },
+    { "id": "introduceAge0Deck", "handler": "opIntroduceAge0Deck" },
+    { "id": "figuresShuffleDeck", "handler": "opFiguresShuffleDeck" },
+    { "id": "issueDecree", "handler": "opIssueDecree" },
+    { "id": "figuresReturnEliminatedDecrees", "handler": "opFiguresReturnEliminatedDecrees" },
+    { "id": "figuresEnterKarma", "handler": "opFiguresEnterKarma" },
+    { "id": "figuresExitKarma", "handler": "opFiguresExitKarma" },
+    { "id": "figuresPushDogmaContext", "handler": "opFiguresPushDogmaContext" },
+    { "id": "figuresPopDogmaContext", "handler": "opFiguresPopDogmaContext" },
+    { "id": "figuresPushF106Draw", "handler": "opFiguresPushF106Draw" },
+    { "id": "figuresPopF106Draw", "handler": "opFiguresPopF106Draw" },
+    { "id": "figuresResetTurnState", "handler": "opFiguresResetTurnState" },
+    { "id": "figuresIncActionsStarted", "handler": "opFiguresIncActionsStarted" },
+    { "id": "figuresCompleteAction", "handler": "opFiguresCompleteAction" },
+    { "id": "figuresIncTucked", "handler": "opFiguresIncTucked" },
+    { "id": "figuresIncScored", "handler": "opFiguresIncScored" },
+    { "id": "figuresSubGamePush", "handler": "opFiguresSubGamePush" },
+    { "id": "figuresSubGamePop", "handler": "opFiguresSubGamePop" }
+  ],
+  "actions": [
+    { "id": "decree", "handler": "actDecree", "validate": "valDecree" }
+  ],
+  "legal": "legal",
+  "overrides": [
+    { "slot": "dogma.eligibility", "handler": "slotDogmaEligibility" }
+  ],
+  "queries": [
+    { "id": "figures.dogmaModifiersExclusive", "handler": "qDogmaModifiersExclusive" },
+    { "id": "figures.canAuspice", "handler": "qCanAuspice" },
+    { "id": "figures.decrees", "handler": "qDecrees" }
+  ],
+  "modifiers": [
+    { "id": "figures.deckForCard", "query": "base.deckForCard", "handler": "modDeckForCard" },
+    { "id": "figures.decksForAge", "query": "base.decksForAge", "handler": "modDecksForAge" },
+    { "id": "figures.achievementTarget", "query": "base.achievementTarget", "handler": "modAchievementTarget" },
+    { "id": "figures.modScoreTotal", "query": "base.scoreTotal", "handler": "modScoreTotal" },
+    { "id": "figures.modIconCount", "query": "base.iconCount", "handler": "modIconCount" },
+    { "id": "figures.modAchievementCount", "query": "base.achievementCount", "handler": "modAchievementCount" },
+    { "id": "figures.modAchieveMaxAge", "query": "base.achieveMaxAge", "handler": "modAchieveMaxAge" },
+    { "id": "figures.modAchieveCost", "query": "base.achieveCost", "handler": "modAchieveCost" },
+    {
+      "id": "figures.modSpecialAchievementDelta",
+      "query": "base.specialAchievementDelta",
+      "handler": "modSpecialAchievementDelta"
+    },
+    { "id": "figures.modEffectiveHand", "query": "base.effectiveHand", "handler": "modEffectiveHand" },
+    { "id": "figures.modBookkeepingChanges", "query": "base.bookkeepingChanges", "handler": "modBookkeepingChanges" }
+  ],
+  "hooks": [
+    { "id": "figures.supply", "point": "prepareSupply", "handler": "onPrepareSupply" },
+    { "id": "figures.turnStart", "point": "turnStart", "handler": "onTurnStart" },
+    { "id": "figures.whenMeld", "point": "meldTriggers", "handler": "onWhenMeld" },
+    { "id": "figures.beforeDogma", "point": "beforeDogma", "handler": "onBeforeDogma" },
+    { "id": "figures.auspiceAndKarmas", "point": "beforeSharingEligibility", "handler": "onBeforeSharingEligibility" },
+    { "id": "figures.beforeDemandAgainst", "point": "beforeDemandAgainst", "handler": "onBeforeDemandAgainst" },
+    { "id": "figures.beforeExecuteEffect", "point": "beforeExecuteEffect", "handler": "onBeforeExecuteEffect" },
+    { "id": "figures.afterExecuteRepeats", "point": "afterExecuteRepeats", "handler": "onAfterExecuteRepeats" },
+    { "id": "figures.afterDogma", "point": "afterDogma", "handler": "onAfterDogma" },
+    { "id": "figures.afterAction", "point": "afterAction", "handler": "onAfterAction" },
+    { "id": "figures.onEliminate", "point": "onEliminate", "handler": "onEliminate" },
+    { "id": "figures.victoryCheck", "point": "victoryCheck", "handler": "onVictoryCheck" },
+    {
+      "id": "figures.sharedHandVisibility",
+      "point": "visibility",
+      "zones": ["hand"],
+      "handler": "onSharedHandVisibility"
+    }
+  ],
+  "interceptors": [
+    { "id": "figures.intDraw", "op": "draw", "stage": "instead", "handler": "intOpDraw" },
+    { "id": "figures.intMeld", "op": "meld", "stage": "instead", "handler": "intOpMeld" },
+    { "id": "figures.intTuck", "op": "tuck", "stage": "instead", "handler": "intOpTuck" },
+    { "id": "figures.intScore", "op": "score", "stage": "instead", "handler": "intOpScore" },
+    { "id": "figures.intReturn", "op": "return", "stage": "instead", "handler": "intOpReturn" },
+    { "id": "figures.intTransfer", "op": "transfer", "stage": "instead", "handler": "intOpTransfer" },
+    { "id": "figures.intJunk", "op": "junk", "stage": "instead", "handler": "intOpJunk" },
+    { "id": "figures.intSplay", "op": "splay", "stage": "instead", "handler": "intOpSplay" },
+    { "id": "figures.intExchange", "op": "exchange", "stage": "instead", "handler": "intOpExchange" },
+    { "id": "figures.intAchieve", "op": "achieve", "stage": "instead", "handler": "intOpAchieve" },
+    { "id": "figures.intAchieveCard", "op": "achieveCard", "stage": "instead", "handler": "intOpAchieveCard" },
+    { "id": "figures.afterSpendAction", "op": "spendAction", "stage": "after", "handler": "afterSpendAction" },
+    { "id": "figures.afterTuck", "op": "tuck", "stage": "after", "handler": "afterTuck" },
+    { "id": "figures.afterScore", "op": "score", "stage": "after", "handler": "afterScore" },
+    { "id": "figures.afterAchieve", "op": "achieve", "stage": "after", "handler": "afterAchieve" },
+    { "id": "figures.afterAchieveCard", "op": "achieveCard", "stage": "after", "handler": "afterAchieveCard" },
+    { "id": "figures.afterSubGameBegin", "op": "subGameBegin", "stage": "after", "handler": "afterSubGameBegin" },
+    { "id": "figures.afterSubGameEnd", "op": "subGameEnd", "stage": "after", "handler": "afterSubGameEnd" }
+  ],
+  "actionInterceptors": [
+    {
+      "id": "figures.auspiceDogma",
+      "action": "dogma",
+      "stage": "instead",
+      "handler": "intAuspiceDogma",
+      "validate": "valAuspiceDogma"
+    },
+    {
+      "id": "figures.achieveFromBoard",
+      "action": "achieve",
+      "stage": "instead",
+      "handler": "intAchieveFromBoard",
+      "validate": "valAchieveFromBoard"
+    },
+    {
+      "id": "figures.meldFromSharedHand",
+      "action": "meld",
+      "stage": "instead",
+      "handler": "intMeldFromSharedHand",
+      "validate": "valMeldFromSharedHand"
+    }
+  ]
+}

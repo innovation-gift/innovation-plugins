@@ -23,6 +23,7 @@ jobs:
       - working-directory: innovation-plugins
         run: |
           bun install --frozen-lockfile
+          bun run hash:check
           bun run build
           bun run typecheck
           CATALOG_OPTIONAL=1 bun test

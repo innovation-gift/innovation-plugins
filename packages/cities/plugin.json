@@ -1,0 +1,50 @@
+{
+  "id": "cities",
+  "version": "0.1.0",
+  "engineApi": "^0.1",
+  "requires": ["base"],
+  "zones": [
+    { "id": "citiesDeck", "owner": "shared", "keyed": true, "cards": "none", "count": "all" }
+  ],
+  "store": [
+    { "id": "endorsedThisTurn", "scope": "shared", "visibility": "all", "initial": 0 }
+  ],
+  "ops": [
+    { "id": "citiesPrepareSupply", "handler": "opCitiesPrepareSupply" },
+    { "id": "citiesDrawCity", "handler": "opCitiesDrawCity" },
+    { "id": "citySearch", "handler": "opCitySearch" },
+    { "id": "citiesMarkEndorsed", "handler": "opCitiesMarkEndorsed" },
+    { "id": "citiesResetEndorse", "handler": "opCitiesResetEndorse" }
+  ],
+  "legal": "legal",
+  "queries": [
+    { "id": "cities.flagFountainCount", "handler": "qFlagFountainCount" }
+  ],
+  "modifiers": [
+    { "id": "cities.deckForCard", "query": "base.deckForCard", "handler": "modDeckForCard" },
+    { "id": "cities.decksForAge", "query": "base.decksForAge", "handler": "modDecksForAge" },
+    { "id": "cities.achievementTarget", "query": "base.achievementTarget", "handler": "modAchievementTarget" },
+    { "id": "cities.bonusScore", "query": "base.scoreTotal", "handler": "modBonusScore" },
+    { "id": "cities.flagFountainAchievements", "query": "base.achievementCount", "handler": "modFlagFountainAchievements" }
+  ],
+  "hooks": [
+    { "id": "cities.supply", "point": "prepareSupply", "handler": "onPrepareSupply" },
+    { "id": "cities.turnStart", "point": "turnStart", "handler": "onTurnStart" },
+    { "id": "cities.icon", "point": "meldTriggers", "handler": "onMeldIcon" },
+    { "id": "cities.draw", "point": "meldTriggers", "handler": "onMeldDraw" },
+    { "id": "cities.endorseFrames", "point": "dogmaBuildFrames", "handler": "onDogmaBuildFrames" }
+  ],
+  "interceptors": [
+    { "id": "cities.splayDraw", "op": "splay", "stage": "after", "handler": "afterSplay" },
+    { "id": "cities.junkAchievements", "op": "junk", "stage": "after", "handler": "afterJunk" }
+  ],
+  "actionInterceptors": [
+    {
+      "id": "cities.endorseDogma",
+      "action": "dogma",
+      "stage": "instead",
+      "handler": "intEndorseDogma",
+      "validate": "valEndorseDogma"
+    }
+  ]
+}

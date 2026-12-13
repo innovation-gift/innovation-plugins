@@ -1,0 +1,84 @@
+{
+  "$comment": "Schema of packages/base/config.json, in the kernel's JSON-Schema subset (type, enum, minimum, maximum, required, properties, additionalProperties, patternProperties, items, uniqueItems). Ranges follow the legacy rule settings; cross-field rules (players.min <= players.max) are checked by the setup handler.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["players", "ages", "setup", "turn", "achievements", "dogma", "victory"],
+  "properties": {
+    "players": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max"],
+      "properties": {
+        "min": { "type": "integer", "minimum": 2, "maximum": 5 },
+        "max": { "type": "integer", "minimum": 2, "maximum": 5 }
+      }
+    },
+    "ages": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["max"],
+      "properties": {
+        "max": { "type": "integer", "minimum": 1, "maximum": 11 }
+      }
+    },
+    "setup": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["startingHandSize", "firstPlayerRule"],
+      "properties": {
+        "startingHandSize": { "type": "integer", "minimum": 2, "maximum": 4 },
+        "firstPlayerRule": { "enum": ["alphabetical", "random", "host_first"] }
+      }
+    },
+    "turn": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["actionsPerTurn", "firstTurnActionRule"],
+      "properties": {
+        "actionsPerTurn": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "firstTurnActionRule": { "enum": ["official", "always_one", "two_actions"] }
+      }
+    },
+    "achievements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["standardMaxAge", "costMultiplier", "targetByPlayerCount", "specialEnabled", "special"],
+      "properties": {
+        "standardMaxAge": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "costMultiplier": { "type": "integer", "minimum": 1, "maximum": 10 },
+        "targetByPlayerCount": {
+          "type": "object",
+          "additionalProperties": false,
+          "patternProperties": {
+            "^[2-5]$": { "type": "integer", "minimum": 1, "maximum": 12 }
+          }
+        },
+        "specialEnabled": { "type": "boolean" },
+        "special": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["monument", "empire", "world", "wonder", "universe"] }
+        }
+      }
+    },
+    "dogma": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["shareBonusDraw", "selfExecuteMaxDepth"],
+      "properties": {
+        "shareBonusDraw": { "type": "boolean" },
+        "selfExecuteMaxDepth": { "type": "integer", "minimum": 1, "maximum": 64 }
+      }
+    },
+    "victory": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["byAchievements", "deckExhaustion", "cardEffectWins"],
+      "properties": {
+        "byAchievements": { "type": "boolean" },
+        "deckExhaustion": { "enum": ["highest_score", "most_achievements"] },
+        "cardEffectWins": { "type": "boolean" }
+      }
+    }
+  }
+}

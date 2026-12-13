@@ -1,0 +1,15 @@
+{
+  "players": { "min": 2, "max": 5 },
+  "ages": { "max": 11 },
+  "setup": { "startingHandSize": 2, "firstPlayerRule": "alphabetical" },
+  "turn": { "actionsPerTurn": 2, "firstTurnActionRule": "official" },
+  "achievements": {
+    "standardMaxAge": 10,
+    "costMultiplier": 5,
+    "targetByPlayerCount": { "2": 6, "3": 5, "4": 4, "5": 3 },
+    "specialEnabled": true,
+    "special": ["monument", "empire", "world", "wonder", "universe"]
+  },
+  "dogma": { "shareBonusDraw": true, "selfExecuteMaxDepth": 16 },
+  "victory": { "byAchievements": true, "deckExhaustion": "highest_score", "cardEffectWins": true }
+}

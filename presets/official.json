@@ -1,0 +1,26 @@
+{
+  "conflicts": {
+    "rules": {
+      "setup.deal": "echoes",
+      "draw.selectDeck": "echoes"
+    },
+    "order": {
+      "meldTriggers": [
+        "cities.icon",
+        "cities.draw",
+        "artifacts.dig",
+        "figures.whenMeld",
+        "echoes.promote"
+      ],
+      "dogmaBuildFrames": [
+        "echoes.echoFrames",
+        "artifacts.compelFrames",
+        "cities.endorseFrames"
+      ],
+      "victoryCheck": [
+        "figures.victoryCheck",
+        "artifacts.martianVictory"
+      ]
+    }
+  }
+}

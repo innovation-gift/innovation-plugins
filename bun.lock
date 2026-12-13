@@ -5,13 +5,67 @@
     "": {
       "name": "@innovation/plugins",
       "dependencies": {
+        "@innovation/artifacts": "workspace:*",
+        "@innovation/base": "workspace:*",
         "@innovation/card-sdk": "file:../innovation/packages/card-sdk",
+        "@innovation/cities": "workspace:*",
+        "@innovation/echoes": "workspace:*",
         "@innovation/engine": "file:../innovation/packages/engine",
+        "@innovation/figures": "workspace:*",
+        "@innovation/unseen": "workspace:*",
       },
       "devDependencies": {
         "@innovation/server": "file:../innovation/packages/server",
         "@types/bun": "latest",
         "typescript": "^5.8.0",
+      },
+    },
+    "packages/artifacts": {
+      "name": "@innovation/artifacts",
+      "version": "0.2.0",
+      "dependencies": {
+        "@innovation/card-sdk": "^0.2.0",
+        "@innovation/engine": "^0.2.0",
+      },
+    },
+    "packages/base": {
+      "name": "@innovation/base",
+      "version": "0.2.0",
+      "dependencies": {
+        "@innovation/card-sdk": "^0.2.0",
+        "@innovation/engine": "^0.2.0",
+      },
+    },
+    "packages/cities": {
+      "name": "@innovation/cities",
+      "version": "0.2.0",
+      "dependencies": {
+        "@innovation/card-sdk": "^0.2.0",
+        "@innovation/engine": "^0.2.0",
+      },
+    },
+    "packages/echoes": {
+      "name": "@innovation/echoes",
+      "version": "0.2.0",
+      "dependencies": {
+        "@innovation/card-sdk": "^0.2.0",
+        "@innovation/engine": "^0.2.0",
+      },
+    },
+    "packages/figures": {
+      "name": "@innovation/figures",
+      "version": "0.2.0",
+      "dependencies": {
+        "@innovation/card-sdk": "^0.2.0",
+        "@innovation/engine": "^0.2.0",
+      },
+    },
+    "packages/unseen": {
+      "name": "@innovation/unseen",
+      "version": "0.2.0",
+      "dependencies": {
+        "@innovation/card-sdk": "^0.2.0",
+        "@innovation/engine": "^0.2.0",
       },
     },
   },
@@ -21,11 +75,23 @@
     "@innovation/server": "file:../innovation/packages/server",
   },
   "packages": {
+    "@innovation/artifacts": ["@innovation/artifacts@workspace:packages/artifacts"],
+
+    "@innovation/base": ["@innovation/base@workspace:packages/base"],
+
     "@innovation/card-sdk": ["@innovation/card-sdk@file:../innovation/packages/card-sdk", { "peerDependencies": { "@innovation/engine": "^0.2.0" } }],
+
+    "@innovation/cities": ["@innovation/cities@workspace:packages/cities"],
+
+    "@innovation/echoes": ["@innovation/echoes@workspace:packages/echoes"],
 
     "@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
 
+    "@innovation/figures": ["@innovation/figures@workspace:packages/figures"],
+
     "@innovation/server": ["@innovation/server@file:../innovation/packages/server", { "dependencies": { "hono": "^4.7.0" }, "peerDependencies": { "@innovation/engine": "^0.2.0" } }],
+
+    "@innovation/unseen": ["@innovation/unseen@workspace:packages/unseen"],
 
     "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 
@@ -39,10 +105,46 @@
 
     "undici-types": ["undici-types@8.14.1", "", {}, "sha512-yzyRonQ9qjBl2nyeY0t5/7K6j54Liqfi7zPRCn+GH1a+sIAUG+PMatjpIeKyZKgphmKmvtl5nX7xa3J6RJMqgQ=="],
 
+    "@innovation/artifacts/@innovation/card-sdk": ["@innovation/card-sdk@file:../innovation/packages/card-sdk", { "peerDependencies": { "@innovation/engine": "^0.2.0" } }],
+
+    "@innovation/artifacts/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/base/@innovation/card-sdk": ["@innovation/card-sdk@file:../innovation/packages/card-sdk", { "peerDependencies": { "@innovation/engine": "^0.2.0" } }],
+
+    "@innovation/base/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
     "@innovation/card-sdk/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/cities/@innovation/card-sdk": ["@innovation/card-sdk@file:../innovation/packages/card-sdk", { "peerDependencies": { "@innovation/engine": "^0.2.0" } }],
+
+    "@innovation/cities/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/echoes/@innovation/card-sdk": ["@innovation/card-sdk@file:../innovation/packages/card-sdk", { "peerDependencies": { "@innovation/engine": "^0.2.0" } }],
+
+    "@innovation/echoes/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/figures/@innovation/card-sdk": ["@innovation/card-sdk@file:../innovation/packages/card-sdk", { "peerDependencies": { "@innovation/engine": "^0.2.0" } }],
+
+    "@innovation/figures/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
 
     "@innovation/server/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
 
+    "@innovation/unseen/@innovation/card-sdk": ["@innovation/card-sdk@file:../innovation/packages/card-sdk", { "peerDependencies": { "@innovation/engine": "^0.2.0" } }],
+
+    "@innovation/unseen/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
     "@types/node/undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
+
+    "@innovation/artifacts/@innovation/card-sdk/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/base/@innovation/card-sdk/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/cities/@innovation/card-sdk/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/echoes/@innovation/card-sdk/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/figures/@innovation/card-sdk/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
+
+    "@innovation/unseen/@innovation/card-sdk/@innovation/engine": ["@innovation/engine@file:../innovation/packages/engine", {}],
   }
 }

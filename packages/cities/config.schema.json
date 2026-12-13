@@ -1,0 +1,38 @@
+{
+  "type": "object",
+  "required": ["endorse", "achievements", "achievementTargetDelta"],
+  "additionalProperties": false,
+  "properties": {
+    "endorse": {
+      "type": "object",
+      "required": ["enabled", "maxPerTurn"],
+      "additionalProperties": false,
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "maxPerTurn": { "type": "integer", "minimum": 0, "maximum": 10 }
+      }
+    },
+    "achievements": {
+      "type": "object",
+      "required": ["flagsAndFountainsCount", "special"],
+      "additionalProperties": false,
+      "properties": {
+        "flagsAndFountainsCount": { "type": "boolean" },
+        "special": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "cities-tradition",
+              "cities-repute",
+              "cities-fame",
+              "cities-glory",
+              "cities-victory"
+            ]
+          }
+        }
+      }
+    },
+    "achievementTargetDelta": { "type": "integer", "minimum": 0, "maximum": 5 }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "type": "object",
+  "required": ["safe", "setup", "draw", "teleprompter", "achievements", "achievementTargetDelta"],
+  "additionalProperties": false,
+  "properties": {
+    "safe": {
+      "type": "object",
+      "required": ["ownerCanSee", "capacityBySplay"],
+      "additionalProperties": false,
+      "properties": {
+        "ownerCanSee": { "type": "boolean" },
+        "capacityBySplay": {
+          "type": "object",
+          "required": ["none", "left", "right", "up", "aslant"],
+          "additionalProperties": false,
+          "properties": {
+            "none": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "left": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "right": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "up": { "type": "integer", "minimum": 0, "maximum": 20 },
+            "aslant": { "type": "integer", "minimum": 0, "maximum": 20 }
+          }
+        }
+      }
+    },
+    "setup": {
+      "type": "object",
+      "required": ["dealUnseenAge1"],
+      "additionalProperties": false,
+      "properties": {
+        "dealUnseenAge1": { "type": "integer", "minimum": 0, "maximum": 4 }
+      }
+    },
+    "draw": {
+      "type": "object",
+      "required": ["deckOrder"],
+      "additionalProperties": false,
+      "properties": {
+        "deckOrder": { "enum": ["unseen_first", "base_first"] }
+      }
+    },
+    "teleprompter": {
+      "type": "object",
+      "required": ["mode"],
+      "additionalProperties": false,
+      "properties": {
+        "mode": { "enum": ["effect_ordinal"] }
+      }
+    },
+    "achievements": {
+      "type": "object",
+      "required": ["special"],
+      "additionalProperties": false,
+      "properties": {
+        "special": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "unseen-anonymity",
+              "unseen-confidence",
+              "unseen-folklore",
+              "unseen-mystery",
+              "unseen-zen"
+            ]
+          }
+        }
+      }
+    },
+    "achievementTargetDelta": { "type": "integer", "minimum": 0, "maximum": 5 }
+  }
+}

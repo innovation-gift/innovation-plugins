@@ -1,0 +1,3276 @@
+{
+  "source": {
+    "schemaVersion": "1",
+    "sourceCommit": "071007180f3b6ecff51b8d1626bfb92d0b44c29e"
+  },
+  "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "purple"
+  ],
+  "slots": [
+    "topLeft",
+    "topCenter",
+    "topRight",
+    "bottomLeft",
+    "bottomCenter",
+    "bottomRight"
+  ],
+  "coreIcons": [
+    "bulb",
+    "castle",
+    "clock",
+    "crown",
+    "factory",
+    "food",
+    "leaf",
+    "person"
+  ],
+  "splayVisibleSlots": {
+    "none": [],
+    "left": [
+      "topRight",
+      "bottomRight"
+    ],
+    "right": [
+      "topLeft",
+      "bottomLeft"
+    ],
+    "up": [
+      "bottomLeft",
+      "bottomCenter",
+      "bottomRight"
+    ],
+    "aslant": [
+      "topLeft",
+      "bottomLeft",
+      "bottomCenter",
+      "bottomRight"
+    ]
+  },
+  "cards": [
+    {
+      "id": "F001",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 0,
+      "alphaRank": 263
+    },
+    {
+      "id": "F002",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 1,
+      "alphaRank": 245
+    },
+    {
+      "id": "F003",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "person",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 2,
+      "alphaRank": 654
+    },
+    {
+      "id": "F004",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "person",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 3,
+      "alphaRank": 617
+    },
+    {
+      "id": "F005",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 4,
+      "alphaRank": 566
+    },
+    {
+      "id": "F006",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "castle",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 5,
+      "alphaRank": 585
+    },
+    {
+      "id": "F007",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "crown",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 6,
+      "alphaRank": 268
+    },
+    {
+      "id": "F008",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 7,
+      "alphaRank": 235
+    },
+    {
+      "id": "F009",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "person"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 8,
+      "alphaRank": 542
+    },
+    {
+      "id": "F010",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 9,
+      "alphaRank": 156
+    },
+    {
+      "id": "F011",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 10,
+      "alphaRank": 297
+    },
+    {
+      "id": "F012",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 11,
+      "alphaRank": 287
+    },
+    {
+      "id": "F013",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 12,
+      "alphaRank": 491
+    },
+    {
+      "id": "F014",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 13,
+      "alphaRank": 578
+    },
+    {
+      "id": "F015",
+      "set": "figures",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "bonus",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 14,
+      "alphaRank": 281
+    },
+    {
+      "id": "F016",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "castle",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 15,
+      "alphaRank": 615
+    },
+    {
+      "id": "F017",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 16,
+      "alphaRank": 13
+    },
+    {
+      "id": "F018",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 17,
+      "alphaRank": 697
+    },
+    {
+      "id": "F019",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 18,
+      "alphaRank": 87
+    },
+    {
+      "id": "F020",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "person",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 19,
+      "alphaRank": 492
+    },
+    {
+      "id": "F021",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 20,
+      "alphaRank": 44
+    },
+    {
+      "id": "F022",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 21,
+      "alphaRank": 29
+    },
+    {
+      "id": "F023",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "person",
+        "bottomCenter": "bonus",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 22,
+      "alphaRank": 703
+    },
+    {
+      "id": "F024",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "person",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 23,
+      "alphaRank": 137
+    },
+    {
+      "id": "F025",
+      "set": "figures",
+      "age": 2,
+      "value": 2,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 24,
+      "alphaRank": 474
+    },
+    {
+      "id": "F026",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 25,
+      "alphaRank": 665
+    },
+    {
+      "id": "F027",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 26,
+      "alphaRank": 534
+    },
+    {
+      "id": "F028",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 27,
+      "alphaRank": 45
+    },
+    {
+      "id": "F029",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 28,
+      "alphaRank": 510
+    },
+    {
+      "id": "F030",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 29,
+      "alphaRank": 565
+    },
+    {
+      "id": "F031",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 30,
+      "alphaRank": 610
+    },
+    {
+      "id": "F032",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 31,
+      "alphaRank": 18
+    },
+    {
+      "id": "F033",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 32,
+      "alphaRank": 555
+    },
+    {
+      "id": "F034",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "person"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 33,
+      "alphaRank": 414
+    },
+    {
+      "id": "F035",
+      "set": "figures",
+      "age": 3,
+      "value": 3,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 34,
+      "alphaRank": 9
+    },
+    {
+      "id": "F036",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "person",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 35,
+      "alphaRank": 22
+    },
+    {
+      "id": "F037",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "person"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 36,
+      "alphaRank": 700
+    },
+    {
+      "id": "F038",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 37,
+      "alphaRank": 338
+    },
+    {
+      "id": "F039",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 38,
+      "alphaRank": 395
+    },
+    {
+      "id": "F040",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 39,
+      "alphaRank": 237
+    },
+    {
+      "id": "F041",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "person"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 40,
+      "alphaRank": 454
+    },
+    {
+      "id": "F042",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 41,
+      "alphaRank": 627
+    },
+    {
+      "id": "F043",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "person",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 42,
+      "alphaRank": 315
+    },
+    {
+      "id": "F044",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 43,
+      "alphaRank": 428
+    },
+    {
+      "id": "F045",
+      "set": "figures",
+      "age": 4,
+      "value": 4,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 44,
+      "alphaRank": 690
+    },
+    {
+      "id": "F046",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 45,
+      "alphaRank": 570
+    },
+    {
+      "id": "F047",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "person",
+        "bottomCenter": "bonus",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 46,
+      "alphaRank": 462
+    },
+    {
+      "id": "F048",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 47,
+      "alphaRank": 26
+    },
+    {
+      "id": "F049",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 48,
+      "alphaRank": 113
+    },
+    {
+      "id": "F050",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "person"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 49,
+      "alphaRank": 535
+    },
+    {
+      "id": "F051",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 50,
+      "alphaRank": 59
+    },
+    {
+      "id": "F052",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "person",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 51,
+      "alphaRank": 304
+    },
+    {
+      "id": "F053",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 52,
+      "alphaRank": 112
+    },
+    {
+      "id": "F054",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 53,
+      "alphaRank": 60
+    },
+    {
+      "id": "F055",
+      "set": "figures",
+      "age": 5,
+      "value": 5,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 54,
+      "alphaRank": 316
+    },
+    {
+      "id": "F056",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "factory",
+        "bottomRight": "person"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 55,
+      "alphaRank": 422
+    },
+    {
+      "id": "F057",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 56,
+      "alphaRank": 633
+    },
+    {
+      "id": "F058",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "person",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 57,
+      "alphaRank": 320
+    },
+    {
+      "id": "F059",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 58,
+      "alphaRank": 187
+    },
+    {
+      "id": "F060",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 59,
+      "alphaRank": 6
+    },
+    {
+      "id": "F061",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "person"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 60,
+      "alphaRank": 319
+    },
+    {
+      "id": "F062",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 61,
+      "alphaRank": 97
+    },
+    {
+      "id": "F063",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 62,
+      "alphaRank": 68
+    },
+    {
+      "id": "F064",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 63,
+      "alphaRank": 99
+    },
+    {
+      "id": "F065",
+      "set": "figures",
+      "age": 6,
+      "value": 6,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "bonus",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 64,
+      "alphaRank": 352
+    },
+    {
+      "id": "F066",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "hex",
+        "bottomCenter": "leaf",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 65,
+      "alphaRank": 515
+    },
+    {
+      "id": "F067",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 66,
+      "alphaRank": 318
+    },
+    {
+      "id": "F068",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 67,
+      "alphaRank": 526
+    },
+    {
+      "id": "F069",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "person",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 68,
+      "alphaRank": 227
+    },
+    {
+      "id": "F070",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "person",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 69,
+      "alphaRank": 244
+    },
+    {
+      "id": "F071",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 70,
+      "alphaRank": 15
+    },
+    {
+      "id": "F072",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 71,
+      "alphaRank": 103
+    },
+    {
+      "id": "F073",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "bonus",
+        "bottomRight": "clock"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 72,
+      "alphaRank": 309
+    },
+    {
+      "id": "F074",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 73,
+      "alphaRank": 196
+    },
+    {
+      "id": "F075",
+      "set": "figures",
+      "age": 7,
+      "value": 7,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 74,
+      "alphaRank": 501
+    },
+    {
+      "id": "F076",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 75,
+      "alphaRank": 203
+    },
+    {
+      "id": "F077",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 76,
+      "alphaRank": 321
+    },
+    {
+      "id": "F078",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "person"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 77,
+      "alphaRank": 96
+    },
+    {
+      "id": "F079",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "person",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 78,
+      "alphaRank": 429
+    },
+    {
+      "id": "F080",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 79,
+      "alphaRank": 305
+    },
+    {
+      "id": "F081",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 80,
+      "alphaRank": 195
+    },
+    {
+      "id": "F082",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 81,
+      "alphaRank": 370
+    },
+    {
+      "id": "F083",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "person",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 82,
+      "alphaRank": 10
+    },
+    {
+      "id": "F084",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 83,
+      "alphaRank": 260
+    },
+    {
+      "id": "F085",
+      "set": "figures",
+      "age": 8,
+      "value": 8,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bonus",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 84,
+      "alphaRank": 180
+    },
+    {
+      "id": "F086",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 85,
+      "alphaRank": 426
+    },
+    {
+      "id": "F087",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 86,
+      "alphaRank": 396
+    },
+    {
+      "id": "F088",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "factory"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 87,
+      "alphaRank": 530
+    },
+    {
+      "id": "F089",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "person",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 88,
+      "alphaRank": 106
+    },
+    {
+      "id": "F090",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "clock",
+        "bottomLeft": "person",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 89,
+      "alphaRank": 270
+    },
+    {
+      "id": "F091",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 90,
+      "alphaRank": 625
+    },
+    {
+      "id": "F092",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "person"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 91,
+      "alphaRank": 251
+    },
+    {
+      "id": "F093",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 92,
+      "alphaRank": 685
+    },
+    {
+      "id": "F094",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "person",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 93,
+      "alphaRank": 455
+    },
+    {
+      "id": "F095",
+      "set": "figures",
+      "age": 9,
+      "value": 9,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 94,
+      "alphaRank": 521
+    },
+    {
+      "id": "F096",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "person",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 95,
+      "alphaRank": 307
+    },
+    {
+      "id": "F097",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 96,
+      "alphaRank": 369
+    },
+    {
+      "id": "F098",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 97,
+      "alphaRank": 12
+    },
+    {
+      "id": "F099",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "clock",
+        "bottomRight": "person"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 98,
+      "alphaRank": 568
+    },
+    {
+      "id": "F100",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 99,
+      "alphaRank": 412
+    },
+    {
+      "id": "F101",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 100,
+      "alphaRank": 558
+    },
+    {
+      "id": "F102",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 101,
+      "alphaRank": 619
+    },
+    {
+      "id": "F103",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "person",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 102,
+      "alphaRank": 604
+    },
+    {
+      "id": "F104",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "person"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 103,
+      "alphaRank": 374
+    },
+    {
+      "id": "F105",
+      "set": "figures",
+      "age": 10,
+      "value": 10,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "person",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 104,
+      "alphaRank": 702
+    },
+    {
+      "id": "F106",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "person",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 12,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 105,
+      "alphaRank": 380
+    },
+    {
+      "id": "F107",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 106,
+      "alphaRank": 563
+    },
+    {
+      "id": "F108",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "person",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 107,
+      "alphaRank": 255
+    },
+    {
+      "id": "F109",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "yellow",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "person"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 108,
+      "alphaRank": 652
+    },
+    {
+      "id": "F110",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 109,
+      "alphaRank": 64
+    },
+    {
+      "id": "F111",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "green",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "person",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 110,
+      "alphaRank": 79
+    },
+    {
+      "id": "F112",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "person",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 111,
+      "alphaRank": 246
+    },
+    {
+      "id": "F113",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "blue",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "clock",
+        "bottomCenter": "hex",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 112,
+      "alphaRank": 332
+    },
+    {
+      "id": "F114",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "person",
+        "bottomCenter": "person",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        },
+        {
+          "ordinal": 1,
+          "kind": "karma"
+        }
+      ],
+      "order": 113,
+      "alphaRank": 194
+    },
+    {
+      "id": "F115",
+      "set": "figures",
+      "age": 11,
+      "value": 11,
+      "color": "purple",
+      "featuredIcon": null,
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "karma"
+        }
+      ],
+      "order": 114,
+      "alphaRank": 342
+    },
+    {
+      "id": "Z001",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "food",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 115,
+      "alphaRank": 233
+    },
+    {
+      "id": "Z002",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "yellow",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 116,
+      "alphaRank": 564
+    },
+    {
+      "id": "Z003",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "yellow",
+      "featuredIcon": "food",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "food",
+        "bottomRight": "food"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 117,
+      "alphaRank": 579
+    },
+    {
+      "id": "Z004",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "green",
+      "featuredIcon": "food",
+      "slots": {
+        "topLeft": "food",
+        "bottomLeft": "hex",
+        "bottomCenter": "food",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 118,
+      "alphaRank": 223
+    },
+    {
+      "id": "Z005",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "green",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "hex",
+        "bottomCenter": "leaf",
+        "bottomRight": "food"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 119,
+      "alphaRank": 229
+    },
+    {
+      "id": "Z006",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "green",
+      "featuredIcon": "food",
+      "slots": {
+        "topLeft": "food",
+        "bottomLeft": "food",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        }
+      ],
+      "order": 120,
+      "alphaRank": 291
+    },
+    {
+      "id": "Z007",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "red",
+      "featuredIcon": "food",
+      "slots": {
+        "topLeft": "food",
+        "bottomLeft": "bulb",
+        "bottomCenter": "food",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 121,
+      "alphaRank": 221
+    },
+    {
+      "id": "Z008",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "crown",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 122,
+      "alphaRank": 607
+    },
+    {
+      "id": "Z009",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "red",
+      "featuredIcon": "food",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "food",
+        "bottomCenter": "food",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        }
+      ],
+      "order": 123,
+      "alphaRank": 667
+    },
+    {
+      "id": "Z010",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 124,
+      "alphaRank": 596
+    },
+    {
+      "id": "Z011",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 125,
+      "alphaRank": 630
+    },
+    {
+      "id": "Z012",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "food"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 126,
+      "alphaRank": 663
+    },
+    {
+      "id": "Z013",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "blue",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "food",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 127,
+      "alphaRank": 153
+    },
+    {
+      "id": "Z014",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "blue",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 128,
+      "alphaRank": 222
+    },
+    {
+      "id": "Z015",
+      "set": "figures",
+      "age": 0,
+      "value": 0,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 129,
+      "alphaRank": 330
+    }
+  ]
+}

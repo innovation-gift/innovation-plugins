@@ -1,0 +1,31 @@
+{
+  "safe": {
+    "ownerCanSee": false,
+    "capacityBySplay": {
+      "none": 5,
+      "left": 4,
+      "right": 3,
+      "up": 2,
+      "aslant": 1
+    }
+  },
+  "setup": {
+    "dealUnseenAge1": 1
+  },
+  "draw": {
+    "deckOrder": "unseen_first"
+  },
+  "teleprompter": {
+    "mode": "effect_ordinal"
+  },
+  "achievements": {
+    "special": [
+      "unseen-anonymity",
+      "unseen-confidence",
+      "unseen-folklore",
+      "unseen-mystery",
+      "unseen-zen"
+    ]
+  },
+  "achievementTargetDelta": 1
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@innovation/artifacts",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "rm -rf dist && bun build src/index.ts --outfile dist/index.js --target bun --format esm --external @innovation/engine --external @innovation/card-sdk && bun x tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "@innovation/card-sdk": "^0.2.0",
+    "@innovation/engine": "^0.2.0"
+  }
+}

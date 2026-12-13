@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": ["achievementTargetDelta", "includeAge0", "dogma", "auspice"],
+  "additionalProperties": false,
+  "properties": {
+    "achievementTargetDelta": { "type": "integer", "minimum": 0, "maximum": 5 },
+    "includeAge0": { "type": "boolean" },
+    "dogma": {
+      "type": "object",
+      "required": ["modifiers"],
+      "additionalProperties": false,
+      "properties": {
+        "modifiers": {
+          "type": "object",
+          "required": ["exclusive"],
+          "additionalProperties": false,
+          "properties": {
+            "exclusive": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "auspice": {
+      "type": "object",
+      "required": ["mode"],
+      "additionalProperties": false,
+      "properties": {
+        "mode": { "type": "string", "enum": ["replace_with_person", "add_person"] }
+      }
+    }
+  }
+}

@@ -1,0 +1,3246 @@
+{
+  "source": {
+    "schemaVersion": "1",
+    "sourceCommit": "071007180f3b6ecff51b8d1626bfb92d0b44c29e"
+  },
+  "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "purple"
+  ],
+  "slots": [
+    "topLeft",
+    "topCenter",
+    "topRight",
+    "bottomLeft",
+    "bottomCenter",
+    "bottomRight"
+  ],
+  "coreIcons": [
+    "bulb",
+    "castle",
+    "clock",
+    "crown",
+    "factory",
+    "food",
+    "leaf",
+    "person"
+  ],
+  "splayVisibleSlots": {
+    "none": [],
+    "left": [
+      "topRight",
+      "bottomRight"
+    ],
+    "right": [
+      "topLeft",
+      "bottomLeft"
+    ],
+    "up": [
+      "bottomLeft",
+      "bottomCenter",
+      "bottomRight"
+    ],
+    "aslant": [
+      "topLeft",
+      "bottomLeft",
+      "bottomCenter",
+      "bottomRight"
+    ]
+  },
+  "cards": [
+    {
+      "id": "E001",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "echo",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 0,
+      "alphaRank": 53
+    },
+    {
+      "id": "E002",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        }
+      ],
+      "order": 1,
+      "alphaRank": 94
+    },
+    {
+      "id": "E003",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 2,
+      "alphaRank": 476
+    },
+    {
+      "id": "E004",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "echo"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 3,
+      "alphaRank": 111
+    },
+    {
+      "id": "E005",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 4,
+      "alphaRank": 432
+    },
+    {
+      "id": "E006",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 5,
+      "alphaRank": 587
+    },
+    {
+      "id": "E007",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "castle",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 6,
+      "alphaRank": 130
+    },
+    {
+      "id": "E008",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 7,
+      "alphaRank": 294
+    },
+    {
+      "id": "E009",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "green",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "echo"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 8,
+      "alphaRank": 674
+    },
+    {
+      "id": "E010",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 9,
+      "alphaRank": 172
+    },
+    {
+      "id": "E011",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "castle",
+        "bottomCenter": "bonus",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        }
+      ],
+      "order": 10,
+      "alphaRank": 458
+    },
+    {
+      "id": "E012",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "echo"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 11,
+      "alphaRank": 528
+    },
+    {
+      "id": "E013",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "echo"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 12,
+      "alphaRank": 67
+    },
+    {
+      "id": "E014",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 1,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 13,
+      "alphaRank": 228
+    },
+    {
+      "id": "E015",
+      "set": "echoes",
+      "age": 1,
+      "value": 1,
+      "color": "purple",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "castle",
+        "bottomCenter": "bonus",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 14,
+      "alphaRank": 495
+    },
+    {
+      "id": "E016",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "hex",
+        "bottomCenter": "castle",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 15,
+      "alphaRank": 149
+    },
+    {
+      "id": "E017",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "echo",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        }
+      ],
+      "order": 16,
+      "alphaRank": 284
+    },
+    {
+      "id": "E018",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "echo",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 17,
+      "alphaRank": 660
+    },
+    {
+      "id": "E019",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 18,
+      "alphaRank": 684
+    },
+    {
+      "id": "E020",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "echo"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 19,
+      "alphaRank": 247
+    },
+    {
+      "id": "E021",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "green",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 20,
+      "alphaRank": 545
+    },
+    {
+      "id": "E022",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "echo",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 21,
+      "alphaRank": 339
+    },
+    {
+      "id": "E023",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "echo",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 22,
+      "alphaRank": 345
+    },
+    {
+      "id": "E024",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "purple",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 2,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 23,
+      "alphaRank": 443
+    },
+    {
+      "id": "E025",
+      "set": "echoes",
+      "age": 2,
+      "value": 2,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 24,
+      "alphaRank": 105
+    },
+    {
+      "id": "E026",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "red",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        }
+      ],
+      "order": 25,
+      "alphaRank": 347
+    },
+    {
+      "id": "E027",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "red",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "castle",
+        "bottomLeft": "castle",
+        "bottomCenter": "hex",
+        "bottomRight": "castle"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        }
+      ],
+      "order": 26,
+      "alphaRank": 327
+    },
+    {
+      "id": "E028",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "yellow",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "echo",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 27,
+      "alphaRank": 171
+    },
+    {
+      "id": "E029",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "yellow",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 28,
+      "alphaRank": 538
+    },
+    {
+      "id": "E030",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 29,
+      "alphaRank": 102
+    },
+    {
+      "id": "E031",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "green",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 30,
+      "alphaRank": 282
+    },
+    {
+      "id": "E032",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "blue",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "bonus",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 31,
+      "alphaRank": 19
+    },
+    {
+      "id": "E033",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 32,
+      "alphaRank": 364
+    },
+    {
+      "id": "E034",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 33,
+      "alphaRank": 433
+    },
+    {
+      "id": "E035",
+      "set": "echoes",
+      "age": 3,
+      "value": 3,
+      "color": "purple",
+      "featuredIcon": "castle",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "echo",
+        "bottomRight": "castle"
+      },
+      "bonusValue": 3,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 34,
+      "alphaRank": 616
+    },
+    {
+      "id": "E036",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "factory",
+        "bottomCenter": "hex",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 35,
+      "alphaRank": 331
+    },
+    {
+      "id": "E037",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "red",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 36,
+      "alphaRank": 573
+    },
+    {
+      "id": "E038",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "echo",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 37,
+      "alphaRank": 57
+    },
+    {
+      "id": "E039",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "echo",
+        "bottomCenter": "bulb",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 38,
+      "alphaRank": 457
+    },
+    {
+      "id": "E040",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 39,
+      "alphaRank": 109
+    },
+    {
+      "id": "E041",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "green",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "bonus",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 40,
+      "alphaRank": 249
+    },
+    {
+      "id": "E042",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 41,
+      "alphaRank": 582
+    },
+    {
+      "id": "E043",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "bulb",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 4,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 42,
+      "alphaRank": 638
+    },
+    {
+      "id": "E044",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        }
+      ],
+      "order": 43,
+      "alphaRank": 121
+    },
+    {
+      "id": "E045",
+      "set": "echoes",
+      "age": 4,
+      "value": 4,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 44,
+      "alphaRank": 656
+    },
+    {
+      "id": "E046",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 45,
+      "alphaRank": 126
+    },
+    {
+      "id": "E047",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "red",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 46,
+      "alphaRank": 436
+    },
+    {
+      "id": "E048",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 47,
+      "alphaRank": 482
+    },
+    {
+      "id": "E049",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "yellow",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "factory",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 48,
+      "alphaRank": 608
+    },
+    {
+      "id": "E050",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "green",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 49,
+      "alphaRank": 444
+    },
+    {
+      "id": "E051",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "green",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 50,
+      "alphaRank": 552
+    },
+    {
+      "id": "E052",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "blue",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "factory",
+        "bottomCenter": "hex",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 51,
+      "alphaRank": 341
+    },
+    {
+      "id": "E053",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "echo",
+        "bottomCenter": "bonus",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 52,
+      "alphaRank": 653
+    },
+    {
+      "id": "E054",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "echo",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 5,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 53,
+      "alphaRank": 470
+    },
+    {
+      "id": "E055",
+      "set": "echoes",
+      "age": 5,
+      "value": 5,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 54,
+      "alphaRank": 671
+    },
+    {
+      "id": "E056",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 55,
+      "alphaRank": 350
+    },
+    {
+      "id": "E057",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        }
+      ],
+      "order": 56,
+      "alphaRank": 571
+    },
+    {
+      "id": "E058",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "yellow",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 57,
+      "alphaRank": 169
+    },
+    {
+      "id": "E059",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "yellow",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 58,
+      "alphaRank": 407
+    },
+    {
+      "id": "E060",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "green",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "echo",
+        "bottomCenter": "hex",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 59,
+      "alphaRank": 285
+    },
+    {
+      "id": "E061",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        }
+      ],
+      "order": 60,
+      "alphaRank": 601
+    },
+    {
+      "id": "E062",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "blue",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 61,
+      "alphaRank": 71
+    },
+    {
+      "id": "E063",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "echo",
+        "bottomCenter": "bulb",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 62,
+      "alphaRank": 605
+    },
+    {
+      "id": "E064",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "bonus",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 63,
+      "alphaRank": 298
+    },
+    {
+      "id": "E065",
+      "set": "echoes",
+      "age": 6,
+      "value": 6,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 6,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 64,
+      "alphaRank": 325
+    },
+    {
+      "id": "E066",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "echo",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 65,
+      "alphaRank": 357
+    },
+    {
+      "id": "E067",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "echo",
+        "bottomCenter": "factory",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 66,
+      "alphaRank": 527
+    },
+    {
+      "id": "E068",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "yellow",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "echo",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 67,
+      "alphaRank": 191
+    },
+    {
+      "id": "E069",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "hex",
+        "bottomCenter": "factory",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 68,
+      "alphaRank": 217
+    },
+    {
+      "id": "E070",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "green",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "leaf",
+        "bottomCenter": "hex",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 69,
+      "alphaRank": 310
+    },
+    {
+      "id": "E071",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "green",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 70,
+      "alphaRank": 636
+    },
+    {
+      "id": "E072",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 71,
+      "alphaRank": 468
+    },
+    {
+      "id": "E073",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "blue",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "crown",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 72,
+      "alphaRank": 672
+    },
+    {
+      "id": "E074",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "leaf",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 73,
+      "alphaRank": 293
+    },
+    {
+      "id": "E075",
+      "set": "echoes",
+      "age": 7,
+      "value": 7,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 7,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 74,
+      "alphaRank": 544
+    },
+    {
+      "id": "E076",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "red",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "echo",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        }
+      ],
+      "order": 75,
+      "alphaRank": 50
+    },
+    {
+      "id": "E077",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "red",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 76,
+      "alphaRank": 449
+    },
+    {
+      "id": "E078",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "echo",
+        "bottomCenter": "bonus",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 77,
+      "alphaRank": 8
+    },
+    {
+      "id": "E079",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "yellow",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 78,
+      "alphaRank": 664
+    },
+    {
+      "id": "E080",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "green",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 79,
+      "alphaRank": 434
+    },
+    {
+      "id": "E081",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 80,
+      "alphaRank": 581
+    },
+    {
+      "id": "E082",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 81,
+      "alphaRank": 502
+    },
+    {
+      "id": "E083",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "blue",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "echo",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 82,
+      "alphaRank": 695
+    },
+    {
+      "id": "E084",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 83,
+      "alphaRank": 150
+    },
+    {
+      "id": "E085",
+      "set": "echoes",
+      "age": 8,
+      "value": 8,
+      "color": "purple",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "hex",
+        "bottomCenter": "clock",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 8,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 84,
+      "alphaRank": 639
+    },
+    {
+      "id": "E086",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "factory",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 85,
+      "alphaRank": 272
+    },
+    {
+      "id": "E087",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "red",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "echo",
+        "bottomCenter": "clock",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 86,
+      "alphaRank": 313
+    },
+    {
+      "id": "E088",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "yellow",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "echo",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 87,
+      "alphaRank": 41
+    },
+    {
+      "id": "E089",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "yellow",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "factory",
+        "bottomCenter": "bonus",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 88,
+      "alphaRank": 693
+    },
+    {
+      "id": "E090",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "green",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "crown",
+        "bottomCenter": "bonus",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 89,
+      "alphaRank": 147
+    },
+    {
+      "id": "E091",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "green",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 90,
+      "alphaRank": 192
+    },
+    {
+      "id": "E092",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "blue",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "clock",
+        "bottomLeft": "hex",
+        "bottomCenter": "clock",
+        "bottomRight": "bulb"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 91,
+      "alphaRank": 88
+    },
+    {
+      "id": "E093",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "bulb",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 92,
+      "alphaRank": 336
+    },
+    {
+      "id": "E094",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "bonus",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 93,
+      "alphaRank": 326
+    },
+    {
+      "id": "E095",
+      "set": "echoes",
+      "age": 9,
+      "value": 9,
+      "color": "purple",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "bonus",
+        "bottomCenter": "hex",
+        "bottomRight": "leaf"
+      },
+      "bonusValue": 9,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 94,
+      "alphaRank": 518
+    },
+    {
+      "id": "E096",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "red",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 95,
+      "alphaRank": 91
+    },
+    {
+      "id": "E097",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "red",
+      "featuredIcon": "person",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "person",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 96,
+      "alphaRank": 588
+    },
+    {
+      "id": "E098",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "yellow",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "clock",
+        "bottomLeft": "hex",
+        "bottomCenter": "bonus",
+        "bottomRight": "echo"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 3,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 97,
+      "alphaRank": 100
+    },
+    {
+      "id": "E099",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "yellow",
+      "featuredIcon": "person",
+      "slots": {
+        "topLeft": "person",
+        "bottomLeft": "bonus",
+        "bottomCenter": "echo",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 98,
+      "alphaRank": 411
+    },
+    {
+      "id": "E100",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "green",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "crown",
+        "bottomLeft": "hex",
+        "bottomCenter": "clock",
+        "bottomRight": "clock"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 99,
+      "alphaRank": 250
+    },
+    {
+      "id": "E101",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "green",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "hex",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 100,
+      "alphaRank": 56
+    },
+    {
+      "id": "E102",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "blue",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "leaf",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 101,
+      "alphaRank": 32
+    },
+    {
+      "id": "E103",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "echo",
+        "bottomCenter": "bonus",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 10,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 102,
+      "alphaRank": 289
+    },
+    {
+      "id": "E104",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "purple",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "echo",
+        "bottomLeft": "crown",
+        "bottomCenter": "hex",
+        "bottomRight": "crown"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        },
+        {
+          "ordinal": 2,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 103,
+      "alphaRank": 496
+    },
+    {
+      "id": "E105",
+      "set": "echoes",
+      "age": 10,
+      "value": 10,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "echo",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "echo"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 104,
+      "alphaRank": 614
+    },
+    {
+      "id": "E106",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "leaf",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "hex"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 105,
+      "alphaRank": 177
+    },
+    {
+      "id": "E107",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "red",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "hex",
+        "bottomCenter": "clock",
+        "bottomRight": "factory"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        },
+        {
+          "ordinal": 1,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 106,
+      "alphaRank": 211
+    },
+    {
+      "id": "E108",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "yellow",
+      "featuredIcon": "leaf",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "leaf",
+        "bottomCenter": "clock",
+        "bottomRight": "leaf"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        }
+      ],
+      "order": 107,
+      "alphaRank": 173
+    },
+    {
+      "id": "E109",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "yellow",
+      "featuredIcon": "person",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "person",
+        "bottomCenter": "hex",
+        "bottomRight": "person"
+      },
+      "bonusValue": 12,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 108,
+      "alphaRank": 207
+    },
+    {
+      "id": "E110",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "green",
+      "featuredIcon": "clock",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "clock",
+        "bottomCenter": "clock",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 109,
+      "alphaRank": 17
+    },
+    {
+      "id": "E111",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "green",
+      "featuredIcon": "factory",
+      "slots": {
+        "topLeft": "factory",
+        "bottomLeft": "factory",
+        "bottomCenter": "bonus",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 110,
+      "alphaRank": 516
+    },
+    {
+      "id": "E112",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "blue",
+      "featuredIcon": "crown",
+      "slots": {
+        "topLeft": "bonus",
+        "bottomLeft": "crown",
+        "bottomCenter": "crown",
+        "bottomRight": "hex"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 111,
+      "alphaRank": 609
+    },
+    {
+      "id": "E113",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "blue",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bonus",
+        "bottomCenter": "bulb",
+        "bottomRight": "bulb"
+      },
+      "bonusValue": 11,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 112,
+      "alphaRank": 662
+    },
+    {
+      "id": "E114",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "purple",
+      "featuredIcon": "person",
+      "slots": {
+        "topLeft": "hex",
+        "bottomLeft": "bulb",
+        "bottomCenter": "person",
+        "bottomRight": "person"
+      },
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "non_demand"
+        }
+      ],
+      "order": 113,
+      "alphaRank": 164
+    },
+    {
+      "id": "E115",
+      "set": "echoes",
+      "age": 11,
+      "value": 11,
+      "color": "purple",
+      "featuredIcon": "bulb",
+      "slots": {
+        "topLeft": "bulb",
+        "bottomLeft": "hex",
+        "bottomCenter": "bulb",
+        "bottomRight": "bonus"
+      },
+      "bonusValue": 12,
+      "effects": [
+        {
+          "ordinal": 0,
+          "kind": "demand"
+        }
+      ],
+      "order": 114,
+      "alphaRank": 389
+    }
+  ]
+}

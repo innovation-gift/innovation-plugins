@@ -1,0 +1,12 @@
+{
+  "museums": {
+    "initialCount": 5
+  },
+  "display": {
+    "iconsCount": false
+  },
+  "martian": {
+    "maxDepth": 2
+  },
+  "achievementTargetDelta": 1
+}
