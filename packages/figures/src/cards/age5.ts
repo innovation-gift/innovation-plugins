@@ -1,7 +1,7 @@
 import { cardOf, COLORS, Z } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import type { FigureCardSpec } from "../karma.ts";
-import { activeSeats, boardPile, topCardOf } from "../model.ts";
+import type { FigureCardSpec } from "../karma.js";
+import { activeSeats, boardPile, topCardOf } from "../model.js";
 import {
   allTopBoardCards,
   cardHasIcon,
@@ -14,7 +14,7 @@ import {
   isFirstAction,
   passiveKarma,
   splayColor,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE5_FIGURES: readonly FigureCardSpec[] = [
   // F046: Opp achieve -> claim another if eligible; yellow dogma -> purple board to pool.

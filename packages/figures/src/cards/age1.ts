@@ -1,6 +1,6 @@
 import { cardOf } from "@innovation/card-sdk";
-import type { FigureCardSpec } from "../karma.ts";
-import { activeSeats, isFigureCard, topCardOf } from "../model.ts";
+import type { FigureCardSpec } from "../karma.js";
+import { activeSeats, isFigureCard, topCardOf } from "../model.js";
 import {
   cardHasIcon,
   chooseOne,
@@ -17,7 +17,7 @@ import {
   splayColor,
   trySelfExecute,
   trySuperExecute,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE1_FIGURES: readonly FigureCardSpec[] = [
   // F001: Counter-demand on activator.

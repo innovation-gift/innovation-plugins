@@ -1,4 +1,4 @@
-import type { CardEffect } from "../cardctx.ts";
+import type { CardEffect } from "../cardctx.js";
 import {
   allNonAchievementCards,
   confirm,
@@ -7,7 +7,7 @@ import {
   extremeCards,
   maybeSplay,
   valueOptions,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 /**
  * Age 9 cards, ported as linear code from the legacy step handlers in

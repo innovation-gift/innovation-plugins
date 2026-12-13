@@ -1,5 +1,5 @@
-import type { CardCtx, CardEffect } from "../cardctx.ts";
-import { maybeSplay } from "./helpers.ts";
+import type { CardCtx, CardEffect } from "../cardctx.js";
+import { maybeSplay } from "./helpers.js";
 
 /**
  * Age 4 cards, ported as linear code from the legacy step handlers in

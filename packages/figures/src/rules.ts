@@ -30,7 +30,7 @@ import {
   isInKarmaGuard,
   withKarmaGuard,
   type VictoryVerdict,
-} from "./karma.ts";
+} from "./karma.js";
 import {
   achievableBoardColors,
   activeSeats,
@@ -63,7 +63,7 @@ import {
   type F106PendingDrawsState,
   type FiguresSubGameFrame,
   type KarmaGuardState,
-} from "./model.ts";
+} from "./model.js";
 
 interface DogmaEligibility {
   ok: boolean;

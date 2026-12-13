@@ -7,7 +7,7 @@ import {
   type Splay,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { EZ } from "../model.ts";
+import { EZ } from "../model.js";
 import {
   drawAndForeshadow,
   forecastCards,
@@ -15,7 +15,7 @@ import {
   foreshadow,
   isEligibleToAchieve,
   splayedColors,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age3: Record<string, CardEffect[]> = {
   E026: [

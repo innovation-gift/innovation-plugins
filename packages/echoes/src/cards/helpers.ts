@@ -1,6 +1,6 @@
 import { Z, type CardCtx, type Source } from "@innovation/card-sdk";
 import type { CardId, PileRef, Seat } from "@innovation/engine";
-import { EZ } from "../model.ts";
+import { EZ } from "../model.js";
 
 /** Cards currently in `seat`'s forecast pile. */
 export function forecastCards(c: CardCtx, seat: Seat): CardId[] {

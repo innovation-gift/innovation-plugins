@@ -1,5 +1,5 @@
-import type { CardEffect } from "../cardctx.ts";
-import { confirm, distinctValues, drawAndMeldMany, drawMany, maybeSplay, uniqueLeader } from "./helpers.ts";
+import type { CardEffect } from "../cardctx.js";
+import { confirm, distinctValues, drawAndMeldMany, drawMany, maybeSplay, uniqueLeader } from "./helpers.js";
 
 /**
  * Age 10 cards, ported as linear code from the legacy step handlers in

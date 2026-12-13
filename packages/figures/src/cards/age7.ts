@@ -1,6 +1,6 @@
 import { cardOf, Z } from "@innovation/card-sdk";
-import type { FigureCardSpec } from "../karma.ts";
-import { activeSeats, boardPile, isFigureCard, opponentsInTurnOrder, topCardsOf } from "../model.ts";
+import type { FigureCardSpec } from "../karma.js";
+import { activeSeats, boardPile, isFigureCard, opponentsInTurnOrder, topCardsOf } from "../model.js";
 import {
   allTopBoardCards,
   cardHasIcon,
@@ -15,7 +15,7 @@ import {
   passiveKarma,
   splayColor,
   winByCardEffect,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE7_FIGURES: readonly FigureCardSpec[] = [
   // F066: Demand dogma -> transfer top leaf of another color to any board; 7 leaf = ach.

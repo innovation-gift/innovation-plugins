@@ -10,7 +10,7 @@ import {
   maxVisibleSingleIconInPile,
   pickCard,
   scorePileValue,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age6: Record<string, CardEffect[]> = {
   // A056

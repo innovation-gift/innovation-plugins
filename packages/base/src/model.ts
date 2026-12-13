@@ -16,7 +16,7 @@ import {
   type TurnState,
 } from "@innovation/card-sdk";
 import cardsFile from "../cards.json";
-import type { ExportedCard, ExportedCards } from "../scripts/export-cards.ts";
+import type { ExportedCard, ExportedCards } from "../scripts/export-cards.js";
 
 /** Card structure as exported from the catalog (no printed text). */
 export type BaseCard = ExportedCard;

@@ -3,9 +3,9 @@ import { codeHash } from "../code-hash.json";
 import config from "../config.json";
 import configSchema from "../config.schema.json";
 import manifest from "../plugin.json";
-import { figuresCardHandlers } from "./card-index.ts";
-import { FIGURES_CARD_DATA } from "./model.ts";
-import { figuresRuleHandlers } from "./rules.ts";
+import { figuresCardHandlers } from "./card-index.js";
+import { FIGURES_CARD_DATA } from "./model.js";
+import { figuresRuleHandlers } from "./rules.js";
 
 export function figuresPlugin(): NativePluginBundle {
   const handlers: Record<string, HandlerFn> = {
@@ -22,7 +22,7 @@ export function figuresPlugin(): NativePluginBundle {
   };
 }
 
-export { DEFERRED_FIGURES_CARDS } from "./card-index.ts";
+export { DEFERRED_FIGURES_CARDS } from "./card-index.js";
 export {
   ALL_FIGURE_IDS,
   COLOR_TO_DECREE,
@@ -40,7 +40,7 @@ export {
   type DecreeId,
   type DecreeState,
   type FiguresConfig,
-} from "./model.ts";
+} from "./model.js";
 
 /** Canonical `PluginModule` factory export. */
 export const createPlugin = figuresPlugin;

@@ -11,7 +11,7 @@ import {
   pickSeat,
   pickSet,
   scorePileValue,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age2: Record<string, CardEffect[]> = {
   // A016

@@ -7,7 +7,7 @@ import {
   type Splay,
 } from "@innovation/card-sdk";
 import type { CardId, Seat } from "@innovation/engine";
-import { chooseCoreIcon, isEligibleToAchieve } from "./helpers.ts";
+import { chooseCoreIcon, isEligibleToAchieve } from "./helpers.js";
 
 function restoreIfStillTop(c: Parameters<CardEffect>[0], card: CardId | null, originalOwner: Seat | null): void {
   if (!card || !originalOwner || c.isEliminated(originalOwner)) return;

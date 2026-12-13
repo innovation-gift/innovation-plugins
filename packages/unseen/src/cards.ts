@@ -1,18 +1,18 @@
 import { effectHandler, type CardEffect } from "@innovation/card-sdk";
 import type { HandlerFn } from "@innovation/engine";
-import { mergeUnseenAges } from "./card-index.ts";
-import { age1 } from "./cards/age1.ts";
-import { age2 } from "./cards/age2.ts";
-import { age3 } from "./cards/age3.ts";
-import { age4 } from "./cards/age4.ts";
-import { age5 } from "./cards/age5.ts";
-import { age6 } from "./cards/age6.ts";
-import { age7 } from "./cards/age7.ts";
-import { age8 } from "./cards/age8.ts";
-import { age9 } from "./cards/age9.ts";
-import { age10 } from "./cards/age10.ts";
-import { age11 } from "./cards/age11.ts";
-import { UNSEEN_CARD_DATA } from "./model.ts";
+import { mergeUnseenAges } from "./card-index.js";
+import { age1 } from "./cards/age1.js";
+import { age2 } from "./cards/age2.js";
+import { age3 } from "./cards/age3.js";
+import { age4 } from "./cards/age4.js";
+import { age5 } from "./cards/age5.js";
+import { age6 } from "./cards/age6.js";
+import { age7 } from "./cards/age7.js";
+import { age8 } from "./cards/age8.js";
+import { age9 } from "./cards/age9.js";
+import { age10 } from "./cards/age10.js";
+import { age11 } from "./cards/age11.js";
+import { UNSEEN_CARD_DATA } from "./model.js";
 
 export const UNSEEN_AGE_FILES: ReadonlyArray<Record<string, CardEffect[]>> = [
   age1,

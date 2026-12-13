@@ -15,7 +15,7 @@ import {
   foreshadow,
   isEligibleToAchieve,
   junkAnyAvailableAchievement,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 /** Picks a card of `value` from `opp`'s score pile by set only (never exposing hidden card IDs). */
 function pickOpponentScoreCardBySet(c: CardCtx, opp: Seat, value: number, promptPrefix: string): CardId | null {

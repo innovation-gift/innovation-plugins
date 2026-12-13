@@ -23,8 +23,8 @@ import {
   topCardOf,
   topCardsOf,
   type DecreeId,
-} from "../model.ts";
-import type { FigureKarmaDef } from "../karma.ts";
+} from "../model.js";
+import type { FigureKarmaDef } from "../karma.js";
 
 /** Builds a Decree eligibility karma definition. */
 export function decreeKarma(ordinal: number, decree: DecreeId | "any", figureCount = 2): FigureKarmaDef {

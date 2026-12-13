@@ -1,7 +1,7 @@
 import { cardOf, COLORS } from "@innovation/card-sdk";
 import type { CardId, PileRef } from "@innovation/engine";
-import type { FigureCardSpec } from "../karma.ts";
-import { activeSeats, baseCfg, boardPile, canSplayPile, COLOR_TO_DECREE, topCardOf } from "../model.ts";
+import type { FigureCardSpec } from "../karma.js";
+import { activeSeats, baseCfg, boardPile, canSplayPile, COLOR_TO_DECREE, topCardOf } from "../model.js";
 import {
   activeSetList,
   allTopBoardCards,
@@ -19,7 +19,7 @@ import {
   splayColor,
   trySuperExecute,
   winByCardEffect,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE11_FIGURES: readonly FigureCardSpec[] = [
   // F106: Execute dogma effect -> return hand cards for extra repeats + draw 11.

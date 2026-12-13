@@ -12,7 +12,7 @@ import {
   foreshadow,
   hasCardsInAgeDecks,
   meldAllInChosenOrder,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age5: Record<string, CardEffect[]> = {
   E046: [

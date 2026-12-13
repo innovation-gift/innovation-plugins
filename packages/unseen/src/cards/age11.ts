@@ -7,8 +7,8 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { UZ } from "../model.ts";
-import { chooseSafeIndex, safeCards, safeLimit, safeguard, safeguardAchievement } from "./helpers.ts";
+import { UZ } from "../model.js";
+import { chooseSafeIndex, safeCards, safeLimit, safeguard, safeguardAchievement } from "./helpers.js";
 
 export const age11: Record<string, CardEffect[]> = {
   // U106 (red): demand transfer one claimed standard achievement (chosen by age, never ID) to activator's safe.

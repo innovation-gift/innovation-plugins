@@ -9,7 +9,7 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId, Seat } from "@innovation/engine";
-import { claimAvailableStandardAchievement, drawAndForeshadow } from "./helpers.ts";
+import { claimAvailableStandardAchievement, drawAndForeshadow } from "./helpers.js";
 
 export const age9: Record<string, CardEffect[]> = {
   E086: [

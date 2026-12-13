@@ -7,7 +7,7 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId, PileRef, Seat } from "@innovation/engine";
-import { EZ } from "../model.ts";
+import { EZ } from "../model.js";
 import {
   achieveHighestJunkIfEligible,
   drawAndForeshadow,
@@ -15,7 +15,7 @@ import {
   forecastRemaining,
   hasCardsInAgeDecks,
   tuckAllInChosenOrder,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age2: Record<string, CardEffect[]> = {
   E016: [

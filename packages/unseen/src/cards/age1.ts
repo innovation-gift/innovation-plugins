@@ -13,7 +13,7 @@ import {
   drawAndSafeguard,
   safeguardAchievement,
   seatOnLeft,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age1: Record<string, CardEffect[]> = {
   // U001 (red): demand draw+reveal 1, transfer with board top on castle; claim Confidence if no top green anywhere.

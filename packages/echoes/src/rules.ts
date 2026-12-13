@@ -14,7 +14,7 @@ import {
   type Source,
 } from "@innovation/card-sdk";
 import type { CardId, Ctx, OpCtx, PileRef, Seat } from "@innovation/engine";
-import { baseCfg, ECHOES_CARD_DATA, echoesCfg, EZ, forecastLimitOf, forecastOf } from "./model.ts";
+import { baseCfg, ECHOES_CARD_DATA, echoesCfg, EZ, forecastLimitOf, forecastOf } from "./model.js";
 
 interface DogmaFrame {
   scope: number;

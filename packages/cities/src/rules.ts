@@ -19,7 +19,7 @@ import {
   hasCityInHand,
   isEliminated,
   opponentsInTurnOrder,
-} from "./model.ts";
+} from "./model.js";
 
 interface DogmaFrame {
   scope: number;

@@ -25,7 +25,7 @@ import {
   museumOf,
   opponentsInTurnOrder,
   sameHexSlot,
-} from "./model.ts";
+} from "./model.js";
 
 interface DogmaFrame {
   scope: number;

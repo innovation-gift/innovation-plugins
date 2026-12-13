@@ -1,6 +1,6 @@
 import { cardOf, COLORS, Z } from "@innovation/card-sdk";
-import type { FigureCardSpec } from "../karma.ts";
-import { activeSeats, canSplayPile, highestTopOf, topCardOf } from "../model.ts";
+import type { FigureCardSpec } from "../karma.js";
+import { activeSeats, canSplayPile, highestTopOf, topCardOf } from "../model.js";
 import {
   allTopBoardCards,
   availableStandardAges,
@@ -18,7 +18,7 @@ import {
   trySelfExecute,
   trySuperExecute,
   winByCardEffect,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE9_FIGURES: readonly FigureCardSpec[] = [
   // F086: 2nd action dogma -> super-execute; passive 2-person achievement.

@@ -1,5 +1,5 @@
 import { cardOf, countVisibleSlotIcon, Z } from "@innovation/card-sdk";
-import type { FigureCardSpec } from "../karma.ts";
+import type { FigureCardSpec } from "../karma.js";
 import {
   activeSeats,
   ALL_FIGURE_IDS,
@@ -9,7 +9,7 @@ import {
   isFigureCard,
   opponentsInTurnOrder,
   topCardOf,
-} from "../model.ts";
+} from "../model.js";
 import {
   allTopBoardCards,
   cardHasIcon,
@@ -25,7 +25,7 @@ import {
   splayColor,
   trySelfExecute,
   winByCardEffect,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE10_FIGURES: readonly FigureCardSpec[] = [
   // F096: Opp win -> score all other top figures, steal win if sole score leader; draw -> score hand figure.

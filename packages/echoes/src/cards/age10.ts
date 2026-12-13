@@ -8,7 +8,7 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { EZ } from "../model.ts";
+import { EZ } from "../model.js";
 import {
   chooseCoreIcon,
   claimAvailableStandardAchievement,
@@ -19,7 +19,7 @@ import {
   isEligibleToAchieve,
   isEligibleToAchieveWithMultiplier,
   meldAllInChosenOrder,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age10: Record<string, CardEffect[]> = {
   E096: [

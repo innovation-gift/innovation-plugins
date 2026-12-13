@@ -3,8 +3,8 @@ import { codeHash } from "../code-hash.json";
 import config from "../config.json";
 import configSchema from "../config.schema.json";
 import manifest from "../plugin.json";
-import { CITIES_CARD_DATA } from "./model.ts";
-import { citiesRuleHandlers } from "./rules.ts";
+import { CITIES_CARD_DATA } from "./model.js";
+import { citiesRuleHandlers } from "./rules.js";
 
 export function citiesPlugin(): NativePluginBundle {
   const handlers: Record<string, HandlerFn> = {
@@ -26,7 +26,7 @@ export {
   flagFountainCounts,
   hasCityInHand,
   type CitiesConfig,
-} from "./model.ts";
+} from "./model.js";
 
 /** Canonical `PluginModule` factory export. */
 export const createPlugin = citiesPlugin;

@@ -1,6 +1,6 @@
 import { cardOf, COLORS, Z } from "@innovation/card-sdk";
-import type { FigureCardSpec } from "../karma.ts";
-import { currentDogmaContext, opponentsInTurnOrder, topCardOf, topFiguresOf } from "../model.ts";
+import type { FigureCardSpec } from "../karma.js";
+import { currentDogmaContext, opponentsInTurnOrder, topCardOf, topFiguresOf } from "../model.js";
 import {
   cardHasIcon,
   chooseCards,
@@ -14,7 +14,7 @@ import {
   passiveKarma,
   splayColor,
   trySuperExecute,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE2_FIGURES: readonly FigureCardSpec[] = [
   // F016: War decree + share draw melds hand cards with dogma featured icon.

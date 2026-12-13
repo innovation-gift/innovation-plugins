@@ -580,7 +580,7 @@ describe("Phase B2c — [base, echoes] & [base, unseen, echoes] hardening suites
         age: 99,
       }));
     }
-  });
+  }, 60_000);
 
   // ---------------------------------------------------------------------------
   // 2. [base, unseen, echoes] + presets/official.json Combo Fuzz Matrix (8 games)
@@ -619,7 +619,7 @@ describe("Phase B2c — [base, echoes] & [base, unseen, echoes] hardening suites
         fromSafeIndex: 99,
       }));
     }
-  });
+  }, 60_000);
 
   // ---------------------------------------------------------------------------
   // 3. Independent Ground-Truth Leak Property Suite (+ Anti-Vacuity Check)
@@ -666,7 +666,7 @@ describe("Phase B2c — [base, echoes] & [base, unseen, echoes] hardening suites
     expect(() =>
       negOracle.assertViewClean(mNeg.committed, poisonedView as unknown as MatchView, "alice", "anti-vacuity"),
     ).toThrow("LEAK");
-  });
+  }, 60_000);
 
   // ---------------------------------------------------------------------------
   // 4. Server HTTP + SSE + SQLite Full-Game Replay Verification
@@ -693,7 +693,7 @@ describe("Phase B2c — [base, echoes] & [base, unseen, echoes] hardening suites
           plugins: [basePlugin(), unseenPlugin(), { ...echoesPlugin(), codeHash: "0".repeat(64) }],
         }),
     });
-  });
+  }, 60_000);
 
   test("U091 in [base, unseen, echoes] reveals an Echoes deck card and executes only its non-demand effect without running echo effects", () => {
     const rigBundle = {

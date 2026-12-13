@@ -1,6 +1,6 @@
 import type { CardId } from "@innovation/engine";
-import type { CardEffect } from "../cardctx.ts";
-import { confirm, drawMany, extremeCards, junkAchievementInAges, maybeSplay } from "./helpers.ts";
+import type { CardEffect } from "../cardctx.js";
+import { confirm, drawMany, extremeCards, junkAchievementInAges, maybeSplay } from "./helpers.js";
 
 /**
  * Age 3 cards, ported as linear code from the legacy step handlers in

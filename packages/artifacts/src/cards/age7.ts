@@ -12,7 +12,7 @@ import {
   junkAvailableAchievement,
   pickCard,
   scorePileValue,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age7: Record<string, CardEffect[]> = {
   // A066

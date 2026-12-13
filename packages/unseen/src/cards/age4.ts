@@ -9,7 +9,7 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId, PileRef } from "@innovation/engine";
-import { UZ } from "../model.ts";
+import { UZ } from "../model.js";
 import {
   chooseSafeIndex,
   drawAndSafeguard,
@@ -17,7 +17,7 @@ import {
   safeguard,
   safeguardAchievement,
   seatOnRight,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 type LegendState = {
   color: string;

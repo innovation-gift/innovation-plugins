@@ -3,9 +3,9 @@ import { codeHash } from "../code-hash.json";
 import config from "../config.json";
 import configSchema from "../config.schema.json";
 import manifest from "../plugin.json";
-import { unseenCardHandlers } from "./cards.ts";
-import { UNSEEN_CARD_DATA } from "./model.ts";
-import { unseenRuleHandlers } from "./rules.ts";
+import { unseenCardHandlers } from "./cards.js";
+import { UNSEEN_CARD_DATA } from "./model.js";
+import { unseenRuleHandlers } from "./rules.js";
 
 export function unseenPlugin(): NativePluginBundle {
   const handlers: Record<string, HandlerFn> = {
@@ -22,7 +22,7 @@ export function unseenPlugin(): NativePluginBundle {
   };
 }
 
-export { bestSplayOf, safeLimitOf, safeOf, UNSEEN_CARD_DATA, UZ, type UnseenConfig } from "./model.ts";
+export { bestSplayOf, safeLimitOf, safeOf, UNSEEN_CARD_DATA, UZ, type UnseenConfig } from "./model.js";
 
 /** Canonical `PluginModule` factory export. */
 export const createPlugin = unseenPlugin;

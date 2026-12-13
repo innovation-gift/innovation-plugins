@@ -10,14 +10,14 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId, PileRef } from "@innovation/engine";
-import { UZ } from "../model.ts";
+import { UZ } from "../model.js";
 import {
   chooseSafeIndex,
   safeCards,
   safeguard,
   safeguardAchievement,
   seatOnRight,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age3: Record<string, CardEffect[]> = {
   // U026 (red): demand unsplay a splayed color & transfer its top card to activator's score; optional splay red/green left.

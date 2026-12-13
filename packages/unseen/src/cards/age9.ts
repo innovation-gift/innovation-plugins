@@ -8,8 +8,8 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId, PileRef } from "@innovation/engine";
-import { UZ } from "../model.ts";
-import { chooseSafeIndex, safeCards, safeLimit, safeguardAchievement } from "./helpers.ts";
+import { UZ } from "../model.js";
+import { chooseSafeIndex, safeCards, safeLimit, safeguardAchievement } from "./helpers.js";
 
 export const age9: Record<string, CardEffect[]> = {
   // U086 (red): unsplay each splayed color; for each unsplayed, return its top card and safeguard an available achievement.

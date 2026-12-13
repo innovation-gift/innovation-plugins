@@ -1,7 +1,7 @@
 import { cardOf, Z } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import type { FigureCardSpec } from "../karma.ts";
-import { boardPile, isFigureCard, opponentsInTurnOrder, topCardOf, topCardsOf } from "../model.ts";
+import type { FigureCardSpec } from "../karma.js";
+import { boardPile, isFigureCard, opponentsInTurnOrder, topCardOf, topCardsOf } from "../model.js";
 import {
   allTopBoardCards,
   availableStandardAges,
@@ -16,7 +16,7 @@ import {
   passiveKarma,
   splayColor,
   winByCardEffect,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE4_FIGURES: readonly FigureCardSpec[] = [
   // F036: 2nd action dogma -> score figure from opponent hand; castle tops achievable.

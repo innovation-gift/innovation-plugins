@@ -11,7 +11,19 @@ Private game-plugin pack (`base`, `unseen`, `echoes`, `cities`, `artifacts`, `fi
 
 ```sh
 bun install
+bun run hash:check
 bun run build
 bun run typecheck
 CATALOG_OPTIONAL=1 bun test
 ```
+
+To run catalog-backed export freshness and leak tests or regenerate `cards.json`, set `INNOVATION_CATALOG_PATH`:
+
+```sh
+INNOVATION_CATALOG_PATH=../innovation/objects/catalog.sqlite bun test packages/base/test/export.test.ts
+INNOVATION_CATALOG_PATH=../innovation/objects/catalog.sqlite bun run export:cards
+```
+
+## CI Configuration
+
+`.github/workflows/ci.yml` checks out the companion engine repository into `../innovation` via repository variables `ENGINE_REPO` (default `chakib-belgaid/innovation`) and `ENGINE_REF` (default `main`), using `secrets.ENGINE_TOKEN` when checking out a private engine repo. CI runs green once the engine repo is published at that repository and ref.

@@ -9,8 +9,8 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { UZ } from "../model.ts";
-import { chooseSafeIndex, safeCards, safeLimit, safeguard, safeguardAchievement } from "./helpers.ts";
+import { UZ } from "../model.js";
+import { chooseSafeIndex, safeCards, safeLimit, safeguard, safeguardAchievement } from "./helpers.js";
 
 export const age10: Record<string, CardEffect[]> = {
   // U096 (red): demand achieve one secret (by index) into activator's achievements via achieveCard; optional splay yellow up.

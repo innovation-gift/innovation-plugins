@@ -7,13 +7,13 @@ import {
   type CardCtx,
   type CardEffect,
 } from "@innovation/card-sdk";
-import { UZ } from "../model.ts";
+import { UZ } from "../model.js";
 import {
   chooseSafeIndex,
   safeCards,
   safeguard,
   safeguardAchievement,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age2: Record<string, CardEffect[]> = {
   // U016 (red): demand move one secret to achievement pool; if none transferred, score up to 3 distinct-value hand cards.

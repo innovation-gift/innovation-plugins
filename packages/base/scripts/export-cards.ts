@@ -182,8 +182,19 @@ export function serialiseExport(data: ExportedCards): string {
   return `${JSON.stringify(data, null, 2)}\n`;
 }
 
+export function resolveCatalogPath(
+  arg?: string,
+  env: Readonly<Record<string, string | undefined>> = process.env,
+): string {
+  const trimmed = arg?.trim();
+  if (trimmed && trimmed.length > 0) return resolve(trimmed);
+  const fromEnv = env.INNOVATION_CATALOG_PATH?.trim();
+  if (fromEnv && fromEnv.length > 0) return resolve(fromEnv);
+  return resolve("objects/catalog.sqlite");
+}
+
 if (import.meta.main) {
-  const dbPath = resolve(process.argv[2] ?? "objects/catalog.sqlite");
+  const dbPath = resolveCatalogPath(process.argv[2]);
   const outPath = resolve(process.argv[3] ?? "packages/base/cards.json");
   const setId = process.argv[4];
   const data = exportCards(dbPath, setId);

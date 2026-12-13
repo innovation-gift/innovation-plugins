@@ -6,7 +6,7 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { decksForAge, findTopCardOnAnyBoard, pickCard, scorePileValue } from "./helpers.ts";
+import { decksForAge, findTopCardOnAnyBoard, pickCard, scorePileValue } from "./helpers.js";
 
 export const age10: Record<string, CardEffect[]> = {
   // A096

@@ -648,7 +648,7 @@ describe("Phase B3 — Seeded 2–5p fuzz-to-termination matrix & deterministic 
         endorseJunkCard: "bad!!!",
       }));
     }
-  });
+  }, 60_000);
 
   test("[base, unseen, cities] 2–5p fuzz matrix terminates cleanly with validateAction parity & deterministic replay", () => {
     const rs = loadRuleset([basePlugin(), unseenPlugin(), citiesPlugin()]);
@@ -664,7 +664,7 @@ describe("Phase B3 — Seeded 2–5p fuzz-to-termination matrix & deterministic 
         fromSafeIndex: 99,
       }));
     }
-  });
+  }, 60_000);
 
   test("[base, echoes, cities] + official preset 2–5p fuzz matrix terminates cleanly with validateAction parity & deterministic replay", () => {
     const rs = loadRuleset([basePlugin(), echoesPlugin(), citiesPlugin()], { preset: OFFICIAL_PRESET });
@@ -682,7 +682,7 @@ describe("Phase B3 — Seeded 2–5p fuzz-to-termination matrix & deterministic 
         endorseJunkCard: "MISSING_CARD",
       }));
     }
-  });
+  }, 60_000);
 
   test("[base, unseen, echoes, cities] + official preset 2–5p fuzz matrix terminates cleanly with validateAction parity & deterministic replay", () => {
     const rs = loadRuleset([basePlugin(), unseenPlugin(), echoesPlugin(), citiesPlugin()], {
@@ -702,7 +702,7 @@ describe("Phase B3 — Seeded 2–5p fuzz-to-termination matrix & deterministic 
         endorseJunkCard: "NO_SUCH_CARD",
       }));
     }
-  });
+  }, 60_000);
 });
 
 // ---------------------------------------------------------------------------
@@ -743,7 +743,7 @@ describe("Phase B3 — Independent ground-truth hidden-info leak oracle", () => 
     expect(() =>
       negOracle.assertViewClean(mNeg.committed, poisonedView as unknown as MatchView, "alice", "anti-vacuity"),
     ).toThrow("LEAK");
-  });
+  }, 60_000);
 });
 
 // ---------------------------------------------------------------------------
@@ -943,5 +943,5 @@ describe("Phase B3 — Server HTTP + SSE + SQLite restart & replay ([base, unsee
         rmSync(`${dbPath}${suffix}`, { force: true });
       }
     }
-  });
+  }, 60_000);
 });

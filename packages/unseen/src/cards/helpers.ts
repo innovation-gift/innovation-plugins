@@ -1,6 +1,6 @@
 import { Z, type CardCtx, type Source } from "@innovation/card-sdk";
 import type { CardId, Seat } from "@innovation/engine";
-import { UZ } from "../model.ts";
+import { UZ } from "../model.js";
 
 export function safeCards(c: CardCtx, seat: Seat): CardId[] {
   return c.pileOf(UZ.safe(seat)).cards;

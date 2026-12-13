@@ -9,8 +9,8 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { UZ } from "../model.ts";
-import { chooseSafeIndex, safeCards, safeLimit, safeguard } from "./helpers.ts";
+import { UZ } from "../model.js";
+import { chooseSafeIndex, safeCards, safeLimit, safeguard } from "./helpers.js";
 
 export const age7: Record<string, CardEffect[]> = {
   // U066 (red): junk 2 equal-value top board cards & safeguard them, OR score 2 equal-value secrets (by index); draw 7 per special.

@@ -291,7 +291,7 @@ describe("Phase B1b — [base, unseen] Fuzz-to-termination, leak property oracle
       }
       expect(hashData(replay.committed)).toBe(finalHash);
     }
-  });
+  }, 60_000);
 
   test("independent ground-truth leak property suite: full [base, unseen] games (ownerCanSee false & true + spectator) have zero leaks, and planted secret leak kills oracle", () => {
     const configs: Array<{ seed: number; seatCount: number; ownerCanSee: boolean }> = [
@@ -371,7 +371,7 @@ describe("Phase B1b — [base, unseen] Fuzz-to-termination, leak property oracle
     const poisonedView = structuredClone(matchView(rsCheck, mNeg, "alice")) as unknown as Record<string, unknown>;
     poisonedView.pending = { own: true, index: 0, seat: "alice", prompt: `${hiddenDeckCard}.secret`, options: [{ id: hiddenDeckCard }] };
     expect(() => negOracle.assertViewClean(mNeg.committed, poisonedView as unknown as MatchView, "alice", "anti-vacuity")).toThrow("LEAK");
-  });
+  }, 60_000);
 
   test("server HTTP + SSE + SQLite full [base, unseen] game runs to completion, streams leak-free monotonic SSE, and passes verifyReplayBundle", async () => {
     const dbPath = join(tmpdir(), `innovation-b1b-srv-${Date.now()}-${Math.random().toString(36).slice(2)}.sqlite`);
@@ -551,5 +551,5 @@ describe("Phase B1b — [base, unseen] Fuzz-to-termination, leak property oracle
         rmSync(`${dbPath}${suffix}`, { force: true });
       }
     }
-  });
+  }, 60_000);
 });

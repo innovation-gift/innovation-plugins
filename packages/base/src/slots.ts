@@ -16,7 +16,7 @@ import {
   topCard,
   Z,
   type BaseConfig,
-} from "./model.ts";
+} from "./model.js";
 
 export interface DogmaFrame {
   scope: number;

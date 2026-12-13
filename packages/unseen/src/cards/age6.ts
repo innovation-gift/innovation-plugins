@@ -11,7 +11,7 @@ import {
   type Splay,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { safeCards, safeLimit, safeguard, safeguardAchievement } from "./helpers.ts";
+import { safeCards, safeLimit, safeguard, safeguardAchievement } from "./helpers.js";
 
 export const age6: Record<string, CardEffect[]> = {
   // U056 (red): splay red left/right/up; draw+tuck 6 -> if same splay as red, splay up else unsplay.

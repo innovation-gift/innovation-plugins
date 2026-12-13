@@ -3,9 +3,9 @@ import { codeHash } from "../code-hash.json";
 import config from "../config.json";
 import configSchema from "../config.schema.json";
 import manifest from "../plugin.json";
-import { artifactsCardHandlers } from "./cards/index.ts";
-import { ARTIFACTS_CARD_DATA } from "./model.ts";
-import { artifactsRuleHandlers } from "./rules.ts";
+import { artifactsCardHandlers } from "./cards/index.js";
+import { ARTIFACTS_CARD_DATA } from "./model.js";
+import { artifactsRuleHandlers } from "./rules.js";
 
 export function artifactsPlugin(): NativePluginBundle {
   const handlers: Record<string, HandlerFn> = {
@@ -22,7 +22,7 @@ export function artifactsPlugin(): NativePluginBundle {
   };
 }
 
-export { DEFERRED_ARTIFACTS_CARDS, mergeArtifactsAges } from "./card-index.ts";
+export { DEFERRED_ARTIFACTS_CARDS, mergeArtifactsAges } from "./card-index.js";
 export {
   ARTIFACTS_CARD_DATA,
   AZ,
@@ -34,7 +34,7 @@ export {
   museumOf,
   sameHexSlot,
   type ArtifactsConfig,
-} from "./model.ts";
+} from "./model.js";
 
 /** Canonical `PluginModule` factory export. */
 export const createPlugin = artifactsPlugin;

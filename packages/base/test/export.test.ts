@@ -2,7 +2,7 @@ import { describe, expect, test } from "bun:test";
 import { Database } from "bun:sqlite";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { exportCards, serialiseExport } from "../scripts/export-cards.ts";
+import { exportCards, resolveCatalogPath, serialiseExport } from "../scripts/export-cards.ts";
 import { CATALOG_PATH, catalogTest } from "./catalog-gate.ts";
 
 const ROOT = resolve(import.meta.dir, "../../..");
@@ -26,6 +26,19 @@ const ICON_IDS = [
   "bonus", "bulb", "castle", "city", "clock", "crown", "echo", "factory", "flag", "food", "fountain",
   "hex", "junk", "leaf", "person", "plus", "splay_left", "splay_right", "splay_up", "unsplay", "uplift",
 ];
+
+describe("export-cards catalog path resolution", () => {
+  test("prefers explicit arg, then INNOVATION_CATALOG_PATH, then objects/catalog.sqlite", () => {
+    expect(resolveCatalogPath("/tmp/explicit.sqlite", { INNOVATION_CATALOG_PATH: "/tmp/env.sqlite" })).toBe(
+      resolve("/tmp/explicit.sqlite"),
+    );
+    expect(resolveCatalogPath("", { INNOVATION_CATALOG_PATH: "/tmp/env.sqlite" })).toBe(resolve("/tmp/env.sqlite"));
+    expect(resolveCatalogPath(undefined, { INNOVATION_CATALOG_PATH: "/tmp/env.sqlite" })).toBe(
+      resolve("/tmp/env.sqlite"),
+    );
+    expect(resolveCatalogPath("", {})).toBe(resolve("objects/catalog.sqlite"));
+  });
+});
 
 describe("packages/base/cards.json", () => {
   const data = JSON.parse(readFileSync(CARDS_JSON, "utf8"));

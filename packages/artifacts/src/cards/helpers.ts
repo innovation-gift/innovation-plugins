@@ -6,7 +6,7 @@ import {
   type Source,
 } from "@innovation/card-sdk";
 import type { CardId, PileRef, Seat } from "@innovation/engine";
-import { AZ } from "../model.ts";
+import { AZ } from "../model.js";
 
 /** Face-down value for cards in score pile, hand, junk, deck, forecast, achievements. */
 export function scorePileValue(c: CardCtx, card: CardId): number {

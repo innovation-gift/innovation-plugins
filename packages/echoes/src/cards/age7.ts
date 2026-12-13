@@ -12,7 +12,7 @@ import {
   type Splay,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { EZ } from "../model.ts";
+import { EZ } from "../model.js";
 import {
   achieveHighestJunkIfEligible,
   drawAndForeshadow,
@@ -22,7 +22,7 @@ import {
   hasCardsInAgeDecks,
   junkAnyAvailableAchievement,
   splayedColors,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 const INSTRUMENT_IDS = ["E013", "E014", "E054", "E075"] as const;
 

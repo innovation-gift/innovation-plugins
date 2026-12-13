@@ -1,5 +1,5 @@
-import type { CardEffect } from "../cardctx.ts";
-import { confirm, drawAndScoreMany, drawMany, extremeCards, junkAchievementInAges } from "./helpers.ts";
+import type { CardEffect } from "../cardctx.js";
+import { confirm, drawAndScoreMany, drawMany, extremeCards, junkAchievementInAges } from "./helpers.js";
 
 /**
  * Age 1 cards, ported as linear code from the legacy step handlers in

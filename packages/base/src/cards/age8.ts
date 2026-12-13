@@ -1,5 +1,5 @@
 import type { CardId } from "@innovation/engine";
-import type { CardCtx, CardEffect } from "../cardctx.ts";
+import type { CardCtx, CardEffect } from "../cardctx.js";
 import {
   distinctValues,
   drawMany,
@@ -7,7 +7,7 @@ import {
   maybeSplay,
   selectTopNByValue,
   valueOptions,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 /**
  * Age 8 cards, ported as linear code from the legacy step handlers in

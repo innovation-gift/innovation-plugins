@@ -1,5 +1,5 @@
 import type { CardId, Ctx, Seat } from "@innovation/engine";
-import type { EffectInput, EffectOutput, ScopeState } from "./cardctx.ts";
+import type { EffectInput, EffectOutput, ScopeState } from "./cardctx.js";
 import {
   cardOf,
   cfg,
@@ -11,9 +11,9 @@ import {
   opponentsInTurnOrder,
   subGameStateOf,
   turnOf,
-} from "./model.ts";
-import { advanceTurn, assertTurnAction, checkSpecials, checkVictory } from "./rules.ts";
-import type { AchieveEligibility, DogmaEligibility, DogmaFrame } from "./slots.ts";
+} from "./model.js";
+import { advanceTurn, assertTurnAction, checkSpecials, checkVictory } from "./rules.js";
+import type { AchieveEligibility, DogmaEligibility, DogmaFrame } from "./slots.js";
 
 export const PLUGIN_ID = "base";
 

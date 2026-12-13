@@ -1,6 +1,6 @@
 import { cardOf, COLORS, Z } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import type { FigureCardSpec } from "../karma.ts";
+import type { FigureCardSpec } from "../karma.js";
 import {
   activeSeats,
   boardPile,
@@ -8,7 +8,7 @@ import {
   isFigureCard,
   topCardOf,
   topFiguresOf,
-} from "../model.ts";
+} from "../model.js";
 import {
   allTopBoardCards,
   cardHasIcon,
@@ -23,7 +23,7 @@ import {
   trySelfExecute,
   trySuperExecute,
   winByCardEffect,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE8_FIGURES: readonly FigureCardSpec[] = [
   // F076: War decree + score non-figure -> score top of color from all boards & score any score card.

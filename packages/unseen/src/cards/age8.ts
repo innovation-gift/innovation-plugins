@@ -9,8 +9,8 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId, PileRef } from "@innovation/engine";
-import { UZ } from "../model.ts";
-import { chooseSafeIndex, safeCards, safeLimit, safeguard, safeguardAchievement } from "./helpers.ts";
+import { UZ } from "../model.js";
+import { chooseSafeIndex, safeCards, safeLimit, safeguard, safeguardAchievement } from "./helpers.js";
 
 export const age8: Record<string, CardEffect[]> = {
   // U076 (red): demand tuck all secrets (by index order); safeguard bottom purple board card.

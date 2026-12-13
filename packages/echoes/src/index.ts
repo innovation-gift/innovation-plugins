@@ -3,9 +3,9 @@ import { codeHash } from "../code-hash.json";
 import config from "../config.json";
 import configSchema from "../config.schema.json";
 import manifest from "../plugin.json";
-import { echoesCardHandlers } from "./cards.ts";
-import { ECHOES_CARD_DATA } from "./model.ts";
-import { echoesRuleHandlers } from "./rules.ts";
+import { echoesCardHandlers } from "./cards.js";
+import { ECHOES_CARD_DATA } from "./model.js";
+import { echoesRuleHandlers } from "./rules.js";
 
 export function echoesPlugin(): NativePluginBundle {
   const handlers: Record<string, HandlerFn> = {
@@ -22,7 +22,7 @@ export function echoesPlugin(): NativePluginBundle {
   };
 }
 
-export { bestSplayOf, ECHOES_CARD_DATA, EZ, forecastLimitOf, forecastOf, type EchoesConfig } from "./model.ts";
+export { bestSplayOf, ECHOES_CARD_DATA, EZ, forecastLimitOf, forecastOf, type EchoesConfig } from "./model.js";
 
 /** Canonical `PluginModule` factory export. */
 export const createPlugin = echoesPlugin;

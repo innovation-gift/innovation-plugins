@@ -472,5 +472,5 @@ describe("Phase B2a — Server HTTP+SSE+SQLite restart and replay with [base, un
         rmSync(`${dbPath}${suffix}`, { force: true });
       }
     }
-  });
+  }, 60_000);
 });

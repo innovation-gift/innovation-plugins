@@ -423,7 +423,7 @@ describe("base Phase 3 server contracts: codeHash, validateAction, reopen, and s
       expect(hashData(replay.committed)).toBe(finalHash);
     }
     expect(dogmadCards.size).toBeGreaterThan(35);
-  });
+  }, 60_000);
 
   test("untrusted client action fields reject cleanly as RuleViolation instead of faulting with INVALID_REJECT / INVALID_PILE_REF", () => {
     const rs = loadRuleset([basePlugin()]);

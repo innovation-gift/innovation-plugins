@@ -1,6 +1,6 @@
 import { cardOf, COLORS, Z } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import type { FigureCardSpec } from "../karma.ts";
+import type { FigureCardSpec } from "../karma.js";
 import {
   activeSeats,
   canSplayPile,
@@ -9,7 +9,7 @@ import {
   opponentsInTurnOrder,
   topCardOf,
   topCardsOf,
-} from "../model.ts";
+} from "../model.js";
 import {
   activeSetList,
   allTopBoardCards,
@@ -23,7 +23,7 @@ import {
   passiveKarma,
   scorePileOf,
   splayColor,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE6_FIGURES: readonly FigureCardSpec[] = [
   // F056: War decree + meld/tuck/score/return -> meld, tuck if red/blue, score top 5 or 6.

@@ -1,7 +1,7 @@
 import { cardOf, COLORS, countVisibleSlotIcon, Z } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import type { FigureCardSpec } from "../karma.ts";
-import { baseCfg, isFigureCard, opponentsInTurnOrder, topCardOf } from "../model.ts";
+import type { FigureCardSpec } from "../karma.js";
+import { baseCfg, isFigureCard, opponentsInTurnOrder, topCardOf } from "../model.js";
 import {
   allTopBoardCards,
   availableStandardAges,
@@ -16,7 +16,7 @@ import {
   scorePileOf,
   splayColor,
   trySuperExecute,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const AGE3_FIGURES: readonly FigureCardSpec[] = [
   // F026: Draw 3 -> score top red <4; passive 2-castle icon boost.

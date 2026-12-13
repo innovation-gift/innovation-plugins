@@ -16,7 +16,7 @@ import {
   topCardOf,
   type DecreeId,
   type KarmaGuardState,
-} from "./model.ts";
+} from "./model.js";
 
 export type WouldOpName =
   | "draw_action"

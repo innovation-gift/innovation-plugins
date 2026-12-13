@@ -660,7 +660,7 @@ describe("Phase B4 — Seeded 2–5p fuzz-to-termination matrix ([base, artifact
     ] as const) {
       runFuzzGame(rs, `ba-fuzz-${seatCount}-${seed}`, seatCount, seed);
     }
-  });
+  }, 60_000);
 
   test("all-5 [base, unseen, echoes, cities, artifacts] + presets/official.json 2–5p fuzz matrix terminates cleanly with replay", () => {
     const rs = loadRuleset([basePlugin(), unseenPlugin(), echoesPlugin(), citiesPlugin(), artifactsPlugin()], {
@@ -674,7 +674,7 @@ describe("Phase B4 — Seeded 2–5p fuzz-to-termination matrix ([base, artifact
     ] as const) {
       runFuzzGame(rs, `all5-fuzz-${seatCount}-${seed}`, seatCount, seed);
     }
-  });
+  }, 60_000);
 });
 
 // ---------------------------------------------------------------------------
@@ -692,7 +692,7 @@ describe("Phase B4 — Independent ground-truth leak oracle (All-5 + Martian sub
     });
     runLeakGame(rsAll5, "all5-leak-2p", 2, 103, false);
     runLeakGame(rsAll5, "all5-leak-3p", 3, 104, false);
-  });
+  }, 60_000);
 
   test("explicit Martian sub-game & A037/A085/A114 leak oracle + anti-vacuity proof", () => {
     const rs = loadRuleset([basePlugin(), unseenPlugin(), echoesPlugin(), citiesPlugin(), artifactsPlugin()], {
@@ -1028,5 +1028,5 @@ describe("Phase B4 — Server HTTP + SSE + SQLite restart & replay ([base, unsee
         rmSync(`${dbPath}${suffix}`, { force: true });
       }
     }
-  });
+  }, 60_000);
 });

@@ -4,7 +4,7 @@ import {
   executeStandaloneCardEffect,
   executeStandaloneSelfExecute,
   executeStandaloneSuperExecute,
-} from "./actions.ts";
+} from "./actions.js";
 import {
   activeSeats,
   boardPile,
@@ -22,7 +22,7 @@ import {
   subGameStateOf,
   topCards,
   turnOf,
-} from "./model.ts";
+} from "./model.js";
 
 const SIX_ICONS = ["castle", "crown", "leaf", "bulb", "factory", "clock"] as const;
 

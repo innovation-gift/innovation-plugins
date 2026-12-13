@@ -1,19 +1,19 @@
 import { effectHandler, effectHandlerName, isDogmaEffectKind, type CardEffect } from "@innovation/card-sdk";
 import type { CardId, HandlerFn } from "@innovation/engine";
-import { AGE0_CARDS } from "./cards/age0.ts";
-import { AGE1_FIGURES } from "./cards/age1.ts";
-import { AGE2_FIGURES } from "./cards/age2.ts";
-import { AGE3_FIGURES } from "./cards/age3.ts";
-import { AGE4_FIGURES } from "./cards/age4.ts";
-import { AGE5_FIGURES } from "./cards/age5.ts";
-import { AGE6_FIGURES } from "./cards/age6.ts";
-import { AGE7_FIGURES } from "./cards/age7.ts";
-import { AGE8_FIGURES } from "./cards/age8.ts";
-import { AGE9_FIGURES } from "./cards/age9.ts";
-import { AGE10_FIGURES } from "./cards/age10.ts";
-import { AGE11_FIGURES } from "./cards/age11.ts";
-import { registerFigureSpecs, type FigureCardSpec } from "./karma.ts";
-import { FIGURES_CARD_DATA } from "./model.ts";
+import { AGE0_CARDS } from "./cards/age0.js";
+import { AGE1_FIGURES } from "./cards/age1.js";
+import { AGE2_FIGURES } from "./cards/age2.js";
+import { AGE3_FIGURES } from "./cards/age3.js";
+import { AGE4_FIGURES } from "./cards/age4.js";
+import { AGE5_FIGURES } from "./cards/age5.js";
+import { AGE6_FIGURES } from "./cards/age6.js";
+import { AGE7_FIGURES } from "./cards/age7.js";
+import { AGE8_FIGURES } from "./cards/age8.js";
+import { AGE9_FIGURES } from "./cards/age9.js";
+import { AGE10_FIGURES } from "./cards/age10.js";
+import { AGE11_FIGURES } from "./cards/age11.js";
+import { registerFigureSpecs, type FigureCardSpec } from "./karma.js";
+import { FIGURES_CARD_DATA } from "./model.js";
 
 export const DEFERRED_FIGURES_CARDS: readonly string[] = [];
 

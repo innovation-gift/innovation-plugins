@@ -9,7 +9,7 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { UZ } from "../model.ts";
+import { UZ } from "../model.js";
 import {
   chooseAndSafeguardAchievement,
   chooseSafeIndex,
@@ -17,7 +17,7 @@ import {
   safeCards,
   safeLimit,
   safeguard,
-} from "./helpers.ts";
+} from "./helpers.js";
 
 export const age5: Record<string, CardEffect[]> = {
   // U046 (red): demand transfer hand cards matching activator's secret values to activator's score + draw 5; safeguard achievement matching a top card.

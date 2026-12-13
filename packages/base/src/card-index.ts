@@ -1,4 +1,4 @@
-import type { CardEffect } from "./cardctx.ts";
+import type { CardEffect } from "./cardctx.js";
 
 /**
  * Merges the age files (index 0 = age 1). Throws when a card is not a base

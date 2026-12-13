@@ -6,7 +6,7 @@ import {
   type CardEffect,
 } from "@innovation/card-sdk";
 import type { CardId } from "@innovation/engine";
-import { junkAvailableAchievement, pickCard, scorePileValue } from "./helpers.ts";
+import { junkAvailableAchievement, pickCard, scorePileValue } from "./helpers.js";
 
 export const age9: Record<string, CardEffect[]> = {
   // A086

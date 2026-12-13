@@ -24,7 +24,7 @@ import {
   type Splay,
   type SubGameState,
   type TurnState,
-} from "./model.ts";
+} from "./model.js";
 
 export type { Dest, ExchangeZone, Source };
 
