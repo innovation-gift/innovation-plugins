@@ -315,7 +315,7 @@ function runFrameQueue(
         const decision = scope.parleyDemandDecision[current.actor];
         if (decision === "avoided") return;
         if (decision === undefined && !current.resumed && !current.repeatCopy) {
-          const hand = handOf(ctx, current.actor);
+          const hand = ctx.query<CardId[]>("base.effectiveHand", { seat: current.actor });
           if (hand.length === 0) {
             scope.parleyDemandDecision[current.actor] = "accepted";
           } else {
@@ -340,7 +340,7 @@ function runFrameQueue(
       const decision = scope.parleyShareDecision[current.actor];
       if (decision === "declined") return;
       if (decision === undefined) {
-        const hand = handOf(ctx, current.actor);
+        const hand = ctx.query<CardId[]>("base.effectiveHand", { seat: current.actor });
         if (hand.length === 0) {
           scope.parleyShareDecision[current.actor] = "declined";
           return;
@@ -722,7 +722,7 @@ export function executeStandaloneCardEffect(
 }
 
 export function payParleyDogmaCost(ctx: Ctx, seat: Seat): boolean {
-  const hand = handOf(ctx, seat);
+  const hand = ctx.query<CardId[]>("base.effectiveHand", { seat });
   if (hand.length === 0) return false;
   const picked =
     hand.length === 1
@@ -774,7 +774,7 @@ function legal(ctx: Ctx, input: { seat: Seat }): unknown[] {
     const elig = ctx.slot<DogmaEligibility>("dogma.eligibility", { seat, color });
     if (elig.ok) actions.push({ type: "dogma", seat, color, card: elig.card });
   }
-  if (handOf(ctx, seat).length > 0) {
+  if (ctx.query<CardId[]>("base.effectiveHand", { seat }).length > 0) {
     for (const opp of opponentsInTurnOrder(ctx, seat)) {
       if (!isDistant(ctx, seat, opp)) continue;
       for (const color of COLORS) {

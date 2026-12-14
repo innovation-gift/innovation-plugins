@@ -570,7 +570,7 @@ export const figuresRuleHandlers = {
         if (!ctx.query<boolean>("base.isDistant", { a: input.seat, b: owner })) {
           return { ok: false, code: "INVALID_BOARD_OWNER" };
         }
-        if (ctx.pile(Z.hand(input.seat)).cards.length === 0) {
+        if (ctx.query<CardId[]>("base.effectiveHand", { seat: input.seat }).length === 0) {
           return { ok: false, code: "PARLEY_EMPTY_HAND" };
         }
         parley = true;
@@ -654,7 +654,7 @@ export const figuresRuleHandlers = {
         }
       }
     }
-    if (auspiceOk && ctx.pile(Z.hand(seat)).cards.length > 0) {
+    if (auspiceOk && hand.length > 0) {
       for (const opp of opponentsInTurnOrder(ctx, seat)) {
         if (!ctx.query<boolean>("base.isDistant", { a: seat, b: opp })) continue;
         for (const color of COLORS) {

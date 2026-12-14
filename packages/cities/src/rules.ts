@@ -141,8 +141,8 @@ function validateEndorseDogma(ctx: Ctx, args: EndorseDogmaArgs): ValidatedEndors
   }
   const parley = Boolean(elig.parley);
   if (parley) {
-    const ownHandAfterJunk = ctx.pile(Z.hand(args.seat)).cards.filter((id) => id !== args.endorseJunkCard);
-    if (ownHandAfterJunk.length === 0) {
+    const handAfterJunk = hand.filter((id) => id !== args.endorseJunkCard);
+    if (handAfterJunk.length === 0) {
       ctx.reject("PARLEY_EMPTY_HAND");
     }
   }
@@ -496,7 +496,7 @@ export const citiesRuleHandlers = {
           if (!city.icons.has(featured)) continue;
           for (const junkCardId of hand) {
             if (cardOf(ctx, junkCardId).age <= city.value) {
-              if (elig.parley && !ctx.pile(Z.hand(seat)).cards.some((id) => id !== junkCardId)) {
+              if (elig.parley && !hand.some((id) => id !== junkCardId)) {
                 continue;
               }
               const baseAction = {

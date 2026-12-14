@@ -186,7 +186,7 @@ export const slotHandlers = {
       if (!isDistant(ctx, input.seat, owner)) {
         return { ok: false, code: "INVALID_BOARD_OWNER" };
       }
-      if (handOf(ctx, input.seat).length === 0) {
+      if (ctx.query<CardId[]>("base.effectiveHand", { seat: input.seat }).length === 0) {
         return { ok: false, code: "PARLEY_EMPTY_HAND" };
       }
       parley = true;

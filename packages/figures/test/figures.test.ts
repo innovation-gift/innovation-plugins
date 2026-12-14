@@ -1556,4 +1556,37 @@ describe("Phase B5 — Targeted complex Figures & Age 0 cards", () => {
       if (sBoth.outcome.status === "rejected") expect(sBoth.outcome.error.code).toBe("CONFLICTING_ACHIEVE_SOURCE");
     }
   });
+
+  test("F074 effectiveHand enables distant Parley dogma and payment using opponent hand cards when own hand is empty", () => {
+    const rs = loadRuleset([basePlugin(), figuresPlugin()]);
+    const seats = ["alice", "bob", "carol", "dave"];
+    const { state } = newPlaying(rs, seats, 416);
+    for (const s of seats) ensurePile(state, Z.hand(s)).cards = [];
+    // Alice has F074 on purple before her first action (actionsCompletedThisTurn === 0), empty physical hand.
+    // Bob has 2 cards in hand -> Alice's effectiveHand has ["B001", "B002"].
+    // Distant Carol has B012 (Writing: draw a 2) on blue.
+    place(state, "F074", Z.board("alice", "purple"));
+    place(state, "B001", Z.hand("bob"));
+    place(state, "B002", Z.hand("bob"));
+    place(state, "B012", Z.board("carol", "blue"));
+
+    const m0 = { committed: state, open: null };
+    const legal = matchLegal(rs, m0, "alice") as Array<Record<string, unknown>>;
+    expect(legal.some((a) => a.type === "dogma" && a.boardOwner === "carol" && a.color === "blue" && a.parley === true)).toBe(true);
+    expect(validateAction(rs, m0, { type: "dogma", seat: "alice", color: "blue", boardOwner: "carol" }).ok).toBe(true);
+
+    const rStart = submit(rs, m0, { type: "dogma", seat: "alice", color: "blue", boardOwner: "carol" });
+    expect(rStart.outcome.status).toBe("pending");
+    expect(rStart.match.open!.pending.seat).toBe("alice");
+    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma");
+    expect(rStart.match.open!.pending.options.map((o) => o.id)).toEqual(["B001", "B002"]);
+
+    // Alice returns B001 from Bob's hand to pay Parley!
+    const rDone = answer(rs, rStart.match, "alice", ["B001"]);
+    expect(rDone.outcome.status).toBe("committed");
+    const finalSt = rDone.match.committed as KernelState;
+    expect(ensurePile(finalSt, Z.deck(1)).cards[0]).toBe("B001");
+    expect(ensurePile(finalSt, Z.hand("bob")).cards).not.toContain("B001");
+    expect(ensurePile(finalSt, Z.hand("alice")).cards.length).toBeGreaterThanOrEqual(1);
+  });
 });
