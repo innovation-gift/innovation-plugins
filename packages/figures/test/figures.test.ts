@@ -1578,7 +1578,7 @@ describe("Phase B5 — Targeted complex Figures & Age 0 cards", () => {
     const rStart = submit(rs, m0, { type: "dogma", seat: "alice", color: "blue", boardOwner: "carol" });
     expect(rStart.outcome.status).toBe("pending");
     expect(rStart.match.open!.pending.seat).toBe("alice");
-    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma");
+    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma:B012");
     expect(rStart.match.open!.pending.options.map((o) => o.id)).toEqual(["B001", "B002"]);
 
     // Alice returns B001 from Bob's hand to pay Parley!

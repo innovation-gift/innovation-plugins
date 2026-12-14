@@ -694,7 +694,7 @@ export const figuresRuleHandlers = {
     if (!args.auspice) return { action: "pass" };
     const v = validateAuspiceDogma(ctx, args);
     ctx.op("spendAction");
-    if (v.parley && !ctx.invoke<boolean>("base", "payParleyDogma", { seat: args.seat })) {
+    if (v.parley && !ctx.invoke<boolean>("base", "payParleyDogma", { seat: args.seat, card: v.card })) {
       if (!ctx.finished()) ctx.invoke("base", "finishAction");
       return { action: "replace", result: null };
     }

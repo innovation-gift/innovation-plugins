@@ -540,7 +540,7 @@ export const citiesRuleHandlers = {
     ctx.op("citiesMarkEndorsed", {});
     ctx.op("junk", { seat: args.seat, card: v.junkCardId, from: "hand" });
     if (v.parley && !ctx.finished()) {
-      if (!ctx.invoke<boolean>("base", "payParleyDogma", { seat: args.seat })) {
+      if (!ctx.invoke<boolean>("base", "payParleyDogma", { seat: args.seat, card: v.dogmaCardId })) {
         if (!ctx.finished()) ctx.invoke("base", "finishAction");
         return { action: "replace", result: null };
       }

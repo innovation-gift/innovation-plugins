@@ -580,7 +580,7 @@ describe("Phase B4 — All 4 pairwise combos & all-5 [base, unseen, echoes, citi
       let res = submit(rs, { committed: state, open: null }, { type: "meld", seat: "alice", card: "A016" });
       while (res.outcome.status === "pending") {
         const p = res.outcome.pending;
-        const pick = p.prompt === "echoes.foreseen_dogma" ? ["no"] : p.options.slice(0, p.min).map((o) => o.id);
+        const pick = p.prompt.startsWith("echoes.foreseen_dogma") ? ["no"] : p.options.slice(0, p.min).map((o) => o.id);
         res = answer(rs, res.match, p.seat, pick);
       }
       expect(res.outcome.status).toBe("committed");
