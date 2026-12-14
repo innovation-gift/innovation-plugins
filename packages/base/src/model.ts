@@ -145,6 +145,21 @@ export function activeSeats(ctx: Ctx): Seat[] {
   return ctx.seats().filter((seat) => !out.includes(seat));
 }
 
+/**
+ * In 4+ active-player games, seats that are neither equal nor immediate
+ * neighbors in circular active-seat order are "distant" (Parley applies).
+ */
+export function isDistant(ctx: Ctx, a: Seat, b: Seat): boolean {
+  if (a === b) return false;
+  const active = activeSeats(ctx);
+  if (active.length < 4) return false;
+  const ia = active.indexOf(a);
+  const ib = active.indexOf(b);
+  if (ia === -1 || ib === -1) return false;
+  const diff = Math.abs(ia - ib);
+  return Math.min(diff, active.length - diff) > 1;
+}
+
 /** Seats after `seat` in turn order, skipping eliminated seats. */
 export function opponentsInTurnOrder(ctx: Ctx, seat: Seat): Seat[] {
   const seats = ctx.seats();

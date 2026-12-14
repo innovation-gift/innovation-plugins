@@ -7,6 +7,7 @@ import {
   effectHandlerName,
   effectsOf,
   handOf,
+  isDistant,
   isEliminated,
   opponentsInTurnOrder,
   subGameStateOf,
@@ -106,6 +107,8 @@ interface Scope {
   lastChildMutated: boolean;
   anyOpponentShared: boolean;
   aborted: boolean;
+  parleyShareDecision: Record<Seat, "paid" | "declined">;
+  parleyDemandDecision: Record<Seat, "avoided" | "accepted">;
   state: ScopeState;
 }
 
@@ -133,6 +136,8 @@ function newScope(
     lastChildMutated: false,
     anyOpponentShared: false,
     aborted: false,
+    parleyShareDecision: {},
+    parleyDemandDecision: {},
     state: { demandTransferred: false, demandReturned: false, data: {} },
   };
 }
@@ -306,6 +311,55 @@ function runFrameQueue(
         {},
       );
       if (demandVerdict.skip) return;
+      if (isDistant(ctx, current.activator, current.actor)) {
+        const decision = scope.parleyDemandDecision[current.actor];
+        if (decision === "avoided") return;
+        if (decision === undefined && !current.resumed && !current.repeatCopy) {
+          const hand = handOf(ctx, current.actor);
+          if (hand.length === 0) {
+            scope.parleyDemandDecision[current.actor] = "accepted";
+          } else {
+            const [picked] = ctx.choose({
+              seat: current.actor,
+              prompt: "base.parley_avoid_demand",
+              options: hand.map((id) => ({ id })),
+              min: 0,
+              max: 1,
+              ordered: false,
+            });
+            if (picked !== undefined && ctx.op<boolean>("return", { seat: current.actor, card: picked, from: "hand" })) {
+              scope.parleyDemandDecision[current.actor] = "avoided";
+              return;
+            }
+            scope.parleyDemandDecision[current.actor] = "accepted";
+          }
+        }
+      }
+    }
+    if (current.sharing && isDistant(ctx, current.activator, current.actor)) {
+      const decision = scope.parleyShareDecision[current.actor];
+      if (decision === "declined") return;
+      if (decision === undefined) {
+        const hand = handOf(ctx, current.actor);
+        if (hand.length === 0) {
+          scope.parleyShareDecision[current.actor] = "declined";
+          return;
+        }
+        const [picked] = ctx.choose({
+          seat: current.actor,
+          prompt: "base.parley_share",
+          options: hand.map((id) => ({ id })),
+          min: 0,
+          max: 1,
+          ordered: false,
+        });
+        if (picked !== undefined && ctx.op<boolean>("return", { seat: current.actor, card: picked, from: "hand" })) {
+          scope.parleyShareDecision[current.actor] = "paid";
+        } else {
+          scope.parleyShareDecision[current.actor] = "declined";
+          return;
+        }
+      }
     }
     const execVerdict = ctx.reduceHook<{ skip?: boolean; extraRepeats?: number; valueDelta?: number }>(
       "beforeExecuteEffect",
@@ -667,11 +721,33 @@ export function executeStandaloneCardEffect(
   runFrameQueue(ctx, scopes, frames, { actionValueDelta: 0, soleMajoritySeat: null, startEpoch });
 }
 
+export function payParleyDogmaCost(ctx: Ctx, seat: Seat): boolean {
+  const hand = handOf(ctx, seat);
+  if (hand.length === 0) return false;
+  const picked =
+    hand.length === 1
+      ? hand[0]!
+      : ctx.choose({
+          seat,
+          prompt: "base.parley_dogma",
+          options: hand.map((id) => ({ id })),
+          min: 1,
+          max: 1,
+          ordered: false,
+        })[0];
+  if (picked === undefined) return false;
+  return ctx.op<boolean>("return", { seat, card: picked, from: "hand" });
+}
+
 function dogmaAction(ctx: Ctx, action: ActionOf<{ color: string; boardOwner?: Seat }>): void {
   const { seat, color } = action;
   const boardOwner = action.boardOwner ?? seat;
   const elig = validateDogma(ctx, action);
   ctx.op("spendAction");
+  if (elig.parley && !payParleyDogmaCost(ctx, seat)) {
+    advanceTurn(ctx);
+    return;
+  }
   executeDogma(ctx, { seat, color, card: elig.card, boardOwner, foreseen: false });
   advanceTurn(ctx);
 }
@@ -697,6 +773,17 @@ function legal(ctx: Ctx, input: { seat: Seat }): unknown[] {
   for (const color of COLORS) {
     const elig = ctx.slot<DogmaEligibility>("dogma.eligibility", { seat, color });
     if (elig.ok) actions.push({ type: "dogma", seat, color, card: elig.card });
+  }
+  if (handOf(ctx, seat).length > 0) {
+    for (const opp of opponentsInTurnOrder(ctx, seat)) {
+      if (!isDistant(ctx, seat, opp)) continue;
+      for (const color of COLORS) {
+        const elig = ctx.slot<DogmaEligibility>("dogma.eligibility", { seat, color, boardOwner: opp });
+        if (elig.ok && elig.parley) {
+          actions.push({ type: "dogma", seat, color, boardOwner: opp, card: elig.card, parley: true });
+        }
+      }
+    }
   }
   return actions;
 }

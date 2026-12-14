@@ -11,10 +11,10 @@
     "foreseenDogmaOptional": true
   },
   "setup": {
-    "dealEchoesAge1": 1
+    "dealEchoesAge1": 0
   },
   "draw": {
-    "deckOrder": "echoes_first"
+    "deckOrder": "unique_highest"
   },
   "achievements": {
     "special": [

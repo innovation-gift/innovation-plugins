@@ -42,9 +42,42 @@ function compareIds(a: string, b: string): number {
   return a < b ? -1 : a > b ? 1 : 0;
 }
 
-function orderedDecksForAge(ctx: Ctx, age: number): PileRef[] {
+/**
+ * Returns true iff `seat` has at least one top card and its highest top card
+ * value is unique (no other color pile shares that highest value).
+ */
+function hasUniqueHighestTop(ctx: Ctx, seat: Seat): boolean {
+  let maxVal = -Infinity;
+  let count = 0;
+  for (const color of COLORS) {
+    const cards = ctx.pile(Z.board(seat, color)).cards;
+    const top = cards[cards.length - 1];
+    if (top === undefined) continue;
+    const val = cardOf(ctx, top).value;
+    if (val > maxVal) {
+      maxVal = val;
+      count = 1;
+    } else if (val === maxVal) {
+      count++;
+    }
+  }
+  return count === 1;
+}
+
+function orderedDecksForAge(ctx: Ctx, age: number, seat?: Seat): PileRef[] {
   const decks = ctx.query<PileRef[]>("base.decksForAge", { age });
-  const preferredZone = echoesCfg(ctx).draw.deckOrder === "base_first" ? "deck" : "echoesDeck";
+  const mode = echoesCfg(ctx).draw.deckOrder;
+  if (mode === "unique_highest") {
+    if (age === 0) return decks;
+    const base = decks.filter((d) => d.zone === "deck");
+    const echoes = decks.filter((d) => d.zone === "echoesDeck");
+    const rest = decks.filter((d) => d.zone !== "deck" && d.zone !== "echoesDeck");
+    if (seat !== undefined && hasUniqueHighestTop(ctx, seat)) {
+      return [...echoes, ...base, ...rest];
+    }
+    return [...base, ...rest];
+  }
+  const preferredZone = mode === "base_first" ? "deck" : "echoesDeck";
   const preferred = decks.filter((d) => d.zone === preferredZone);
   const rest = decks.filter((d) => d.zone !== preferredZone);
   return [...preferred, ...rest];
@@ -337,7 +370,7 @@ export const echoesRuleHandlers = {
       const decks =
         input.set !== undefined
           ? ctx.query<PileRef[]>("base.decksForAge", { age: a, set: input.set })
-          : orderedDecksForAge(ctx, a);
+          : orderedDecksForAge(ctx, a, input.seat);
       for (const deck of decks) {
         if (ctx.pile(deck).cards.length > 0) return { deck, age: a };
       }
@@ -357,8 +390,8 @@ export const echoesRuleHandlers = {
     return visibleBonusPoints(ctx, input.seat);
   },
 
-  qOrderedDecksForAge(ctx: Ctx, input: { age: number }): PileRef[] {
-    return orderedDecksForAge(ctx, input.age);
+  qOrderedDecksForAge(ctx: Ctx, input: { age: number; seat?: Seat }): PileRef[] {
+    return orderedDecksForAge(ctx, input.age, input.seat);
   },
 
   modDeckForCard(_ctx: Ctx, { input, value }: { input: { set: string; age: number }; value: PileRef }): PileRef {

@@ -46,7 +46,7 @@ interface DogmaBuildFramesInput {
 }
 
 type DogmaEligibility =
-  | { ok: true; card: CardId }
+  | { ok: true; card: CardId; parley?: boolean }
   | { ok: false; code: string; params?: Record<string, Json> };
 
 interface EndorseDogmaArgs {
@@ -67,6 +67,7 @@ interface ValidatedEndorse {
   cityCardId: CardId;
   junkCardId: CardId;
   auspice: boolean;
+  parley: boolean;
 }
 
 function compareIds(a: string, b: string): number {
@@ -138,6 +139,13 @@ function validateEndorseDogma(ctx: Ctx, args: EndorseDogmaArgs): ValidatedEndors
       cityValue: cityCard.value,
     });
   }
+  const parley = Boolean(elig.parley);
+  if (parley) {
+    const ownHandAfterJunk = ctx.pile(Z.hand(args.seat)).cards.filter((id) => id !== args.endorseJunkCard);
+    if (ownHandAfterJunk.length === 0) {
+      ctx.reject("PARLEY_EMPTY_HAND");
+    }
+  }
   return {
     color: args.color as string,
     boardOwner: (args.boardOwner ?? args.seat) as Seat,
@@ -146,6 +154,7 @@ function validateEndorseDogma(ctx: Ctx, args: EndorseDogmaArgs): ValidatedEndors
     cityCardId: cityId,
     junkCardId: args.endorseJunkCard,
     auspice,
+    parley,
   };
 }
 
@@ -487,11 +496,15 @@ export const citiesRuleHandlers = {
           if (!city.icons.has(featured)) continue;
           for (const junkCardId of hand) {
             if (cardOf(ctx, junkCardId).age <= city.value) {
+              if (elig.parley && !ctx.pile(Z.hand(seat)).cards.some((id) => id !== junkCardId)) {
+                continue;
+              }
               const baseAction = {
                 type: "dogma",
                 seat,
                 color,
                 ...(boardOwner !== seat ? { boardOwner } : {}),
+                ...(elig.parley ? { parley: true } : {}),
                 card: elig.card,
                 endorseCityColor: city.color,
                 endorseJunkCard: junkCardId,
@@ -526,6 +539,12 @@ export const citiesRuleHandlers = {
     ctx.op("spendAction");
     ctx.op("citiesMarkEndorsed", {});
     ctx.op("junk", { seat: args.seat, card: v.junkCardId, from: "hand" });
+    if (v.parley && !ctx.finished()) {
+      if (!ctx.invoke<boolean>("base", "payParleyDogma", { seat: args.seat })) {
+        if (!ctx.finished()) ctx.invoke("base", "finishAction");
+        return { action: "replace", result: null };
+      }
+    }
     if (!ctx.finished()) {
       ctx.invoke("base", "runDogma", {
         seat: args.seat,

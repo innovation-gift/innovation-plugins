@@ -312,7 +312,7 @@ describe("Phase B2a — @innovation/echoes codeHash and card-index guards", () =
 // ---------------------------------------------------------------------------
 
 describe("Phase B2a — supply, setup.deal, draw.selectDeck, deck routing, and forecast capacity", () => {
-  test("supply spawns only implemented Echoes cards, registers 5 specials, +1 target, deals 1 Echoes + 1 Base to all 4 seats, and falls back to Base on Age-1 depletion", () => {
+  test("supply spawns only implemented Echoes cards, registers 5 specials, +1 target, deals 2 Base cards by default, and supports configurable dealEchoesAge1 with Base depletion fallback", () => {
     const rs = loadRuleset([basePlugin(), echoesPlugin()]);
     const { match } = startMatch(rs, { matchId: "setup-4p", seats: ["alice", "bob", "cara", "dave"], seed: 11 });
     const s = match.committed;
@@ -333,14 +333,31 @@ describe("Phase B2a — supply, setup.deal, draw.selectDeck, deck routing, and f
     expect(allEchoesSpawned).toHaveLength(115);
     expect(allEchoesSpawned.sort()).toEqual(Object.keys(ECHOES_CARDS).sort());
 
-    // All 4 seats receive 1 Echoes + 1 Base (11 Age-1 Echoes cards remain in echoesDeck(1)).
+    // Default 4th-ed. setup: all 4 seats receive 2 Base Age-1 cards only (all 15 Age-1 Echoes cards remain in echoesDeck(1)).
     for (const seat of ["alice", "bob", "cara", "dave"]) {
       const hand = s.piles[pileKey(Z.hand(seat))]!.cards;
+      expect(hand).toHaveLength(2);
+      expect(hand.filter((id) => id.startsWith("E"))).toHaveLength(0);
+      expect(hand.filter((id) => id.startsWith("B"))).toHaveLength(2);
+    }
+    expect(s.piles[pileKey(EZ.deck(1))]!.cards).toHaveLength(15);
+
+    // Explicit dealEchoesAge1=1 variant deals 1 Echoes + 1 Base to each seat.
+    const rsOneEchoes = loadRuleset([basePlugin(), echoesPlugin()], {
+      match: { config: { echoes: { setup: { dealEchoesAge1: 1 } } } },
+    });
+    const { match: oneMatch } = startMatch(rsOneEchoes, {
+      matchId: "setup-4p-one",
+      seats: ["alice", "bob", "cara", "dave"],
+      seed: 11,
+    });
+    for (const seat of ["alice", "bob", "cara", "dave"]) {
+      const hand = oneMatch.committed.piles[pileKey(Z.hand(seat))]!.cards;
       expect(hand).toHaveLength(2);
       expect(hand.filter((id) => id.startsWith("E"))).toHaveLength(1);
       expect(hand.filter((id) => id.startsWith("B"))).toHaveLength(1);
     }
-    expect(s.piles[pileKey(EZ.deck(1))]!.cards).toHaveLength(11);
+    expect(oneMatch.committed.piles[pileKey(EZ.deck(1))]!.cards).toHaveLength(11);
 
     // Explicit depletion fallback: 4 seats × 4 Echoes requested = 16 > 15 Age-1 Echoes cards -> last seat gets 3 Echoes + 1 Base.
     const rsDeplete = loadRuleset([basePlugin(), echoesPlugin()], {
@@ -427,6 +444,64 @@ describe("Phase B2a — supply, setup.deal, draw.selectDeck, deck routing, and f
     const drawRes = submit(rsBaseFirst, g2.wrap(g2.state), { type: "draw", seat: "alice" });
     expect(drawRes.outcome.status).toBe("committed");
     expect(drawRes.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toContain(base3Top);
+  });
+
+  test("default unique_highest draw rule: draws Echoes only when highest top card is unique; draws Base on ties or empty board", () => {
+    const rs = loadRuleset([basePlugin(), echoesPlugin()]);
+
+    // 1. Empty board -> draws Base (Age 1), NOT Echoes.
+    const gEmpty = playingMatch(rs, ["alice", "bob"], 21);
+    const base1Top = gEmpty.state.piles[pileKey(Z.deck(1))]!.cards.at(-1)!;
+    const rEmpty = submit(rs, gEmpty.wrap(gEmpty.state), { type: "draw", seat: "alice" });
+    expect(rEmpty.outcome.status).toBe("committed");
+    expect(rEmpty.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toContain(base1Top);
+
+    // 2. Single top card [1] -> unique highest -> draws Echoes (Age 1).
+    const gSingle = playingMatch(rs, ["alice", "bob"], 22);
+    place(gSingle.state, "B001", Z.board("alice", "red"));
+    const echoes1Top = gSingle.state.piles[pileKey(EZ.deck(1))]!.cards.at(-1)!;
+    const rSingle = submit(rs, gSingle.wrap(gSingle.state), { type: "draw", seat: "alice" });
+    expect(rSingle.outcome.status).toBe("committed");
+    expect(rSingle.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toContain(echoes1Top);
+
+    // 3. Two top 1s [1, 1] -> tied highest -> draws Base (Age 1), NOT Echoes.
+    const gTie1 = playingMatch(rs, ["alice", "bob"], 23);
+    place(gTie1.state, "B001", Z.board("alice", "red"));
+    place(gTie1.state, "B004", Z.board("alice", "yellow"));
+    const base1TieTop = gTie1.state.piles[pileKey(Z.deck(1))]!.cards.at(-1)!;
+    const rTie1 = submit(rs, gTie1.wrap(gTie1.state), { type: "draw", seat: "alice" });
+    expect(rTie1.outcome.status).toBe("committed");
+    expect(rTie1.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toContain(base1TieTop);
+
+    // 4. Two top 3s + a top 1 [3, 3, 1] -> tied highest -> draws Base (Age 3); if Base 3 is empty, moves to Base 4 (NEVER Echoes 3).
+    const gTie3 = playingMatch(rs, ["alice", "bob"], 24);
+    place(gTie3.state, "B026", Z.board("alice", "red")); // 3
+    place(gTie3.state, "B030", Z.board("alice", "green")); // 3
+    place(gTie3.state, "B004", Z.board("alice", "yellow")); // 1
+    ensurePile(gTie3.state, Z.deck(3)).cards = [];
+    const base4Top = gTie3.state.piles[pileKey(Z.deck(4))]!.cards.at(-1)!;
+    expect(gTie3.state.piles[pileKey(EZ.deck(3))]!.cards.length).toBeGreaterThan(0);
+    const rTie3 = submit(rs, gTie3.wrap(gTie3.state), { type: "draw", seat: "alice" });
+    expect(rTie3.outcome.status).toBe("committed");
+    expect(rTie3.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toContain(base4Top);
+
+    // 5. Unique highest [3, 1, 1] -> draws Echoes (Age 3); if Echoes 3 is empty, falls back to Base 3.
+    const gUnique3 = playingMatch(rs, ["alice", "bob"], 25);
+    place(gUnique3.state, "B026", Z.board("alice", "red")); // 3
+    place(gUnique3.state, "B004", Z.board("alice", "yellow")); // 1
+    place(gUnique3.state, "B009", Z.board("alice", "green")); // 1
+    const echoes3Top = gUnique3.state.piles[pileKey(EZ.deck(3))]!.cards.at(-1)!;
+    const rUnique3 = submit(rs, gUnique3.wrap(gUnique3.state), { type: "draw", seat: "alice" });
+    expect(rUnique3.outcome.status).toBe("committed");
+    expect(rUnique3.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toContain(echoes3Top);
+
+    const gFallback = playingMatch(rs, ["alice", "bob"], 26);
+    place(gFallback.state, "B026", Z.board("alice", "red")); // unique 3
+    ensurePile(gFallback.state, EZ.deck(3)).cards = [];
+    const base3FbTop = gFallback.state.piles[pileKey(Z.deck(3))]!.cards.at(-1)!;
+    const rFallback = submit(rs, gFallback.wrap(gFallback.state), { type: "draw", seat: "alice" });
+    expect(rFallback.outcome.status).toBe("committed");
+    expect(rFallback.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toContain(base3FbTop);
   });
 
   test("forecast capacity respects all 5 splays, preserves excess on tighter splay, and clears on elimination", () => {
@@ -1070,9 +1145,9 @@ describe("Phase B2a — 7 boundary cards (E001, E010, E030, E032, E038, E043, E1
     place(state, "B056", Z.score("alice")); // age 6
     place(state, "B066", Z.score("alice")); // age 7
     place(state, "B016", Z.score("alice")); // age 2 -> 6+7+2 = 15 (+ bonus 3 = 18 >= 15)
-    // Ensure top of deck(3) is a non-green age-3 card so E030 remains top green when Alice melds it!
-    place(state, "B026", EZ.deck(3), "top"); // red age 3 (or base deck 3; put on echoesDeck(3) since echoes_first!)
-    place(state, "B036", EZ.deck(4), "top"); // red age 4
+    // Alice has unique highest top 3 (E030) -> draws from echoesDeck(3); Bob has tied top 1s (B003 & B009) -> draws from base deck(4)!
+    place(state, "B026", EZ.deck(3), "top"); // red age 3
+    place(state, "B036", Z.deck(4), "top"); // red age 4
 
     // Step 1: Bob echo chooses "4" (draws B036)
     let res = submit(rs, wrap(state), { type: "dogma", seat: "alice", color: "green" });

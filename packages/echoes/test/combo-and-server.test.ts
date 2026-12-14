@@ -248,7 +248,7 @@ describe("Phase B2a — presets/official.json compatibility & [base, unseen, ech
     place(s2, "B056", Z.score("alice")); // 6
     place(s2, "B066", Z.score("alice")); // 7
     place(s2, "B016", Z.score("alice")); // 2 -> score 15 (+ bonus 3 = 18 >= 15)
-    place(s2, "B026", EZ.deck(3), "top"); // red age 3
+    place(s2, "B026", Z.deck(3), "top"); // red age 3 (Alice has tied top 4s B036 & E043 -> draws Base)
 
     let r2 = submit(rs, { committed: s2, open: null }, { type: "meld", seat: "alice", card: "B036" });
     expect(r2.outcome.status).toBe("pending");

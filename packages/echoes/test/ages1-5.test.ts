@@ -229,7 +229,9 @@ class ForecastLeakOracle {
   }
 }
 
-const rs = loadRuleset([basePlugin(), echoesPlugin()]);
+const rs = loadRuleset([basePlugin(), echoesPlugin()], {
+  match: { config: { echoes: { draw: { deckOrder: "echoes_first" } } } },
+});
 
 // ---------------------------------------------------------------------------
 // 1. All-55 Ages 1–5 Smoke Test (dogma + foreseen dogma)
@@ -1084,7 +1086,9 @@ describe("Phase B2b — Age 4 Echoes cards", () => {
         }),
       },
     };
-    const rsProbe = loadRuleset([basePlugin(), echoesPlugin(), selfExecHelper]);
+    const rsProbe = loadRuleset([basePlugin(), echoesPlugin(), selfExecHelper], {
+      match: { config: { echoes: { draw: { deckOrder: "echoes_first" } } } },
+    });
     const g42Empty = playingMatch(rsProbe);
     place(g42Empty.state, "T042", Z.board("alice", "red"));
     place(g42Empty.state, "E002", EZ.deck(1), "top"); // Age 1 drawn by Bob on empty board (0 + 0 -> 1)

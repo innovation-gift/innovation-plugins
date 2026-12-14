@@ -37,7 +37,7 @@
       "required": ["deckOrder"],
       "additionalProperties": false,
       "properties": {
-        "deckOrder": { "enum": ["echoes_first", "base_first"] }
+        "deckOrder": { "enum": ["unique_highest", "echoes_first", "base_first"] }
       }
     },
     "achievements": {
