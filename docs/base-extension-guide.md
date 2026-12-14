@@ -149,7 +149,7 @@ This guide documents the live extension surface exposed by `@innovation/base` on
 | `checkVictory` | `undefined` | Evaluate achievement victory condition |
 | `advanceTurn` | `undefined` | Check specials/victory and advance turn if `actionsRemaining <= 0` or active seat eliminated (**does not** call `spendAction` — call `ctx.op("spendAction")` first) |
 | `finishAction` | `undefined` | Alias for `advanceTurn` at the end of a custom turn action (still requires calling `ctx.op("spendAction")` first) |
-| `payParleyDogma` | `{ seat }` | Prompts (if hand > 1) and returns 1 card from `seat`'s hand to pay the Parley cost for dogmaing a distant top card |
+| `payParleyDogma` | `{ seat, card? }` | Prompts (if hand > 1) and returns 1 card from `seat`'s hand to pay the Parley cost for dogmaing a distant top card (`card` scopes the prompt key as `base.parley_dogma:<card>`) |
 | `runDogma` | `{ seat, color, card, boardOwner?, foreseen?, endorsed?, auspice? }` | Validate and run a full dogma execution without spending an action or advancing the turn (`foreseen`, `endorsed`, `auspice` mark root scope only) |
 | `runSelfExecute` | `{ seat, card, nonDemandIndex?, forceOptional?, decisionSeat? }` | Run a standalone self-execution of a card's non-demand effects with full `subGameState.epoch` safety |
 | `runSuperExecute` | `{ seat, card }` | Run a standalone super-execution (demands + sharing + non-demand effects) with full `subGameState.epoch` safety |

@@ -10,6 +10,7 @@ import {
   matchView,
   nextInt,
   pileKey,
+  redactEvent,
   reopen,
   seedToState,
   startMatch,
@@ -586,7 +587,7 @@ describe("4+ player Parley rules (distant share, distant demand avoidance, dista
     expect(r3.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(2); // own draw + share bonus!
   });
 
-  test("score pile exposes public card-back ages and sets to opponents while hiding card identities", () => {
+  test("score pile exposes public card-back ages and sets to opponents and spectators (including redacted move events) while hiding card identities", () => {
     const g = setupFourPlayer(56);
     place(g.state, "B012", Z.score("alice")); // Base age 1
     place(g.state, "B036", Z.score("alice")); // Base age 4
@@ -596,13 +597,36 @@ describe("4+ player Parley rules (distant share, distant demand avoidance, dista
     expect(aliceOwnScore.cards).toEqual(["B012", "B036"]);
     expect(aliceOwnScore.count).toBe(2);
 
-    const bobView = matchView(g.rs, g.wrap(g.state), "bob");
-    const aliceScoreForBob = bobView.piles.find((p) => p.zone === "score" && p.seat === "alice")!;
-    expect(aliceScoreForBob.cards).toBeUndefined();
-    expect(aliceScoreForBob.count).toBe(2);
-    expect(aliceScoreForBob.backs).toEqual([
-      { age: 1, set: "base" },
-      { age: 4, set: "base" },
-    ]);
+    for (const viewer of ["bob", null] as const) {
+      const view = matchView(g.rs, g.wrap(g.state), viewer);
+      const scorePile = view.piles.find((p) => p.zone === "score" && p.seat === "alice")!;
+      expect(scorePile.cards).toBeUndefined();
+      expect(scorePile.count).toBe(2);
+      expect(scorePile.backs).toEqual([
+        { age: 1, set: "base" },
+        { age: 4, set: "base" },
+      ]);
+    }
+
+    // Score move event redaction exposes toBack { age, set } to opponent & spectator without revealing card ID.
+    const gMove = setupFourPlayer(57);
+    place(gMove.state, "B004", Z.board("alice", "yellow")); // Agriculture: return hand card -> draw & score age+1
+    place(gMove.state, "B001", Z.hand("alice"));
+    const res = submit(gMove.rs, gMove.wrap(gMove.state), { type: "dogma", seat: "alice", color: "yellow" });
+    const done = res.outcome.status === "pending" ? answer(gMove.rs, res.match, "alice", ["B001"]) : res;
+    expect(done.outcome.status).toBe("committed");
+    const events = done.outcome.status === "committed" ? done.outcome.events : [];
+    const scoreMove = events.find(
+      (e) => e.type === "move" && e.to.zone === "score" && e.to.seat === "alice",
+    );
+    expect(scoreMove).toBeDefined();
+    for (const viewer of ["bob", null] as const) {
+      const red = redactEvent(scoreMove!, viewer);
+      expect(red?.type).toBe("move");
+      if (red?.type === "move") {
+        expect(red.card).toBeNull();
+        expect(red.back).toEqual({ age: 2, set: "base" });
+      }
+    }
   });
 });

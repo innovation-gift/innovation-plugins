@@ -187,7 +187,7 @@ export const lifecycleHandlers = {
     if (!input || typeof input !== "object" || typeof input.seat !== "string" || !ctx.seats().includes(input.seat)) {
       ctx.reject("INVALID_SEAT");
     }
-    if (input.card !== undefined && typeof input.card !== "string") {
+    if (input.card !== undefined && (typeof input.card !== "string" || !ctx.cardIds().includes(input.card))) {
       ctx.reject("INVALID_CARD");
     }
     return payParleyDogmaCost(ctx, input.seat, input.card);
