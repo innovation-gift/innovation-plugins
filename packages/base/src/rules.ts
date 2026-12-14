@@ -4,6 +4,7 @@ import {
   executeStandaloneCardEffect,
   executeStandaloneSelfExecute,
   executeStandaloneSuperExecute,
+  payParleyDogmaCost,
 } from "./actions.js";
 import {
   activeSeats,
@@ -181,6 +182,12 @@ export const lifecycleHandlers = {
   },
   finishAction(ctx: Ctx): void {
     advanceTurn(ctx);
+  },
+  payParleyDogma(ctx: Ctx, input: { seat: Seat }): boolean {
+    if (!input || typeof input !== "object" || typeof input.seat !== "string" || !ctx.seats().includes(input.seat)) {
+      ctx.reject("INVALID_SEAT");
+    }
+    return payParleyDogmaCost(ctx, input.seat);
   },
   runDogma(
     ctx: Ctx,

@@ -110,6 +110,7 @@
     { "id": "base.drawAge", "handler": "qDrawAge" },
     { "id": "base.effectiveHand", "handler": "qEffectiveHand" },
     { "id": "base.specialAchievementDelta", "handler": "qSpecialAchievementDelta" },
-    { "id": "base.bookkeepingChanges", "handler": "qBookkeepingChanges" }
+    { "id": "base.bookkeepingChanges", "handler": "qBookkeepingChanges" },
+    { "id": "base.isDistant", "handler": "qIsDistant" }
   ]
 }

@@ -9,6 +9,7 @@ import {
   matchLegal,
   matchView,
   nextInt,
+  pileKey,
   reopen,
   seedToState,
   startMatch,
@@ -17,6 +18,7 @@ import {
   type Action,
   type CardId,
   type Ctx,
+  type KernelState,
   type MatchRecord,
   type NativePluginBundle,
   type Seat,
@@ -350,19 +352,19 @@ describe("base Phase 3 server contracts: codeHash, validateAction, reopen, and s
     const PINNED_HASHES: readonly string[] = [
       "4ed3f31f6f4d03a55d92a9ac9cd3ed901b4547b275056c7e7c8f3f1429f2c4b3",
       "fa401e685736d01e8f4f8c9bdcf5820ff622b85e9c67d8c14aeb15cdb6d8b314",
-      "63d085b041ebc9b7e8ee8a56c495a339c1d28d43ce070d1255fd01f3362f0176",
+      "d369275097bd0f56519b6599b55c0414a359a2427dfe937619fbc720666822ed",
       "547ff0a305625a358c9e99ca8193ba7e1095ccb8ef389d57b2679a18d76013a2",
       "5710e80f7b442e1e23ad68a1da697b85f32b61c2cc3c238e68a980af067649d0",
-      "40fa59babe3e8fee4d240662f3dc59340966490c02bf84227636609a93e9fe1d",
+      "1df290f42cd388c3b6182ebf02f6e57c513dffedc9ef48e324cfaa42a4d5ec77",
       "73479d0dc22545606eed4fb7e12017a55cbef2a2e07fbc06a832fe1b121a6235",
       "4d99fe5fb7ca36c0d0d6584e232d75909e1c80ff9787dfe0311b9d32e348c14c",
-      "eb3cee6d0979bd6ddf004effaa125e72cf8f967719f38fd2ba28cca1a3f07a56",
+      "61728b3189ba2a4c9b54873d9261fa0d247e9b8947186bab5d0845c822bc2c70",
       "d5292fd364bfe23c428cb8971680faa513f26818112debbe393dd7e75e59e8c2",
       "b8d4d6ee495ffb239e83bf8254e099d5633c6a151366cb8339ebf35a91b129a4",
-      "d831243657f290dc67b47cfe13ad26f6f36664cca8f70ce1b0bb076934d8e8ce",
+      "048b75b7ddf41cbfbcf9bd2f6e05c61d5f644d4f3816a82ee8c4090d0aa72f6d",
       "3203c24f4bbb0ffee56f0f0c9a999a8013d23011f201fec0436a0a2649f85274",
       "48873219c2e2542c37c55de6e30639a047e1660c40e80631cd0fb3a48bb8a7e5",
-      "de4b90a47f4ead95273ca0c96f5f87960f380d52119930d55b379038ca0725f4",
+      "6a0bd695bc831a2d9c02360364a413829ee2b8456aa5b07bf40f6af341f63163",
       "987822e4c11569616037c0cd41eabe3eeb44f966a60099528b0fa6adee6ea5b3",
     ];
     const rs = loadRuleset([basePlugin()]);
@@ -464,5 +466,123 @@ describe("base Phase 3 server contracts: codeHash, validateAction, reopen, and s
     assertRuleReject(pm, { type: "achieve", seat: "alice", age: 0 }, "INVALID_AGE");
     assertRuleReject(pm, { type: "achieve", seat: "alice", age: -1 }, "INVALID_AGE");
     assertRuleReject(pm, { type: "achieve", seat: "alice", age: 1e25 }, "INVALID_AGE");
+  });
+});
+
+describe("4+ player Parley rules (distant share, distant demand avoidance, distant-board dogma)", () => {
+  function setupFourPlayer(seed = 50) {
+    const rs = loadRuleset([basePlugin()]);
+    const seats = ["alice", "bob", "carol", "dave"];
+    const { match } = startMatch(rs, { matchId: `parley-${seed}`, seats, seed });
+    const state = structuredClone(match.committed);
+    setTurn(state, { phase: "playing", active: 0, actionsRemaining: 2, turnNumber: 2, turnsStarted: 2 });
+    for (const s of seats) state.piles[pileKey(Z.hand(s))]!.cards = [];
+    return { rs, state, wrap: (s: KernelState): MatchRecord => ({ committed: s, open: null }) };
+  }
+
+  test("distant opponent with empty hand cannot share; distant opponent with hand card may decline or pay 1 card to share", () => {
+    // B012 Writing (blue, 2 bulbs, non-demand: draw a 2). B011 Tools (blue, 2 bulbs).
+    // Seating: alice(0) - bob(1, adj) - carol(2, distant) - dave(3, adj).
+    // 1. Carol has empty hand -> cannot share, no prompt, no draw for Carol, no share bonus for Alice.
+    const g1 = setupFourPlayer(51);
+    place(g1.state, "B012", Z.board("alice", "blue")); // Writing: 2 bulbs
+    place(g1.state, "B011", Z.board("carol", "blue")); // Tools: 2 bulbs (enough to share, distant from alice)
+    const rEmpty = submit(g1.rs, g1.wrap(g1.state), { type: "dogma", seat: "alice", color: "blue" });
+    expect(rEmpty.outcome.status).toBe("committed");
+    expect(rEmpty.match.committed.piles[pileKey(Z.hand("carol"))]!.cards).toHaveLength(0);
+    expect(rEmpty.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(1); // only own draw(2), no share bonus!
+
+    // 2. Carol has a hand card B001 and declines Parley -> keeps B001, does not share, no share bonus.
+    const g2 = setupFourPlayer(52);
+    place(g2.state, "B012", Z.board("alice", "blue"));
+    place(g2.state, "B011", Z.board("carol", "blue"));
+    place(g2.state, "B001", Z.hand("carol"));
+    const rAsk = submit(g2.rs, g2.wrap(g2.state), { type: "dogma", seat: "alice", color: "blue" });
+    expect(rAsk.outcome.status).toBe("pending");
+    expect(rAsk.match.open!.pending.seat).toBe("carol");
+    expect(rAsk.match.open!.pending.prompt).toBe("base.parley_share");
+    expect(rAsk.match.open!.pending.min).toBe(0);
+    const rSkip = answer(g2.rs, rAsk.match, "carol", []);
+    expect(rSkip.outcome.status).toBe("committed");
+    expect(rSkip.match.committed.piles[pileKey(Z.hand("carol"))]!.cards).toEqual(["B001"]);
+    expect(rSkip.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(1);
+
+    // 3. Carol pays B001 to Parley -> B001 returned to bottom of deck(1), Carol draws a 2, Alice gets share bonus draw!
+    const rPay = answer(g2.rs, rAsk.match, "carol", ["B001"]);
+    expect(rPay.outcome.status).toBe("committed");
+    expect(rPay.match.committed.piles[pileKey(Z.deck(1))]!.cards[0]).toBe("B001");
+    expect(rPay.match.committed.piles[pileKey(Z.hand("carol"))]!.cards).toHaveLength(1); // drew a 2
+    expect(rPay.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(2); // own draw(2) + share bonus!
+  });
+
+  test("distant opponent may Parley to avoid a demand (or decline/empty-hand to execute it)", () => {
+    // B001 Archery (red, 2 castles, demand: draw a 1, then transfer highest card in hand to activator's hand).
+    const g = setupFourPlayer(53);
+    g.state.piles[pileKey(Z.pool(1))]!.cards = [];
+    g.state.piles[pileKey(Z.pool(2))]!.cards = [];
+    place(g.state, "B001", Z.board("alice", "red")); // 2 castles
+    place(g.state, "B002", Z.board("bob", "red")); // 3 castles -> not demanded
+    place(g.state, "B009", Z.hand("carol")); // distant carol has 0 castles & a hand card -> can Parley to avoid!
+    place(g.state, "B006", Z.board("dave", "yellow")); // Masonry: 2 castles -> not demanded
+
+    const rAsk = submit(g.rs, g.wrap(g.state), { type: "dogma", seat: "alice", color: "red" });
+    expect(rAsk.outcome.status).toBe("pending");
+    expect(rAsk.match.open!.pending.seat).toBe("carol");
+    expect(rAsk.match.open!.pending.prompt).toBe("base.parley_avoid_demand");
+
+    // Carol pays B009 to avoid the demand -> B009 returned to deck(1), Alice receives 0 cards!
+    const rAvoid = answer(g.rs, rAsk.match, "carol", ["B009"]);
+    expect(rAvoid.outcome.status).toBe("committed");
+    expect(rAvoid.match.committed.piles[pileKey(Z.deck(1))]!.cards[0]).toBe("B009");
+    expect(rAvoid.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(0);
+
+    // Carol declines Parley -> executes the demand -> transfers highest card to Alice!
+    let rAccept = answer(g.rs, rAsk.match, "carol", []);
+    if (rAccept.outcome.status === "pending") {
+      rAccept = answer(g.rs, rAccept.match, "carol", [rAccept.match.open!.pending.options[0]!.id]);
+    }
+    expect(rAccept.outcome.status).toBe("committed");
+    expect(rAccept.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(1);
+  });
+
+  test("active player may Parley to dogma a distant opponent's top card (rejected for adjacent or empty hand), and 3 remaining active seats disable Parley", () => {
+    const g = setupFourPlayer(54);
+    place(g.state, "B012", Z.board("carol", "blue")); // distant top card (Writing: draw a 2)
+    place(g.state, "B011", Z.board("bob", "blue")); // adjacent top card
+
+    // Empty hand: distant dogma rejected with PARLEY_EMPTY_HAND; adjacent rejected with INVALID_BOARD_OWNER.
+    expect(validateAction(g.rs, g.wrap(g.state), { type: "dogma", seat: "alice", color: "blue", boardOwner: "carol" }).ok).toBe(false);
+    expect(validateAction(g.rs, g.wrap(g.state), { type: "dogma", seat: "alice", color: "blue", boardOwner: "bob" }).ok).toBe(false);
+
+    // With 2 cards in hand: distant dogma appears in legalActions with parley: true, prompts base.parley_dogma, returns chosen card, and executes Writing!
+    place(g.state, "B001", Z.hand("alice"));
+    place(g.state, "B002", Z.hand("alice"));
+    const legal = matchLegal(g.rs, g.wrap(g.state), "alice") as Array<Record<string, unknown>>;
+    expect(legal.some((a) => a.type === "dogma" && a.boardOwner === "carol" && a.color === "blue" && a.parley === true)).toBe(true);
+    expect(legal.some((a) => a.type === "dogma" && a.boardOwner === "bob")).toBe(false);
+
+    const rStart = submit(g.rs, g.wrap(g.state), { type: "dogma", seat: "alice", color: "blue", boardOwner: "carol" });
+    expect(rStart.outcome.status).toBe("pending");
+    expect(rStart.match.open!.pending.seat).toBe("alice");
+    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma");
+
+    // Alice returns B001; adjacent Bob & Dave share Writing (0 bulbs >= 0), giving Alice a share bonus draw;
+    // distant Carol (empty hand) CANNOT share even though Carol has 2 bulbs!
+    const rDone = answer(g.rs, rStart.match, "alice", ["B001"]);
+    expect(rDone.outcome.status).toBe("committed");
+    expect(rDone.match.committed.piles[pileKey(Z.deck(1))]!.cards[0]).toBe("B001");
+    expect(rDone.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(3); // B002 + drawn 2 + share bonus
+    expect(rDone.match.committed.piles[pileKey(Z.hand("bob"))]!.cards).toHaveLength(1); // adjacent shared!
+    expect(rDone.match.committed.piles[pileKey(Z.hand("carol"))]!.cards).toHaveLength(0); // distant empty hand blocked!
+
+    // Eliminate Dave -> 3 active seats remain (alice, bob, carol) -> everyone is adjacent -> Parley no longer applies!
+    const g3 = setupFourPlayer(55);
+    g3.state.store.eliminated = ["dave"];
+    place(g3.state, "B012", Z.board("alice", "blue"));
+    place(g3.state, "B011", Z.board("carol", "blue")); // Carol has empty hand, now adjacent to Alice!
+    const r3 = submit(g3.rs, g3.wrap(g3.state), { type: "dogma", seat: "alice", color: "blue" });
+    expect(r3.outcome.status).toBe("committed");
+    expect(r3.match.committed.piles[pileKey(Z.hand("carol"))]!.cards).toHaveLength(1); // Carol shared freely!
+    expect(r3.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(2); // own draw + share bonus!
   });
 });

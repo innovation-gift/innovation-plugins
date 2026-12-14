@@ -241,7 +241,9 @@ class ForecastLeakOracle {
   }
 }
 
-const rs = loadRuleset([basePlugin(), echoesPlugin()]);
+const rs = loadRuleset([basePlugin(), echoesPlugin()], {
+  match: { config: { echoes: { draw: { deckOrder: "echoes_first" } } } },
+});
 
 // ---------------------------------------------------------------------------
 // 1. All-115 Echoes Smoke Test (regular + foreseen)

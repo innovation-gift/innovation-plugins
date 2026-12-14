@@ -68,6 +68,7 @@ import {
 interface DogmaEligibility {
   ok: boolean;
   card?: CardId;
+  parley?: boolean;
   code?: string;
   params?: Record<string, unknown>;
 }
@@ -228,7 +229,7 @@ interface AuspiceDogmaArgs {
 function validateAuspiceDogma(
   ctx: Ctx,
   args: AuspiceDogmaArgs,
-): { color: string; boardOwner: Seat; card: CardId } {
+): { color: string; boardOwner: Seat; card: CardId; parley: boolean } {
   ctx.invoke("base", "assertTurnAction", { seat: args.seat });
   const elig = ctx.slot<DogmaEligibility>("dogma.eligibility", {
     seat: args.seat,
@@ -249,6 +250,7 @@ function validateAuspiceDogma(
     color: args.color as string,
     boardOwner: (args.boardOwner ?? args.seat) as Seat,
     card: elig.card,
+    parley: Boolean(elig.parley),
   };
 }
 
@@ -560,11 +562,18 @@ export const figuresRuleHandlers = {
     if (typeof input.color !== "string" || !COLORS.includes(input.color)) {
       return { ok: false, code: "INVALID_COLOR" };
     }
+    let parley = false;
     if (owner !== input.seat) {
       const allowedByF101 = hasTopFigure(ctx, input.seat, "F101");
       const allowedByF020 = input.color === "blue" && hasTopFigure(ctx, input.seat, "F020");
       if (!allowedByF101 && !allowedByF020) {
-        return { ok: false, code: "INVALID_BOARD_OWNER" };
+        if (!ctx.query<boolean>("base.isDistant", { a: input.seat, b: owner })) {
+          return { ok: false, code: "INVALID_BOARD_OWNER" };
+        }
+        if (ctx.query<CardId[]>("base.effectiveHand", { seat: input.seat }).length === 0) {
+          return { ok: false, code: "PARLEY_EMPTY_HAND" };
+        }
+        parley = true;
       }
     }
     const top = topCardOf(ctx, owner, input.color);
@@ -573,7 +582,7 @@ export const figuresRuleHandlers = {
       return { ok: false, code: "NO_DOGMA_EFFECTS", params: { card: top } };
     }
     if (!isCardImplemented(ctx, top)) return { ok: false, code: "UNIMPLEMENTED_CARD", params: { card: top } };
-    return { ok: true, card: top };
+    return parley ? { ok: true, card: top, parley: true } : { ok: true, card: top };
   },
 
   // -- Legal Contributor ---------------------------------------------------
@@ -637,10 +646,22 @@ export const figuresRuleHandlers = {
       for (const opp of opponentsInTurnOrder(ctx, seat)) {
         for (const color of crossColors) {
           const elig = ctx.slot<DogmaEligibility>("dogma.eligibility", { seat, color, boardOwner: opp });
-          if (!elig.ok || !elig.card) continue;
+          if (!elig.ok || !elig.card || elig.parley) continue;
           out.push({ type: "dogma", seat, color, boardOwner: opp, card: elig.card });
           if (auspiceOk && cardOf(ctx, elig.card).featuredIcon !== null) {
             out.push({ type: "dogma", seat, color, boardOwner: opp, card: elig.card, auspice: true });
+          }
+        }
+      }
+    }
+    if (auspiceOk && hand.length > 0) {
+      for (const opp of opponentsInTurnOrder(ctx, seat)) {
+        if (!ctx.query<boolean>("base.isDistant", { a: seat, b: opp })) continue;
+        for (const color of COLORS) {
+          const elig = ctx.slot<DogmaEligibility>("dogma.eligibility", { seat, color, boardOwner: opp });
+          if (!elig.ok || !elig.card || !elig.parley) continue;
+          if (cardOf(ctx, elig.card).featuredIcon !== null) {
+            out.push({ type: "dogma", seat, color, boardOwner: opp, card: elig.card, auspice: true, parley: true });
           }
         }
       }
@@ -673,6 +694,10 @@ export const figuresRuleHandlers = {
     if (!args.auspice) return { action: "pass" };
     const v = validateAuspiceDogma(ctx, args);
     ctx.op("spendAction");
+    if (v.parley && !ctx.invoke<boolean>("base", "payParleyDogma", { seat: args.seat })) {
+      if (!ctx.finished()) ctx.invoke("base", "finishAction");
+      return { action: "replace", result: null };
+    }
     ctx.invoke("base", "runDogma", {
       seat: args.seat,
       color: v.color,

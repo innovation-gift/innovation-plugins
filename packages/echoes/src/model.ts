@@ -2,7 +2,7 @@ import { COLORS, Z, type BaseRulesConfig, type CardData, type Splay } from "@inn
 import type { CardId, Ctx, PileRef, Seat } from "@innovation/engine";
 import cardsFile from "../cards.json";
 
-export type EchoesDeckOrder = "echoes_first" | "base_first";
+export type EchoesDeckOrder = "unique_highest" | "echoes_first" | "base_first";
 
 export interface EchoesConfig {
   forecast: {

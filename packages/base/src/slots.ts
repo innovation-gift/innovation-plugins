@@ -9,6 +9,7 @@ import {
   hasDogmaEffects,
   highestTop,
   iconCount,
+  isDistant,
   isEliminated,
   isImplemented,
   requiredScore,
@@ -37,7 +38,7 @@ export type AchieveEligibility =
   | { ok: false; code: string; params?: Record<string, Json> };
 
 export type DogmaEligibility =
-  | { ok: true; card: CardId }
+  | { ok: true; card: CardId; parley?: boolean }
   | { ok: false; code: string; params?: Record<string, Json> };
 
 export const queryHandlers = {
@@ -94,6 +95,10 @@ export const queryHandlers = {
 
   qBookkeepingChanges(_ctx: Ctx): number {
     return 0;
+  },
+
+  qIsDistant(ctx: Ctx, input: { a: Seat; b: Seat }): boolean {
+    return isDistant(ctx, input.a, input.b);
   },
 };
 
@@ -169,19 +174,30 @@ export const slotHandlers = {
   },
 
   slotDogmaEligibility(ctx: Ctx, input: { seat: Seat; color: string; boardOwner?: Seat }): DogmaEligibility {
-    if (input.boardOwner !== undefined && (typeof input.boardOwner !== "string" || input.boardOwner !== input.seat)) {
+    const owner = input.boardOwner ?? input.seat;
+    if (typeof owner !== "string" || !ctx.seats().includes(owner) || isEliminated(ctx, owner)) {
       return { ok: false, code: "INVALID_BOARD_OWNER" };
     }
     if (typeof input.color !== "string" || !COLORS.includes(input.color)) {
       return { ok: false, code: "INVALID_COLOR" };
     }
-    const top = topCard(ctx, input.seat, input.color);
+    let parley = false;
+    if (owner !== input.seat) {
+      if (!isDistant(ctx, input.seat, owner)) {
+        return { ok: false, code: "INVALID_BOARD_OWNER" };
+      }
+      if (ctx.query<CardId[]>("base.effectiveHand", { seat: input.seat }).length === 0) {
+        return { ok: false, code: "PARLEY_EMPTY_HAND" };
+      }
+      parley = true;
+    }
+    const top = topCard(ctx, owner, input.color);
     if (top === null) return { ok: false, code: "NO_TOP_CARD", params: { color: input.color } };
     if (!hasDogmaEffects(cardOf(ctx, top))) {
       return { ok: false, code: "NO_DOGMA_EFFECTS", params: { card: top } };
     }
     if (!isImplemented(ctx, top)) return { ok: false, code: "UNIMPLEMENTED_CARD", params: { card: top } };
-    return { ok: true, card: top };
+    return parley ? { ok: true, card: top, parley: true } : { ok: true, card: top };
   },
 
   slotDogmaShareBonus(ctx: Ctx, input: { seat: Seat; anyOpponentShared: boolean; aborted: boolean }): void {
