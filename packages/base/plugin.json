@@ -14,7 +14,15 @@
       "count": "all",
       "attrs": { "splay": { "initial": "none", "visibility": "all" } }
     },
-    { "id": "score", "owner": "seat", "keyed": false, "cards": "owner", "count": "all" },
+    {
+      "id": "score",
+      "owner": "seat",
+      "keyed": false,
+      "cards": "owner",
+      "count": "all",
+      "backInfo": "all",
+      "backFields": ["age", "set"]
+    },
     { "id": "achievements", "owner": "seat", "keyed": true, "cards": "none", "count": "all" },
     { "id": "junk", "owner": "shared", "keyed": true, "cards": "none", "count": "all" }
   ],

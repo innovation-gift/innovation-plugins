@@ -1578,7 +1578,7 @@ describe("Phase B5 — Targeted complex Figures & Age 0 cards", () => {
     const rStart = submit(rs, m0, { type: "dogma", seat: "alice", color: "blue", boardOwner: "carol" });
     expect(rStart.outcome.status).toBe("pending");
     expect(rStart.match.open!.pending.seat).toBe("alice");
-    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma");
+    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma:B012");
     expect(rStart.match.open!.pending.options.map((o) => o.id)).toEqual(["B001", "B002"]);
 
     // Alice returns B001 from Bob's hand to pay Parley!
@@ -1588,5 +1588,29 @@ describe("Phase B5 — Targeted complex Figures & Age 0 cards", () => {
     expect(ensurePile(finalSt, Z.deck(1)).cards[0]).toBe("B001");
     expect(ensurePile(finalSt, Z.hand("bob")).cards).not.toContain("B001");
     expect(ensurePile(finalSt, Z.hand("alice")).cards.length).toBeGreaterThanOrEqual(1);
+  });
+
+  test("Auspice + Parley on a distant opponent top card prompts base.parley_dogma:<cardId>", () => {
+    const rs = loadRuleset([basePlugin(), figuresPlugin()]);
+    const seats = ["alice", "bob", "carol", "dave"];
+    const { state } = newPlaying(rs, seats, 417);
+    for (const s of seats) ensurePile(state, Z.hand(s)).cards = [];
+    // Alice has a top Figure (F001, age 1, person icon) + 2 hand cards; distant Carol has B012 (Writing) on blue.
+    place(state, "F001", Z.board("alice", "red"));
+    place(state, "B001", Z.hand("alice"));
+    place(state, "B002", Z.hand("alice"));
+    place(state, "B012", Z.board("carol", "blue"));
+
+    const m0 = { committed: state, open: null };
+    const rStart = submit(rs, m0, {
+      type: "dogma",
+      seat: "alice",
+      color: "blue",
+      boardOwner: "carol",
+      auspice: true,
+    });
+    expect(rStart.outcome.status).toBe("pending");
+    expect(rStart.match.open!.pending.seat).toBe("alice");
+    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma:B012");
   });
 });

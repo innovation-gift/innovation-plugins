@@ -10,6 +10,7 @@ import {
   matchView,
   nextInt,
   pileKey,
+  redactEvent,
   reopen,
   seedToState,
   startMatch,
@@ -500,7 +501,7 @@ describe("4+ player Parley rules (distant share, distant demand avoidance, dista
     const rAsk = submit(g2.rs, g2.wrap(g2.state), { type: "dogma", seat: "alice", color: "blue" });
     expect(rAsk.outcome.status).toBe("pending");
     expect(rAsk.match.open!.pending.seat).toBe("carol");
-    expect(rAsk.match.open!.pending.prompt).toBe("base.parley_share");
+    expect(rAsk.match.open!.pending.prompt).toBe("base.parley_share:B012");
     expect(rAsk.match.open!.pending.min).toBe(0);
     const rSkip = answer(g2.rs, rAsk.match, "carol", []);
     expect(rSkip.outcome.status).toBe("committed");
@@ -528,7 +529,7 @@ describe("4+ player Parley rules (distant share, distant demand avoidance, dista
     const rAsk = submit(g.rs, g.wrap(g.state), { type: "dogma", seat: "alice", color: "red" });
     expect(rAsk.outcome.status).toBe("pending");
     expect(rAsk.match.open!.pending.seat).toBe("carol");
-    expect(rAsk.match.open!.pending.prompt).toBe("base.parley_avoid_demand");
+    expect(rAsk.match.open!.pending.prompt).toBe("base.parley_avoid_demand:B001");
 
     // Carol pays B009 to avoid the demand -> B009 returned to deck(1), Alice receives 0 cards!
     const rAvoid = answer(g.rs, rAsk.match, "carol", ["B009"]);
@@ -564,7 +565,7 @@ describe("4+ player Parley rules (distant share, distant demand avoidance, dista
     const rStart = submit(g.rs, g.wrap(g.state), { type: "dogma", seat: "alice", color: "blue", boardOwner: "carol" });
     expect(rStart.outcome.status).toBe("pending");
     expect(rStart.match.open!.pending.seat).toBe("alice");
-    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma");
+    expect(rStart.match.open!.pending.prompt).toBe("base.parley_dogma:B012");
 
     // Alice returns B001; adjacent Bob & Dave share Writing (0 bulbs >= 0), giving Alice a share bonus draw;
     // distant Carol (empty hand) CANNOT share even though Carol has 2 bulbs!
@@ -584,5 +585,48 @@ describe("4+ player Parley rules (distant share, distant demand avoidance, dista
     expect(r3.outcome.status).toBe("committed");
     expect(r3.match.committed.piles[pileKey(Z.hand("carol"))]!.cards).toHaveLength(1); // Carol shared freely!
     expect(r3.match.committed.piles[pileKey(Z.hand("alice"))]!.cards).toHaveLength(2); // own draw + share bonus!
+  });
+
+  test("score pile exposes public card-back ages and sets to opponents and spectators (including redacted move events) while hiding card identities", () => {
+    const g = setupFourPlayer(56);
+    place(g.state, "B012", Z.score("alice")); // Base age 1
+    place(g.state, "B036", Z.score("alice")); // Base age 4
+
+    const aliceView = matchView(g.rs, g.wrap(g.state), "alice");
+    const aliceOwnScore = aliceView.piles.find((p) => p.zone === "score" && p.seat === "alice")!;
+    expect(aliceOwnScore.cards).toEqual(["B012", "B036"]);
+    expect(aliceOwnScore.count).toBe(2);
+
+    for (const viewer of ["bob", null] as const) {
+      const view = matchView(g.rs, g.wrap(g.state), viewer);
+      const scorePile = view.piles.find((p) => p.zone === "score" && p.seat === "alice")!;
+      expect(scorePile.cards).toBeUndefined();
+      expect(scorePile.count).toBe(2);
+      expect(scorePile.backs).toEqual([
+        { age: 1, set: "base" },
+        { age: 4, set: "base" },
+      ]);
+    }
+
+    // Score move event redaction exposes toBack { age, set } to opponent & spectator without revealing card ID.
+    const gMove = setupFourPlayer(57);
+    place(gMove.state, "B004", Z.board("alice", "yellow")); // Agriculture: return hand card -> draw & score age+1
+    place(gMove.state, "B001", Z.hand("alice"));
+    const res = submit(gMove.rs, gMove.wrap(gMove.state), { type: "dogma", seat: "alice", color: "yellow" });
+    const done = res.outcome.status === "pending" ? answer(gMove.rs, res.match, "alice", ["B001"]) : res;
+    expect(done.outcome.status).toBe("committed");
+    const events = done.outcome.status === "committed" ? done.outcome.events : [];
+    const scoreMove = events.find(
+      (e) => e.type === "move" && e.to.zone === "score" && e.to.seat === "alice",
+    );
+    expect(scoreMove).toBeDefined();
+    for (const viewer of ["bob", null] as const) {
+      const red = redactEvent(scoreMove!, viewer);
+      expect(red?.type).toBe("move");
+      if (red?.type === "move") {
+        expect(red.card).toBeNull();
+        expect(red.back).toEqual({ age: 2, set: "base" });
+      }
+    }
   });
 });

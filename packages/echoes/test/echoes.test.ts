@@ -947,7 +947,7 @@ describe("Phase B2a — echoes.promote and foreseenDogma", () => {
 
     const p2 = answer(rsDefault, p1.match, "alice", ["T050"]);
     expect(p2.outcome.status).toBe("pending");
-    expect(p2.match.open!.pending.prompt).toBe("echoes.foreseen_dogma");
+    expect(p2.match.open!.pending.prompt).toBe("echoes.foreseen_dogma:T050");
 
     const done1 = answer(rsDefault, p2.match, "alice", ["yes"]);
     expect(done1.outcome.status).toBe("committed");
@@ -1123,7 +1123,7 @@ describe("Phase B2a — 7 boundary cards (E001, E010, E030, E032, E038, E043, E1
 
     const p1 = submit(rs, wrap(state), { type: "meld", seat: "alice", card: "B016" });
     expect(p1.outcome.status).toBe("pending");
-    expect(p1.match.open!.pending.prompt).toBe("echoes.foreseen_dogma");
+    expect(p1.match.open!.pending.prompt).toBe("echoes.foreseen_dogma:E010");
     const done = answer(rs, p1.match, "alice", ["yes"]);
     expect(done.outcome.status).toBe("committed");
     // E001 was drawn & revealed into Alice's hand, then its bonus(1) caused drawAndMeld(1).
@@ -1215,7 +1215,7 @@ describe("Phase B2a — 7 boundary cards (E001, E010, E030, E032, E038, E043, E1
 
     res = answer(rs, res.match, "alice", ["E032"]);
     expect(res.outcome.status).toBe("pending");
-    expect(res.match.open!.pending.prompt).toBe("echoes.foreseen_dogma");
+    expect(res.match.open!.pending.prompt).toBe("echoes.foreseen_dogma:E032");
     oracle.assertClean(res.match.open!.previewState as KernelState, res.match, outcomeEvents(res.outcome), "e032-foreseen");
 
     // 2. E032 echo drew E043 into Alice's forecast (now [E010, E043]); ordinal 1 prompts to return bonus card from forecast.
@@ -1263,7 +1263,7 @@ describe("Phase B2a — 7 boundary cards (E001, E010, E030, E032, E038, E043, E1
 
     let rFull = submit(rs, gFull.wrap(gFull.state), { type: "meld", seat: "alice", card: "B036" });
     expect(rFull.outcome.status).toBe("pending");
-    expect(rFull.match.open!.pending.prompt).toBe("echoes.foreseen_dogma");
+    expect(rFull.match.open!.pending.prompt).toBe("echoes.foreseen_dogma:E032");
     rFull = answer(rs, rFull.match, "alice", ["yes"]);
     expect(rFull.outcome.status).toBe("pending");
     expect(rFull.match.open!.pending.prompt).toBe("E032.return_bonus_forecast");

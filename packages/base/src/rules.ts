@@ -183,11 +183,14 @@ export const lifecycleHandlers = {
   finishAction(ctx: Ctx): void {
     advanceTurn(ctx);
   },
-  payParleyDogma(ctx: Ctx, input: { seat: Seat }): boolean {
+  payParleyDogma(ctx: Ctx, input: { seat: Seat; card?: CardId }): boolean {
     if (!input || typeof input !== "object" || typeof input.seat !== "string" || !ctx.seats().includes(input.seat)) {
       ctx.reject("INVALID_SEAT");
     }
-    return payParleyDogmaCost(ctx, input.seat);
+    if (input.card !== undefined && (typeof input.card !== "string" || !ctx.cardIds().includes(input.card))) {
+      ctx.reject("INVALID_CARD");
+    }
+    return payParleyDogmaCost(ctx, input.seat, input.card);
   },
   runDogma(
     ctx: Ctx,

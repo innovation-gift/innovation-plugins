@@ -321,7 +321,7 @@ function runFrameQueue(
           } else {
             const [picked] = ctx.choose({
               seat: current.actor,
-              prompt: "base.parley_avoid_demand",
+              prompt: `base.parley_avoid_demand:${current.card}`,
               options: hand.map((id) => ({ id })),
               min: 0,
               max: 1,
@@ -347,7 +347,7 @@ function runFrameQueue(
         }
         const [picked] = ctx.choose({
           seat: current.actor,
-          prompt: "base.parley_share",
+          prompt: `base.parley_share:${current.card}`,
           options: hand.map((id) => ({ id })),
           min: 0,
           max: 1,
@@ -721,7 +721,7 @@ export function executeStandaloneCardEffect(
   runFrameQueue(ctx, scopes, frames, { actionValueDelta: 0, soleMajoritySeat: null, startEpoch });
 }
 
-export function payParleyDogmaCost(ctx: Ctx, seat: Seat): boolean {
+export function payParleyDogmaCost(ctx: Ctx, seat: Seat, card?: CardId): boolean {
   const hand = ctx.query<CardId[]>("base.effectiveHand", { seat });
   if (hand.length === 0) return false;
   const picked =
@@ -729,7 +729,7 @@ export function payParleyDogmaCost(ctx: Ctx, seat: Seat): boolean {
       ? hand[0]!
       : ctx.choose({
           seat,
-          prompt: "base.parley_dogma",
+          prompt: card ? `base.parley_dogma:${card}` : "base.parley_dogma",
           options: hand.map((id) => ({ id })),
           min: 1,
           max: 1,
@@ -744,7 +744,7 @@ function dogmaAction(ctx: Ctx, action: ActionOf<{ color: string; boardOwner?: Se
   const boardOwner = action.boardOwner ?? seat;
   const elig = validateDogma(ctx, action);
   ctx.op("spendAction");
-  if (elig.parley && !payParleyDogmaCost(ctx, seat)) {
+  if (elig.parley && !payParleyDogmaCost(ctx, seat, elig.card)) {
     advanceTurn(ctx);
     return;
   }

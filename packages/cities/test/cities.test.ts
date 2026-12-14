@@ -1274,4 +1274,36 @@ describe("Phase B3 — @innovation/cities Endorse dogma modifier", () => {
       reason: "achievements",
     });
   });
+
+  test("Endorse + Parley on a distant opponent top card prompts base.parley_dogma:<cardId>", () => {
+    const { rs, match: m0 } = startPlayingMatch({
+      seats: ["alice", "bob", "carol", "dave"],
+      twoActions: true,
+    });
+    // C010 (age 1 blue City with castle) endorses distant Carol's B001 (Archery, red, castle).
+    // Alice has 3 hand cards: junks B002 for Endorse, leaving 2 cards so Parley prompts base.parley_dogma:B001.
+    const m1 = applyRig(rs, m0, {
+      boards: {
+        alice: { blue: { cards: ["C010"] } },
+        carol: { red: { cards: ["B001"] } },
+      },
+      hands: {
+        alice: ["B002", "B003", "B004"],
+        bob: [],
+        carol: [],
+        dave: [],
+      },
+    });
+    const res = submit(rs, m1, {
+      type: "dogma",
+      seat: "alice",
+      color: "red",
+      boardOwner: "carol",
+      endorseCityColor: "blue",
+      endorseJunkCard: "B002",
+    });
+    expect(res.outcome.status).toBe("pending");
+    expect(res.match.open!.pending.seat).toBe("alice");
+    expect(res.match.open!.pending.prompt).toBe("base.parley_dogma:B001");
+  });
 });

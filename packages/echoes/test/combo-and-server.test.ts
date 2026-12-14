@@ -255,7 +255,7 @@ describe("Phase B2a — presets/official.json compatibility & [base, unseen, ech
     expect(r2.match.open!.pending.prompt).toBe("echoes.promote");
     r2 = answer(rs, r2.match, "alice", ["E030"]);
     expect(r2.outcome.status).toBe("pending");
-    expect(r2.match.open!.pending.prompt).toBe("echoes.foreseen_dogma");
+    expect(r2.match.open!.pending.prompt).toBe("echoes.foreseen_dogma:E030");
     r2 = answer(rs, r2.match, "alice", ["yes"]);
     expect(r2.outcome.status).toBe("pending");
     expect(r2.match.open!.pending.prompt).toBe("E030.echo_draw_age");

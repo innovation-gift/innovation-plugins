@@ -322,7 +322,7 @@ export const echoesRuleHandlers = {
     if (foreseenDogmaOptional) {
       const [choice] = ctx.choose({
         seat: input.seat,
-        prompt: "echoes.foreseen_dogma",
+        prompt: `echoes.foreseen_dogma:${promotedId}`,
         options: [{ id: "yes" }, { id: "no" }],
         min: 1,
         max: 1,

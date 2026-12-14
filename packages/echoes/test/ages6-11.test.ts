@@ -280,7 +280,7 @@ describe("Phase B2c — All-115 Echoes smoke test", () => {
     };
 
     const pickFirst = (p: PendingChoice): string[] => {
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       const enabled = p.options.filter((o) => o.enabled !== false).map((o) => o.id);
       if (p.min > 0) return enabled.slice(0, p.min);
       return enabled.slice(0, Math.min(1, p.max));
@@ -417,7 +417,7 @@ describe("Phase B2c — Age 6 Echoes cards", () => {
     place(g62.state, "B002", Z.board("alice", "red"));
     const { match: m62 } = drive(rs, submitForeseen(rs, g62.state, "alice", "E062"), (p) => {
       if (p.prompt === "echoes.promote") return ["E062"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E062.splay_green_right") return ["green"];
       if (p.prompt === "E062.splay_any_up") return ["red"];
       return p.options.slice(0, p.min).map((o) => o.id);
@@ -437,7 +437,7 @@ describe("Phase B2c — Age 6 Echoes cards", () => {
     place(g63b.state, "B010", Z.hand("alice")); // blue -> melded in echo!
     const { match: m63b } = drive(rs, submitForeseen(rs, g63b.state, "alice", "E063"), (p) => {
       if (p.prompt === "echoes.promote") return ["E063"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E063.splay_yellow_right") return [];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
@@ -452,7 +452,7 @@ describe("Phase B2c — Age 6 Echoes cards", () => {
     place(g64.state, "B019", Z.hand("alice")); // val 2 -> scored!
     const { match: m64 } = drive(rs, submitForeseen(rs, g64.state, "alice", "E064"), (p) => {
       if (p.prompt === "echoes.promote") return ["E064"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(cardsOf(m64.committed, Z.score("bob"))).toEqual([]);
@@ -465,7 +465,7 @@ describe("Phase B2c — Age 6 Echoes cards", () => {
     expect(cardsOf(g65.state, Z.pool(1)).length).toBeGreaterThanOrEqual(2);
     const { match: m65 } = drive(rs, submitForeseen(rs, g65.state, "alice", "E065", "B056"), (p) => {
       if (p.prompt === "echoes.promote") return ["E065"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E065.splay_melded_right") return [];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
@@ -495,7 +495,7 @@ describe("Phase B2c — Age 7 Echoes cards", () => {
     place(g67.state, "B004", Z.board("alice", "yellow")); // no bonus -> scored
     const { match: m67 } = drive(rs, submitForeseen(rs, g67.state, "alice", "E067", "B066"), (p) => {
       if (p.prompt === "echoes.promote") return ["E067"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E067.splay_red_up") return [];
       if (p.prompt === "E067.score_top_no_bonus") return ["B004"];
       return p.options.slice(0, p.min).map((o) => o.id);
@@ -546,7 +546,7 @@ describe("Phase B2c — Age 7 Echoes cards", () => {
     place(g70.state, "E001", Z.junk(1)); // echoes 1 -> multi-set option "1_echoes"!
     const { match: m70 } = drive(rs, submitForeseen(rs, g70.state, "alice", "E070", "B066"), (p) => {
       if (p.prompt === "echoes.promote") return ["E070"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E070.choose_junk_deck_7_8") return ["7"];
       if (p.prompt === "E070.transfer_junk_to_hand") return ["1_echoes"];
       return p.options.slice(0, p.min).map((o) => o.id);
@@ -563,7 +563,7 @@ describe("Phase B2c — Age 7 Echoes cards", () => {
     setSplay(g71.state, "bob", "red", "right");
     const { match: m71 } = drive(rs, submitForeseen(rs, g71.state, "alice", "E071", "B066"), (p) => {
       if (p.prompt === "echoes.promote") return ["E071"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E071.match_opponent_splay") return ["bob:red"];
       if (p.prompt === "E071.splay_blue_up") return [];
       return p.options.slice(0, p.min).map((o) => o.id);
@@ -577,7 +577,7 @@ describe("Phase B2c — Age 7 Echoes cards", () => {
     setSplay(g72.state, "alice", "blue", "aslant");
     const { match: m72 } = drive(rs, submitForeseen(rs, g72.state, "alice", "E072", "B066"), (p) => {
       if (p.prompt === "echoes.promote") return ["E072"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(m72.committed.status.finished).toBe(true);
@@ -674,7 +674,7 @@ describe("Phase B2c — Age 8 Echoes cards", () => {
     place(g77.state, "B004", Z.board("bob", "yellow"));
     const { match: m77, events: ev77 } = drive(rs, submitForeseen(rs, g77.state, "alice", "E077", "B081"), (p) => {
       if (p.prompt === "echoes.promote") return ["E077"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(cardsOf(m77.committed, Z.hand("alice"))).toContain("B001");
@@ -697,7 +697,7 @@ describe("Phase B2c — Age 8 Echoes cards", () => {
     const g79 = playingMatch(rs);
     const { match: m79 } = drive(rs, submitForeseen(rs, g79.state, "alice", "E079", "B076"), (p) => {
       if (p.prompt === "echoes.promote") return ["E079"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(cardsOf(m79.committed, Z.score("alice"))).toHaveLength(8);
@@ -734,7 +734,7 @@ describe("Phase B2c — Age 8 Echoes cards", () => {
     place(g82.state, "B104", EZ.deck(10), "top");
     const { match: m82 } = drive(rs, submitForeseen(rs, g82.state, "alice", "E082", "B076"), (p) => {
       if (p.prompt === "echoes.promote") return ["E082"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E082.meld_drawn") return ["B104"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
@@ -767,7 +767,7 @@ describe("Phase B2c — Age 8 Echoes cards", () => {
     const pool8Before = cardsOf(g84.state, Z.pool(8)).length;
     const { match: m84 } = drive(rs, submitForeseen(rs, g84.state, "alice", "E084", "B080"), (p) => {
       if (p.prompt === "echoes.promote") return ["E084"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(cardsOf(m84.committed, Z.pool(8)).length).toBe(pool8Before + 1);
@@ -853,7 +853,7 @@ describe("Phase B2c — Age 9 Echoes cards", () => {
     place(g89.state, "B002", Z.board("alice", "red")); // non-bottom -> returned!
     const { match: m89 } = drive(rs, submitForeseen(rs, g89.state, "alice", "E089", "B086"), (p) => {
       if (p.prompt === "echoes.promote") return ["E089"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E089.echo_tuck_top") return ["E089"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
@@ -865,7 +865,7 @@ describe("Phase B2c — Age 9 Echoes cards", () => {
     place(g90.state, "B004", Z.board("alice", "yellow"));
     const { match: m90 } = drive(rs, submitForeseen(rs, g90.state, "alice", "E090", "B092"), (p) => {
       if (p.prompt === "echoes.promote") return ["E090"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E090.transfer_non_green_top") {
         if (p.options.some((o) => o.id === "B001")) return ["B001"];
         if (p.options.some((o) => o.id === "B004")) return ["B004"];
@@ -885,7 +885,7 @@ describe("Phase B2c — Age 9 Echoes cards", () => {
     place(g91.state, "B001", Z.board("alice", "red")); // val 1 -> self-executed!
     const { match: m91 } = drive(rs, submitForeseen(rs, g91.state, "alice", "E091", "B086"), (p) => {
       if (p.prompt === "echoes.promote") return ["E091"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(cardsOf(m91.committed, EZ.forecast("alice"))).toHaveLength(3);
@@ -913,7 +913,7 @@ describe("Phase B2c — Age 9 Echoes cards", () => {
     for (const id of ["B001", "B002", "B003", "B004", "B005"]) place(g93.state, id, Z.score("alice"));
     const { match: m93 } = drive(rs, submitForeseen(rs, g93.state, "alice", "E093", "B086"), (p) => {
       if (p.prompt === "echoes.promote") return ["E093"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(cardsOf(m93.committed, Z.score("alice"))).toHaveLength(1);
@@ -1027,7 +1027,7 @@ describe("Phase B2c — Age 10 Echoes cards", () => {
     place(g100.state, "B002", EZ.forecast("bob"));
     const { match: m100 } = drive(rs, submitForeseen(rs, g100.state, "alice", "E100", "B096"), (p) => {
       if (p.prompt === "echoes.promote") return ["E100"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E100.splay_yellow_up") return [];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
@@ -1046,7 +1046,7 @@ describe("Phase B2c — Age 10 Echoes cards", () => {
     place(g101.state, "B005", Z.board("alice", "yellow"));
     const { match: m101, events: ev101 } = drive(rs, submitForeseen(rs, g101.state, "alice", "E101", "B096"), (p) => {
       if (p.prompt === "echoes.promote") return ["E101"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(ev101.some((e) => e.type === "reveal" && e.card === "B018")).toBe(true);
@@ -1145,7 +1145,7 @@ describe("Phase B2c — Age 11 Echoes cards", () => {
     place(g107.state, "B096", Z.hand("bob")); // val 10 -> transferred to Alice's score!
     const { match: m107 } = drive(rs, submitForeseen(rs, g107.state, "alice", "E107", "B106"), (p) => {
       if (p.prompt === "echoes.promote") return ["E107"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E107.achieve_from_hand") {
         const bobOpt = p.options.find((o) => o.id.startsWith("bob:"));
         return bobOpt ? [bobOpt.id] : [];
@@ -1176,7 +1176,7 @@ describe("Phase B2c — Age 11 Echoes cards", () => {
     place(g109a.state, "B001", Z.board("alice", "red"));
     const { match: m109a } = drive(rs, submitForeseen(rs, g109a.state, "alice", "E109", "B106"), (p) => {
       if (p.prompt === "echoes.promote") return ["E109"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(m109a.committed.status.finished).toBe(true);
@@ -1186,7 +1186,7 @@ describe("Phase B2c — Age 11 Echoes cards", () => {
     // Trigger with yellow B108 so Alice has ONLY yellow top cards -> 0 non-yellow tops -> no win!
     const { match: m109b } = drive(rs, submitForeseen(rs, g109b.state, "alice", "E109", "B108"), (p) => {
       if (p.prompt === "echoes.promote") return ["E109"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
     expect(m109b.committed.status.finished).toBe(false);
@@ -1223,7 +1223,7 @@ describe("Phase B2c — Age 11 Echoes cards", () => {
     place(g112.state, "B002", Z.board("alice", "red"));
     const { match: m112 } = drive(rs, submitForeseen(rs, g112.state, "alice", "E112", "B108"), (p) => {
       if (p.prompt === "echoes.promote") return ["E112"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E112.choose_color") return ["red"];
       if (p.prompt === "E112.achieve_or_score") return ["score"];
       return p.options.slice(0, p.min).map((o) => o.id);
@@ -1263,7 +1263,7 @@ describe("Phase B2c — Age 11 Echoes cards", () => {
     place(g115.state, "B002", Z.board("bob", "red")); // 3 castles, 0 bulbs -> stays!
     const { match: m115 } = drive(rs, submitForeseen(rs, g115.state, "alice", "E115", "B108"), (p) => {
       if (p.prompt === "echoes.promote") return ["E115"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       if (p.prompt === "E115.choose_activator_max_icon") return ["bulb"];
       return p.options.slice(0, p.min).map((o) => o.id);
     });
@@ -1327,7 +1327,7 @@ describe("Phase B2c — Ground-truth hidden-information leak tests", () => {
       submitForeseen(rs, g70.state, "alice", "E070", "B066"),
       (p) => {
         if (p.prompt === "echoes.promote") return ["E070"];
-        if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+        if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
         if (p.prompt === "E070.choose_junk_deck_7_8") return ["7"];
         if (p.prompt === "E070.transfer_junk_to_hand") return ["1_base"];
         return p.options.slice(0, p.min).map((o) => o.id);
@@ -1425,7 +1425,7 @@ describe("Phase B2c — Ground-truth hidden-information leak tests", () => {
     place(g37.state, "B005", Z.board("bob", "yellow"));
     const { match: m37 } = drive(rs, submitForeseen(rs, g37.state, "alice", "E037", "B036"), (p) => {
       if (p.prompt === "echoes.promote") return ["E037"];
-      if (p.prompt === "echoes.foreseen_dogma") return ["yes"];
+      if (p.prompt.startsWith("echoes.foreseen_dogma")) return ["yes"];
       return [];
     });
     expect(cardsOf(m37.committed, Z.board("alice", "yellow"))).toContain("B005");
