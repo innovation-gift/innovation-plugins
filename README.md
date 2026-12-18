@@ -20,6 +20,9 @@
   <img src="https://img.shields.io/badge/Sets-6_Plugins_(705_Cards)-3e8e68?style=for-the-badge&labelColor=131728" alt="6 Plugins, 705 Cards" />
 </p>
 
+> [!NOTE]
+> **Unofficial hobby project:** This is a personal, non-commercial hobby project and is **not affiliated in any way with Asmadi Games**, Carl Chudyk, or Board Game Arena.
+
 ## Prerequisites
 
 - [Bun](https://bun.sh/) `1.3.14`
@@ -58,4 +61,4 @@ Part of the [**`innovation-gift`**](https://github.com/innovation-gift) open-sou
 
 ## Disclaimer
 
-**Unofficial fan project.** _Innovation_ and _Innovation Ultimate_ are designed by Carl Chudyk and published by Asmadi Games. This repository is an independent, non-commercial project with no affiliation with, sponsorship by, or endorsement from Asmadi Games, Carl Chudyk, Board Game Arena, or any other rights holder. Game rules, card names and related trademarks belong to their owners. No card artwork is distributed here. If you hold rights to this material and want something removed, [open an issue](../../issues) and it will be taken down.
+**Unofficial hobby project — not affiliated with Asmadi Games.** _Innovation_ and _Innovation Ultimate_ are designed by Carl Chudyk and published by Asmadi Games. This repository is a personal, independent, non-commercial hobby project and is **not affiliated in any way with, sponsored by, or endorsed by Asmadi Games**, Carl Chudyk, Board Game Arena, or any other rights holder. Game rules, card names and related trademarks belong to their owners. No card artwork is distributed here. If you hold rights to this material and want something removed, [open an issue](../../issues) and it will be taken down.
