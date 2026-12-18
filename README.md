@@ -1,6 +1,24 @@
-# `@innovation/plugins` (Private)
+<p align="center">
+  <a href="https://innovation-w8lw.onrender.com/">
+    <img src="docs/assets/banner.webp" alt="Innovation Plugins — Base and Five Expansion Ruleset Pack" width="100%" />
+  </a>
+</p>
 
-Private game-plugin pack (`base`, `unseen`, `echoes`, `cities`, `artifacts`, `figures`) and official conflict preset (`presets/official.json`) built on top of `@innovation/engine` and `@innovation/card-sdk`.
+<h1 align="center"><code>@innovation/plugins</code></h1>
+
+<p align="center">
+  Modular 6-set game-plugin pack (<code>base</code>, <code>unseen</code>, <code>echoes</code>, <code>cities</code>, <code>artifacts</code>, <code>figures</code>) and official conflict preset (<code>presets/official.json</code>) built on <a href="https://github.com/innovation-gift/innovation"><code>@innovation/engine</code> and <code>@innovation/card-sdk</code></a>.
+</p>
+
+<p align="center">
+  <a href="https://innovation-w8lw.onrender.com/">
+    <img src="https://img.shields.io/badge/▶_Play_Online-innovation--w8lw.onrender.com-e7c873?style=for-the-badge&labelColor=131728" alt="Play Online" />
+  </a>
+  <a href="https://github.com/innovation-gift">
+    <img src="https://img.shields.io/badge/Org-innovation--gift-4474a8?style=for-the-badge&labelColor=131728" alt="innovation-gift organization" />
+  </a>
+  <img src="https://img.shields.io/badge/Sets-6_Plugins_(705_Cards)-3e8e68?style=for-the-badge&labelColor=131728" alt="6 Plugins, 705 Cards" />
+</p>
 
 ## Prerequisites
 
@@ -27,6 +45,16 @@ INNOVATION_CATALOG_PATH=../innovation/objects/catalog.sqlite bun run export:card
 ## CI Configuration
 
 `.github/workflows/ci.yml` checks out the companion engine repository into `../innovation` via repository variables `ENGINE_REPO` (default `innovation-gift/innovation`) and `ENGINE_REF` (default `main`). The engine is public, so no token is needed; set `secrets.ENGINE_TOKEN` only to check out a private fork.
+
+## Innovation Gift Ecosystem
+
+Part of the [**`innovation-gift`**](https://github.com/innovation-gift) open-source fan ecosystem — [**Play Online**](https://innovation-w8lw.onrender.com/).
+
+- [**`innovation-client`**](https://github.com/innovation-gift/innovation-client) — Browser tabletop UI (React, Bun, SSE, Web Audio, layered themes)
+- [**`innovation`**](https://github.com/innovation-gift/innovation) — Deterministic card-game engine, `@innovation/card-sdk`, and HTTP/SSE/SQLite server
+- [**`innobot`**](https://github.com/innovation-gift/innobot) — PPO self-play RL harness and ONNX neural bot
+- [**`innovation-online`**](https://github.com/innovation-gift/innovation-online) — Docker, Render, and Neon PostgreSQL hosting stack
+- [**`innovation-player`**](https://github.com/innovation-gift/innovation-player) — Python CLI client and bot party simulator
 
 ## Disclaimer
 
