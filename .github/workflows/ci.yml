@@ -13,7 +13,7 @@ jobs:
           path: innovation-plugins
       - uses: actions/checkout@v4
         with:
-          repository: ${{ vars.ENGINE_REPO || 'chakib-belgaid/innovation' }}
+          repository: ${{ vars.ENGINE_REPO || 'innovation-gift/innovation' }}
           ref: ${{ vars.ENGINE_REF || 'main' }}
           token: ${{ secrets.ENGINE_TOKEN || github.token }}
           path: innovation
