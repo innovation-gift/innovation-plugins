@@ -1,6 +1,6 @@
 {
   "name": "@innovation/plugins",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
@@ -16,6 +16,7 @@
     "packages/*"
   ],
   "scripts": {
+    "build:tag": "echo \"$npm_package_version+$(test -e .git && git describe --always --abbrev=10 --dirty --match '' 2>/dev/null || echo unknown)\"",
     "hash:base": "bun run packages/base/scripts/code-hash.ts",
     "hash:unseen": "bun run packages/unseen/scripts/code-hash.ts",
     "hash:echoes": "bun run packages/echoes/scripts/code-hash.ts",
@@ -31,7 +32,7 @@
     "export:artifacts": "bun run packages/base/scripts/export-cards.ts \"\" packages/artifacts/cards.json artifacts",
     "export:figures": "bun run packages/base/scripts/export-cards.ts \"\" packages/figures/cards.json figures",
     "build:plugins": "bun run --cwd packages/base build && bun run --cwd packages/unseen build && bun run --cwd packages/echoes build && bun run --cwd packages/cities build && bun run --cwd packages/artifacts build && bun run --cwd packages/figures build",
-    "build": "bun run build:plugins && rm -rf dist && bun build src/index.ts --outfile dist/index.js --target bun --format esm --external @innovation/engine --external @innovation/card-sdk && bun x tsc -p tsconfig.build.json",
+    "build": "bun run build:plugins && rm -rf dist && bun build src/index.ts --outfile dist/index.js --target bun --format esm --external @innovation/engine --external @innovation/card-sdk && bun x tsc -p tsconfig.build.json && bun run --silent build:tag > dist/build-tag.txt",
     "typecheck": "bun x tsc --noEmit",
     "test": "bun test"
   },

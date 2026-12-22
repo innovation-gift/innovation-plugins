@@ -62,3 +62,10 @@ Part of the [**`innovation-gift`**](https://github.com/innovation-gift) open-sou
 ## Disclaimer
 
 **Unofficial hobby project — not affiliated with Asmadi Games.** _Innovation_ and _Innovation Ultimate_ are designed by Carl Chudyk and published by Asmadi Games. This repository is a personal, independent, non-commercial hobby project and is **not affiliated in any way with, sponsored by, or endorsed by Asmadi Games**, Carl Chudyk, Board Game Arena, or any other rights holder. Game rules, card names and related trademarks belong to their owners. No card artwork is distributed here. If you hold rights to this material and want something removed, [open an issue](../../issues) and it will be taken down.
+
+## Build tag
+
+`bun run --silent build:tag` prints the checkout's version and short Git SHA.
+`bun run build` records it in `dist/build-tag.txt` for the web deployment.
+Tracked edits add `-dirty`. A build without Git uses `unknown` for the revision.
+This is independent of the individual plugin code hashes.
